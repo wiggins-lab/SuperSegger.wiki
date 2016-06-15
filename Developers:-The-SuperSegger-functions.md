@@ -8,10 +8,12 @@ A general overview of the main functions :
 
 ## Image Alignment
 * trackOptiAlignPad : This is the alignment code, which corrects for microscope drift using the phase images. To keep as much data as possible, instead of cropping the resulting images it builds a larger image that encompases all drift positions.  It saves the alignment information in a file called crop_box.mat
-Internal functions of BatchSuperSeggerOpti
+
+## Internal functions of BatchSuperSeggerOpti
 * trackOptiPD : This sets up the directory structure and moves the aligned image files into their respective folders.
 intProcessXY: This for running the code in parallel: each xy position is hand to a separate processor.
-Segmentation
+
+## Segmentation
 * doSeg : This is where all the initial segmentation happens. It calls the function in CONST.seg (for example ssoSegFun or ssoSegFunPerReg)
 * ssoSegFunPerReg : does the image segmentation
 * superSeggerOpti: find the segments (boundaries) and according to a scoring function decided which segments are good (true) or bad (false). It uses a local minimum filter to enhance contrast (magicContrastFast2) and then uses Matlab's WATERSHED command to generate cell boundaries. It determines the "good" and "bad" segments using the score calculated by the neural network in A (found in the CONST.seg) and the segments’ properties (under seg.info). The resulting segmented images are stored in the *seg.mat files in the seg/ directory.  Note that these images are not ideally segmented because they do not use any temporal information.
