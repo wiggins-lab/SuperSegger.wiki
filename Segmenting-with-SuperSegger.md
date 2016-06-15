@@ -5,6 +5,9 @@ Before you start segmenting the images you need to rename the images with the co
 All the pre-segmentation settings can be set by using our GUI (Graphical User Interface) or modifying processExp (dirname).  If you are using processExp set all the settings above to the wished settings and then save the new file.
 To run the GUI type superSeggerGui in the console window. A window will pop up with the segmentation options.
 
+![superseggergui](http://mtshasta.phys.washington.edu/website/images/image28.png)
+
+
 ## Images
 
 All your images need to be in monochromatic and in *.tif format
