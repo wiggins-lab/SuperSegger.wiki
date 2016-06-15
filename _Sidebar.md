@@ -7,13 +7,13 @@
 
 ### Post-processing 
 * [Post processing and Visualization](https://github.com/paulWigginsLab/SuperSegger/wiki/Visualization-and-post-processing-tools)
-* [Explaining the folder structure](https://github.com/paulWigginsLab/SuperSegger/wiki/Explaining-the-folder-structure)
 
 ### Output
+* [Explaining the folder structure](https://github.com/paulWigginsLab/SuperSegger/wiki/Explaining-the-folder-structure)
 * [Cell files](https://github.com/wiggins-lab/SuperSegger/wiki/The-cell-data-files)
 * [Clist Matrices](https://github.com/wiggins-lab/SuperSegger/wiki/The-clist-data-file)
 * [Frame files](https://github.com/wiggins-lab/SuperSegger/wiki/Frame-files)
-* [CONST - Segmentation Parameters](https://github.com/wiggins-lab/SuperSegger/wiki/The-CONST-file-(-Segmentation-parameters))
+* [Constants](https://github.com/wiggins-lab/SuperSegger/wiki/The-CONST-file-(-Segmentation-parameters))
 
 
 
