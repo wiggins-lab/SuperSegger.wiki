@@ -1,4 +1,3 @@
-Creating your own constants file
 
 SuperSegger segments the image into cells using 1) segmentation parameters such as intensity thresholds and cell length and 2 ) a local scoring function for the segments  (region boundaries) and 3) a global scoring function for the regions (areas surrounded by segments) to choose the correct cell boundaries.
 
