@@ -3,11 +3,11 @@ SuperSegger segments the image into cells using 1) segmentation parameters such 
 
 The scoring functions uses parameters for the segments and regions such as intensity, area, length. The weights for the scoring function are obtained by optimizing a neural network (searching for the global minimum of an energy function). To obtain the weights the user trains the algorithm by identifying segments and complete regions that are believed to be true. The software then updates the weight in the cost function to best match the true boundaries in the training data. Before you start a segmentation process you load these weights from files saved in the settings folder, through loadConstants.m. Since different species of bacteria and bacteria growing under different growth conditions (media, temperature) have slightly different shape and growth characteristics, the parameter values sometimes must be calculated for each condition.
 
-# Opening the program
+### Opening the program
 
 When you type trainingGui in the command window you should see something similar to this. Using the folder icon on the left you can locate the folder where your images are located.
 
-# Selecting the constants and modifying the intensity thresholds :
+### Selecting the constants and modifying the intensity thresholds :
 
  The first step is to select the closest constants from the already existent constants. Click on modify constants to try all the constants and modify segmentation parameters (intensity thresholds and cell lengths). A new gui will open allowing you to do that.
 
@@ -27,19 +27,19 @@ If you wish to further modify the values you can use the sliders and then click 
 
 Save your constants by clicking save constants so you can load them in the other gui.
 
-# Providing the algorithm with examples - getting segmented data :
+### Providing the algorithm with examples - getting segmented data :
 
 To optimize the neural network you need supply the software with examples. This means that you need the *_seg.mat files made during the segmentation process. Therefore you need to start with already segmented data. The basic strategy is to provide the algorithm with enough data such that it has to try to segment as many different conditions as possible but not so much data that you’ll be reasonably unable to police all the segmentation problems. Usually one uses a time lapse series, crops out a small region of cells, uses a subset of the images of about 30-50 frames with cells in close contact, and segments the subset with the closest constants possible.  
 The first step is to crop the images. To do that zoom in at the size you would like the image to be cropped and click copy and crop data. Here is a reasonably sized field of view.
 
-# Click ‘load constants’ to load the segmentation constants of your choice.
+### Click ‘load constants’ to load the segmentation constants of your choice.
 The click start segmentation. You can set the frame skip parame parameter to every how many frames you would like to segment. A reasonable amount of frames is ~50 frames. If you have much more than that it will be harder to catch all the mistakes.
 Delete dust, bubbles and other bad regions
 Once segmentation is done the actions panel should change. You can now go through every frame using the arrows and remove regions that you do not want to train the software on.
 To do this you can either click on ‘delete square’ and click on the top right and bottom left to make a square. Everything within is deleted. Or you can click delete region and the region that you clicked on is deleted.
 If you make a mistake you can click ‘undo’
 
-# Training the weights for the segment scoring :
+###  Training the weights for the segment scoring :
 Train the software to identify true and false segments
 In segment optimization the algorithm needs to be able to distinguish between false and true segments. The point of training the algorithm is so that what the user thinks is a true segment agrees with what the algorithm identifies as a good segment and vice versa.
 At this step the software should show an image similar to the one below :
@@ -59,20 +59,25 @@ Optimize the neural network
 
 Now that you’ve fixed all the segments to your liking, the computer will now try to adjust the weights on the parameters of a neural network to best match your choices of true and false segments.  A window should open showing the process. You don’t have to do anything at this point except wait for it to complete.
 
-# Training the weights for the region scoring :
-## Train the software to identify true and false region
+###  Training the weights for the region scoring :
+* Train the software to identify true and false region
+
 Regions are defined as areas entirely closed by ON segments.  Ultimately, the cell masks will be defined by regions, so we want them to be as good as possible.  Optimizing a region goes one step further than segment optimization in that it uses non-local information to make decisions, e.g. turning off a segment on one side of the region may make the overall shape better even though the energy of the segment is positive.  Below on the left is a region view for our data set. The color scheme is essentially the same as before with lighter colors indicating disagreements.  Clicking on ‘all good regions’ sets all the regions on the frame as good regions. You can then on the ones that are not well shaped so that the software can be trained on them as bad regions.
 
-## Create bad examples of regions
+*  Create bad examples of regions
+
 Since there are so fewer regions than segments to train, it is helpful to generate intentionally bad data and see how well the algorithm can recognize it. Click on create bad regions. This will randomly turn on and off segments to create fake region maps, e.g.
 
 Notice that many of the regions are now combinations of true regions.  Again, dark blue represents an agreed OFF region and dark red represents agreed ON region.  Again, since this data set is trained fairly well, funky huge regions are turned off and cell-shaped regions are turned on.  
 
-## Optimize the region parameters
+* Optimize the region parameters
 Next, click on train regions. The computer will now try to adjust the weights of a second neural network on the region parameters to best match your choices of true and false regions.  A window similar to before should open showing the process.
 
-# Using the new constants
-## Saving the new constants
+###  Using the new constants
+* Saving the new constants
+
 Now that you have showed the computer a thing or two, it’s time to save the new constants file you have created. Click ‘save new constants’ to save the new constants. To load the constants save your constants in the folder superSeggerRelease/settings/. Choose a name that starts with the resolutions of your camera and describes the trained cells eg ‘60XBThai.mat’.
-## Loading the new constants
+
+* Loading the new constants
+
 To load the constants CONST = loadConstants([constname]). In the example above we would load them by calling CONST = loadConstants(‘60XBThai’). They should already appear in the list box in the superSeggerGUI when you try to segment your data.
