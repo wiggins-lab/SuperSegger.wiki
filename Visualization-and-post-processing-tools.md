@@ -45,7 +45,7 @@ The image directory shows the current folder presented which was set initially, 
 * Show mothers: shows the mother in the linking.
 
 ## Edit segments: 
-Opens another gui that will allow you to turn on and off segments (shown below).
+Opens another gui that will allow you to turn on and off segments (shown below). In red are the true segments and in blue the false segments. The fixed segments are gray.
 
 <p align = center>
 <img src = "http://mtshasta.phys.washington.edu/website/images/image13.png" width = 500>>
