@@ -5,10 +5,18 @@
 * [Download SuperSegger](https://github.com/paulWigginsLab/SuperSegger/wiki/Download-SuperSegger)
 * [Segmenting your images](https://github.com/paulWigginsLab/SuperSegger/wiki/Segmenting-with-SuperSegger)
 
-### Output and post-processing 
+### Post-processing 
 * [Post processing and Visualization](https://github.com/paulWigginsLab/SuperSegger/wiki/Visualization-and-post-processing-tools)
 * [Explaining the folder structure](https://github.com/paulWigginsLab/SuperSegger/wiki/Explaining-the-folder-structure)
-* [Output data structures](https://github.com/paulWigginsLab/SuperSegger/wiki/Explaining-the-output-data-structures)
+
+### Output
+* [Cell files](https://github.com/wiggins-lab/SuperSegger/wiki/The-cell-data-files)
+* [Clist Matrices](https://github.com/wiggins-lab/SuperSegger/wiki/The-clist-data-file)
+* [Frame files](https://github.com/wiggins-lab/SuperSegger/wiki/Frame-files)
+* [CONST - Segmentation Parameters](https://github.com/wiggins-lab/SuperSegger/wiki/The-CONST-file-(-Segmentation-parameters))
+
+
+
 
 ### Advanced
 * [Creating your own constants file](https://github.com/paulWigginsLab/SuperSegger/wiki/Creating-your-own-constants-file)
