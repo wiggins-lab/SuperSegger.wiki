@@ -21,4 +21,6 @@
 ### Advanced
 * [Creating your own constants](https://github.com/paulWigginsLab/SuperSegger/wiki/Creating-your-own-constants-file)
 * [Interactive segment modifying](https://github.com/paulWigginsLab/SuperSegger/wiki/Interactive-editing-of-segments)
+* [Modular re-running](https://github.com/wiggins-lab/SuperSegger/wiki/Re-running-the-segmentation-code)
 * [Developers : Functions](https://github.com/paulWigginsLab/SuperSegger/wiki/Developers:-The-SuperSegger-functions)
+
