@@ -26,22 +26,25 @@ The image directory shows the current folder presented which was set initially, 
 
 
 * Find cell #: Marks with an yellow X on the screen where the cell with the id number # is located.
-* Cell numbers: Displays the ID numbers of the cells on the image.
-* Cell poles: Old poles are marked with a ‘o’, new poles with a ‘*’, and the sisters are linked with a line from their centroids (shown below).
-* Complete cell cycles: Uses only cells where a complete cell cycle was observed (both birth and division) in the post-processing calculations. It also creates a gate that displays the regions of full cell cycle.
-* False color: Displays fluorescence in false color (shown below).
-* Filtered fluor: Filters the background fluorescence in the image shown (shown below).
-* Foci scores: Shows the score of the foci fit to fluorescence.
+* IDs: Displays the ID numbers of the cells on the image.
+* Regions: Displays the ID numbers of the regions instead of the cells on the image.
+* Cell poles: Old poles are marked with a ‘o’, new poles with a ‘*’, and the sisters are linked with a line from their centroids.
+* Complete cell cycles: Uses only cells where a complete cell cycle was observed (both birth and division) in the post-processing calculations. It also creates a gate that gates for full cell cycle (stat0 = 2).
+* False color: Displays fluorescence in false color (shown above in panel F).
+* Filtered fluor: Filters the background fluorescence in the image shown (shown above in panel C).
+* Foci scores: Shows the score of the foci fit to fluorescence (shown above in panel B and C).
 * Log view: Shows log of fluorescence to reduce variation at high intensity.
-* Cell outline: Shows the outlines of all the cells (shown below).
-* Cell fill: Displays filled cell regions. The different colors indicate the different states/errors of the cells (shown below).
+* Cell outline: Shows the outlines of all the cells.
+* Cell fill: Displays filled cell regions. The different colors indicate the different states/errors of the cells (shown above in panel A).
   * Blue: Cells where both birth and division are observed (stat0 = 2).
   * Turquoise: Cells born from a good division but did not end to a good division (stat0 = 1).
   * Green: Cells of which a birth was not observed (strays or first frame cells).
   * Purple: Cells that had errors during linking.
   * Red outline: Cels which will divide on the next frame or have just divided.
 * Region scores: Shows region scores. Scores are from 50 to -50, with 50 indicating a good region/cell.
-* Use regions: Uses the segmentation cell files instead of the error files (displays initial segmentation data and shows regions instead of cells).
+* Use regions: Uses the segmentation frame files instead of the error files (displays initial segmentation data and shows region numbers instead of cells).
+* Composite : displays a composite image with all fluorescence channels found. Uses the color order in the constants (CONST.view.fluorcolor).
+* Legend : displays a legend for the poles and cell fill.
 
 ##Link options
 * Show linking: Displays lines from centroid to centroid from this frame to the previous and next frame.
