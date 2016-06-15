@@ -3,19 +3,23 @@
 
 ## Initialize
 
-In order to load the gui version, type superSeggerViewerGui in the console window. This will load the following window:
+In order to load the gui version, type superSeggerViewerGui in the console window. 
+Start then by selecting an image directory by pressing the folder icon at the top left (<img src = "http://mtshasta.phys.washington.edu/website/images/image11.png" width = 20>). This will open something similar to this:
 
-Start then by selecting an image directory by pressing the folder icon at the top left (). This will open something similar to this:
+<p align = center>
+<img src = "http://mtshasta.phys.washington.edu/website/images/image21.png" width = 600>
+</p>
 
-You can then zoom in (), zoom out (), pan (), and save () the image by using the respective icons at the top left.
+You can then zoom in (<img src = "http://mtshasta.phys.washington.edu/website/images/image16.png" width = 20>), zoom out (<img src = "http://mtshasta.phys.washington.edu/website/images/image14.png" width = 20>), pan (<img src = "http://mtshasta.phys.washington.edu/website/images/image01.png" width = 20>), and save (<img src = "http://mtshasta.phys.washington.edu/website/images/image24.png" width = 20>) the image by using the respective icons at the top left.
 
 The GUI is divided into five panels: Main menu, display options, link options, output options, and clist/gate options. In the following, I will go through all the functionalities within each of these panels.
-Main menu
+
+### Main menu
 
 Here you can go to the previous or the next frame. This is also possible by using the left and the right arrow key (make sure your mouse is an arrow), respectively. You can also type in a specific frame number that you want to display.
-The image directory shows the current folder presented which was set initially, and can be changed by using the folder icon () at the top left.
-The channel is 0 for phase images and 1, 2, 3, etc. for fluorescence images. Finally, the xy directory corresponds to the xy directory presented.
-Display options
+The image directory shows the current folder presented which was set initially, and can be changed by using the folder icon ((<img src = "http://mtshasta.phys.washington.edu/website/images/image11.png" width = 20>)) at the top left. The channel is 0 for phase images and 1, 2, 3, etc. for fluorescence images. Finally, the xy directory corresponds to the xy directory presented.
+
+### Display options
 
 * Find cell #: Marks with an yellow X on the screen where the cell with the id number # is located.
 * Cell numbers: Displays the ID numbers of the cells on the image.
@@ -27,11 +31,11 @@ Display options
 * Log view: Shows log of fluorescence to reduce variation at high intensity.
 * Cell outline: Shows the outlines of all the cells (shown below).
 * Cell fill: Displays filled cell regions. The different colors indicate the different states/errors of the cells (shown below).
-** Blue: Cells where both birth and division are observed (stat0 = 2).
-** Turquoise: Cells born from a good division but did not end to a good division (stat0 = 1).
-** Green: Cells of which a birth was not observed (strays or first frame cells).
-** Purple: Cells that had errors during linking.
-** Red outline: Cels which will divide on the next frame or have just divided.
+  * Blue: Cells where both birth and division are observed (stat0 = 2).
+  * Turquoise: Cells born from a good division but did not end to a good division (stat0 = 1).
+  * Green: Cells of which a birth was not observed (strays or first frame cells).
+  * Purple: Cells that had errors during linking.
+  * Red outline: Cels which will divide on the next frame or have just divided.
 * Region scores: Shows region scores. Scores are from 50 to -50, with 50 indicating a good region/cell.
 * Use regions: Uses the segmentation cell files instead of the error files (displays initial segmentation data and shows regions instead of cells).
 
@@ -40,11 +44,14 @@ Display options
 * Show daughters: Shows the daughters in the linking.
 * Show mothers: shows the mother in the linking.
 
-## Edit segments: Opens another gui that will allow you to turn on and off segments (shown below).
+## Edit segments: 
+Opens another gui that will allow you to turn on and off segments (shown below).
 
+<img src = "http://mtshasta.phys.washington.edu/website/images/image13.png">
 
 ## Output options
 Double click on the options to view the result. Some of the options may not appear if you did not run segmentation all the way through.
+
 
 * Save output as .mat: When ticked, the output options mentioned below will save a .mat file.
 * Max cells: Maximum number of cells used for the output options.
