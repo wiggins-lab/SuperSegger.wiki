@@ -7,12 +7,15 @@
 
 ### Post-processing 
 * [SuperSeggerViewer](https://github.com/paulWigginsLab/SuperSegger/wiki/Visualization-and-post-processing-tools)
-* [Main menu](https://github.com/wiggins-lab/SuperSegger/wiki/Visualization-and-post-processing-tools#main-menu)
-* [Display Options](https://github.com/wiggins-lab/SuperSegger/wiki/Visualization-and-post-processing-tools#display-options)
-* [Link Options](https://github.com/wiggins-lab/SuperSegger/wiki/Visualization-and-post-processing-tools#link-options)
-* [Edit Segments](https://github.com/wiggins-lab/SuperSegger/wiki/Visualization-and-post-processing-tools#edit-segments)
-* [Output Options](https://github.com/wiggins-lab/SuperSegger/wiki/Visualization-and-post-processing-tools#output-options)
-* [Clist/Gate Options](https://github.com/wiggins-lab/SuperSegger/wiki/Visualization-and-post-processing-tools#clistgate-options)
+  * [Main menu](https://github.com/wiggins-lab/SuperSegger/wiki/Visualization-and-post-processing-tools#main-menu)
+  * [Display Options](https://github.com/wiggins-lab/SuperSegger/wiki/Visualization-and-post-processing-tools#display-options)
+  * [Link Options](https://github.com/wiggins-lab/SuperSegger/wiki/Visualization-and-post-processing-tools#link-options)
+  * [Edit Segments](https://github.com/wiggins-lab/SuperSegger/wiki/Visualization-and-post-processing-tools#edit-segments)
+  * [Output Options](https://github.com/wiggins-lab/SuperSegger/wiki/Visualization-and-post-processing-tools#output-options)
+  * [Clist/Gate Options](https://github.com/wiggins-lab/SuperSegger/wiki/Visualization-and-post-processing-tools#clistgate-options)
+* [Gate Functions](https://github.com/wiggins-lab/SuperSegger/wiki/Gating-Functions-of-Super-Segger
+)
+
 
 ### Output
 * [Explaining the folder structure](https://github.com/paulWigginsLab/SuperSegger/wiki/Explaining-the-folder-structure)
@@ -20,8 +23,6 @@
 * [Clist Matrices](https://github.com/wiggins-lab/SuperSegger/wiki/The-clist-data-file)
 * [Frame files](https://github.com/wiggins-lab/SuperSegger/wiki/Frame-files)
 * [Constants](https://github.com/wiggins-lab/SuperSegger/wiki/The-CONST-file-(-Segmentation-parameters))
-
-
 
 
 ### Advanced
