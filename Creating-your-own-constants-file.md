@@ -43,7 +43,6 @@ If you make a mistake you can click ‘undo’
 
 ###  Training for the segments :
 
-* Train the software to identify true and false segments
 In segment optimization the algorithm needs to be able to distinguish between false and true segments. The point of training the algorithm is so that what the user thinks is a true segment agrees with what the algorithm identifies as a good segment and vice versa.
 At this step the software should show an image similar to the one below :
  
