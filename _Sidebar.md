@@ -19,6 +19,6 @@
 
 
 ### Advanced
-* [Creating your own constants file](https://github.com/paulWigginsLab/SuperSegger/wiki/Creating-your-own-constants-file)
-* [Interactive segment editing](https://github.com/paulWigginsLab/SuperSegger/wiki/Interactive-editing-of-segments)
-* [Developers : SuperSegger-functions](https://github.com/paulWigginsLab/SuperSegger/wiki/Developers:-The-SuperSegger-functions)
+* [Creating your own constants](https://github.com/paulWigginsLab/SuperSegger/wiki/Creating-your-own-constants-file)
+* [Interactive segment modifying](https://github.com/paulWigginsLab/SuperSegger/wiki/Interactive-editing-of-segments)
+* [Developers : Functions](https://github.com/paulWigginsLab/SuperSegger/wiki/Developers:-The-SuperSegger-functions)
