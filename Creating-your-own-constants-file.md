@@ -30,12 +30,14 @@ Save your constants by clicking save constants so you can load them in the other
 ### Providing the algorithm with examples - getting segmented data :
 
 To optimize the neural network you need supply the software with examples. This means that you need the *_seg.mat files made during the segmentation process. Therefore you need to start with already segmented data. The basic strategy is to provide the algorithm with enough data such that it has to try to segment as many different conditions as possible but not so much data that you’ll be reasonably unable to police all the segmentation problems. Usually one uses a time lapse series, crops out a small region of cells, uses a subset of the images of about 30-50 frames with cells in close contact, and segments the subset with the closest constants possible.  
-The first step is to crop the images. To do that zoom in at the size you would like the image to be cropped and click copy and crop data. Here is a reasonably sized field of view.
+The first step is to crop the images. To do that zoom in at the size you would like the image to be cropped and click copy and crop data. Here is a reasonably sized field of view :
 
-### Click ‘load constants’ to load the segmentation constants of your choice.
-The click start segmentation. You can set the frame skip parame parameter to every how many frames you would like to segment. A reasonable amount of frames is ~50 frames. If you have much more than that it will be harder to catch all the mistakes.
-Delete dust, bubbles and other bad regions
+Click ‘load constants’ to load the segmentation constants of your choice. Then click 'start segmentation'. You can set the frame skip parameter to every how many frames you would like to segment. A reasonable amount of frames is ~50 frames. If you have much more than that it will be harder to catch all the mistakes.
+
+### Delete dust, bubbles and other bad regions
+
 Once segmentation is done the actions panel should change. You can now go through every frame using the arrows and remove regions that you do not want to train the software on.
+
 To do this you can either click on ‘delete square’ and click on the top right and bottom left to make a square. Everything within is deleted. Or you can click delete region and the region that you clicked on is deleted.
 If you make a mistake you can click ‘undo’
 
