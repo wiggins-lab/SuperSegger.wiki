@@ -40,7 +40,12 @@ For example if your images are named as : strain_ffffff00t_BF.tif, strain_ffffff
 
 The next step is to load the segmentations parameters that are suitable for your dataset. This is done from the list of constants or from loadConstants.
 
-If you do not know which parameters to use you can use the following code to see which parameters may suit your cells better: tryDifferentConstants(dirname) or the try Constants button on the GUI. It will let you crop an image of the final frame of your data set and it will segment it with the different constants (example shown below). In this picture the red and orange are the final boundaries of the cells. The blue are boundaries that were rejected.
+If you do not know which parameters to use you can use the following code to see which parameters may suit your cells better: tryDifferentConstants(dirname) or the try Constants button on the GUI. It will let you crop an image of the final frame of your data set and it will segment it with the different constants (example shown below). In this picture the red are the fixed boundaries, the orange are the boundaries classified as true by the software. The blue are boundaries that were rejected.
+
+
+<p align="center">
+<img src="http://mtshasta.phys.washington.edu/website/images/image23.jpg" width="400"/>
+</p>
 
 ### Modifying Constants parameters :
 
