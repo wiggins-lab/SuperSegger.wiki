@@ -1,0 +1,5 @@
+You can interactively modify the classification of  segments (from true to false and vice versa) that the were incorrectly classified by the software.
+
+In SuperSeggerViewer click on ‘edit segments’ where you can click on segments to change their state. Red are segments that are set as true and blue are segments that set as false.
+
+If you want your modifications to be reflected on the cell files you will have to re-run the parts of SuperSegger that run after segmentation (linking, making the clist and cell files etc). Click re-link on the same panel which will runs trackOpti (linking, cell characteristics calculations and making cell files and clist) from the beginning.
