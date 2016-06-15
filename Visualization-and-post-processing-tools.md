@@ -47,7 +47,9 @@ The image directory shows the current folder presented which was set initially, 
 ## Edit segments: 
 Opens another gui that will allow you to turn on and off segments (shown below).
 
-<img src = "http://mtshasta.phys.washington.edu/website/images/image13.png">
+<p align = center>
+<img src = "http://mtshasta.phys.washington.edu/website/images/image13.png" width = 500>>
+</p>
 
 ## Output options
 Double click on the options to view the result. Some of the options may not appear if you did not run segmentation all the way through.
