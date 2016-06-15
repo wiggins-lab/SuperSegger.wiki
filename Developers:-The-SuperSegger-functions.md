@@ -34,15 +34,19 @@ Skip-Merge
 ## Fluorescence background computation
 * trackOptiFluor: This is the first place where the fluorescence channels are used.  This calculates basic fluor information, such as mean and integrated intensity, but NOT focus fitting.
 
-## Make Cell
+## Computing Cell Characteristics
 * trackOptiMakeCell : Computes cell characteristics and puts them in *err files under CellA{}.
 Fluorescence foci identification
+
+## Finding foci
 * trackOptiFindFoci: Calls the functions that fit the foic. This only runs if the number of foci to be fit is set in CONST.trackLoci.numSpots.  
-intFindFociCurve : finds the foci and assigns them to the cells.
-Cells files and clist creation
+* intFindFociCurve : finds the foci and assigns them to the cells.
+
+## Cells files and clist creation
 * trackOptiClist : creates the clist.mat file.  Depending on the options, this can take a long time because it has to load every seg.mat file.
 * trackOptiCellFiles : creates all the cell files in the cell/ directory. An easy way to see if segmentation completed successfully is to check whether or not the cell directory has any cell files.
-Visualization tools
+
+## Visualization tools
 * superSeggerViewer : viewing the results of segmentation and using post processing tools.
 
 ## Post-Processing tools
