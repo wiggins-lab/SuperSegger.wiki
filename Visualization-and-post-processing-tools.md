@@ -20,6 +20,10 @@ Here you can go to the previous or the next frame. This is also possible by usin
 The image directory shows the current folder presented which was set initially, and can be changed by using the folder icon ((<img src = "http://mtshasta.phys.washington.edu/website/images/image11.png" width = 20>)) at the top left. The channel is 0 for phase images and 1, 2, 3, etc. for fluorescence images. Finally, the xy directory corresponds to the xy directory presented.
 
 ### Display options
+<p align = center>
+<img src = "http://mtshasta.phys.washington.edu/website/images/supersegviews.png">
+</p>
+
 
 * Find cell #: Marks with an yellow X on the screen where the cell with the id number # is located.
 * Cell numbers: Displays the ID numbers of the cells on the image.
