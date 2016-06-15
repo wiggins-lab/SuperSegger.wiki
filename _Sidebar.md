@@ -6,7 +6,7 @@
 * [Segmenting your images](https://github.com/paulWigginsLab/SuperSegger/wiki/Segmenting-with-SuperSegger)
 
 ### Post-processing 
-* [Post processing and Visualization](https://github.com/paulWigginsLab/SuperSegger/wiki/Visualization-and-post-processing-tools)
+* [SuperSeggerViewer](https://github.com/paulWigginsLab/SuperSegger/wiki/Visualization-and-post-processing-tools)
 
 ### Output
 * [Explaining the folder structure](https://github.com/paulWigginsLab/SuperSegger/wiki/Explaining-the-folder-structure)
