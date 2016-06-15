@@ -27,7 +27,7 @@ If you wish to further modify the values you can use the sliders and then click 
 
 Save your constants by clicking save constants so you can load them in the other gui.
 
-### Providing the algorithm with examples - getting segmented data :
+### Providing the algorithm with examples :
 
 To optimize the neural network you need supply the software with examples. This means that you need the *_seg.mat files made during the segmentation process. Therefore you need to start with already segmented data. The basic strategy is to provide the algorithm with enough data such that it has to try to segment as many different conditions as possible but not so much data that you’ll be reasonably unable to police all the segmentation problems. Usually one uses a time lapse series, crops out a small region of cells, uses a subset of the images of about 30-50 frames with cells in close contact, and segments the subset with the closest constants possible.  
 The first step is to crop the images. To do that zoom in at the size you would like the image to be cropped and click copy and crop data. Here is a reasonably sized field of view :
@@ -41,8 +41,9 @@ Once segmentation is done the actions panel should change. You can now go throug
 To do this you can either click on ‘delete square’ and click on the top right and bottom left to make a square. Everything within is deleted. Or you can click delete region and the region that you clicked on is deleted.
 If you make a mistake you can click ‘undo’
 
-###  Training the weights for the segment scoring :
-Train the software to identify true and false segments
+###  Training for the segments :
+
+* Train the software to identify true and false segments
 In segment optimization the algorithm needs to be able to distinguish between false and true segments. The point of training the algorithm is so that what the user thinks is a true segment agrees with what the algorithm identifies as a good segment and vice versa.
 At this step the software should show an image similar to the one below :
  
@@ -61,7 +62,7 @@ Optimize the neural network
 
 Now that you’ve fixed all the segments to your liking, the computer will now try to adjust the weights on the parameters of a neural network to best match your choices of true and false segments.  A window should open showing the process. You don’t have to do anything at this point except wait for it to complete.
 
-###  Training the weights for the region scoring :
+###  Training for the regions :
 * Train the software to identify true and false region
 
 Regions are defined as areas entirely closed by ON segments.  Ultimately, the cell masks will be defined by regions, so we want them to be as good as possible.  Optimizing a region goes one step further than segment optimization in that it uses non-local information to make decisions, e.g. turning off a segment on one side of the region may make the overall shape better even though the energy of the segment is positive.  Below on the left is a region view for our data set. The color scheme is essentially the same as before with lighter colors indicating disagreements.  Clicking on ‘all good regions’ sets all the regions on the frame as good regions. You can then on the ones that are not well shaped so that the software can be trained on them as bad regions.
