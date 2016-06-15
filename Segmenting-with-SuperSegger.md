@@ -1,4 +1,4 @@
-# Pre-segmentation
+## Pre-segmentation
 
 Before you start segmenting the images you need to rename the images with the correct file naming convention and choose the correct segmentation parameters (or train your own look at section Creating your own constants functions).
 
@@ -8,7 +8,7 @@ To run the GUI type superSeggerGui in the console window. A window will pop up w
 <p align="center">
 <img src="http://mtshasta.phys.washington.edu/website/images/image28.png" width="400"/>
 </p>
-## Images
+### Images
 
 All your images need to be in monochromatic and in *.tif format
 
@@ -18,54 +18,54 @@ The file naming convention we use [somebasename]t[number]xy[number]c[number].tif
 
 If your images do not have this naming format you can use the GUI to convert the names. The different fields are :
 
-dirname : directory where the .tif images are.
+* dirname : directory where the .tif images are.
 
-basename : name you want your images to be named eg. 'date-strain'.
+* basename : name you want your images to be named eg. 'date-strain'.
 
-time prefix : string before the number that indicated the time frame in your filenames.
+* time prefix : string before the number that indicated the time frame in your filenames.
 
-time suffix: string after the number that indicated the time frame in your filenames.
+* time suffix: string after the number that indicated the time frame in your filenames.
 
-xy prefix: string before the number that indicated the xy position in your filenames.
+* xy prefix: string before the number that indicated the xy position in your filenames.
 
-xy suffix: string before the number that indicated the xy position in your filenames.
+* xy suffix: string before the number that indicated the xy position in your filenames.
 
-channelNames : this indicates the channels names in your filenames {'BF','GFP'}.
+* channelNames : this indicates the channels names in your filenames {'BF','GFP'}.
 
         
 If both the prefix and suffix are left blank the number 1 is set as default.
 For example if your images are named as : strain_ffffff00t_BF.tif, strain_ffffff00t_GFP.tif by calling convertImageNames(dirname, base, ‘_’, ‘t’, ‘’,’’, {‘BF’,’GFP’} ), the images will be renamed as basexy1tffffff00c1.tif and basexy1tffffff00c2.tif
         
-## Select Constants
+###  Select Constants
 
 The next step is to load the segmentations parameters that are suitable for your dataset. This is done from the list of constants or from loadConstants.
 
 If you do not know which parameters to use you can use the following code to see which parameters may suit your cells better: tryDifferentConstants(dirname) or the try Constants button on the GUI. It will let you crop an image of the final frame of your data set and it will segment it with the different constants (example shown below). In this picture the red and orange are the final boundaries of the cells. The blue are boundaries that were rejected.
 
-## Modifying Constants parameters :
+### Modifying Constants parameters :
 
 The next step is to modify the segmentation parameters of better fit your needs. Some parameters you may want to modify are the following :
-        
-Parallel flag :  runs the segmentation code in multiple cores, decreasing the processing duration.You must have the parallel processing toolbox to use this (default = false)
+    *     
+* Parallel flag :  runs the segmentation code in multiple cores, decreasing the processing duration.You must have the parallel processing toolbox to use this (default = false)
 
-Foci (CONST.trackLoci.numSpots) : For superSegger to find fluorescent foci you need to set the number of maximum foci to be fit in each cell per fluorescence channel (default [0 0]. a value of [5 1] find up to 5 foci in the first fluorescent channel, and 1 in the second)
+* Foci (CONST.trackLoci.numSpots) : For superSegger to find fluorescent foci you need to set the number of maximum foci to be fit in each cell per fluorescence channel (default [0 0]. a value of [5 1] find up to 5 foci in the first fluorescent channel, and 1 in the second)
 
-Fluorescence statistics (CONST.trackLoci.fluorFlag) :Computes statistics of fluorescence image for each cell, the summed 
-fluorescence intensity, the center of intensity and the second moments of the intensity distribution (default = false)
+* Fluorescence statistics (CONST.trackLoci.fluorFlag) :Computes statistics of fluorescence image for each cell, the summed 
+* fluorescence intensity, the center of intensity and the second moments of the intensity distribution (default = false)
 
-Neighbor flag (CONST.trackOpti.NEIGHBOR_FLAG) : to calculate number of neighbors per cell (default = false)
+* Neighbor flag (CONST.trackOpti.NEIGHBOR_FLAG) : to calculate number of neighbors per cell (default = false)
 
-Minimum Cell age (CONST.trackOpti.MIN_CELL_AGE) : Minimum frames of cell age to be considered full cell cycle.
+* Minimum Cell age (CONST.trackOpti.MIN_CELL_AGE) : Minimum frames of cell age to be considered full cell cycle.
 
-Time step (CONST.getLocusTracks.TimeStep): time step between frames. It is used for plotting in superSeggerViewer.
+* Time step (CONST.getLocusTracks.TimeStep): time step between frames. It is used for plotting in superSeggerViewer.
 
-Remove stray ( CONST.trackOpti.REMOVE_STRAY) : Removes stray regions (that do not have a link in the previous frame) from the cell mask. Their descendants are also removed.
+* Remove stray ( CONST.trackOpti.REMOVE_STRAY) : Removes stray regions (that do not have a link in the previous frame) from the cell mask. Their descendants are also removed.
 
-Every [] frame (skip) : Every [skip] number of images are segmented (If it is set to 1, every image is segmented). For a high frame rate, where the cells do not grow or move much, a higher skip value can decrease the processing time without affecting the segmentation quality. All fluorescence images are used, but the cell masks of the non-skipped frames are used. 
+* Every [] frame (skip) : Every [skip] number of images are segmented (If it is set to 1, every image is segmented). For a high frame rate, where the cells do not grow or move much, a higher skip value can decrease the processing time without affecting the segmentation quality. All fluorescence images are used, but the cell masks of the non-skipped frames are used. 
 
-Clean all except alignment (cleanflag): It deletes any previous segmentation data files and re-does the segmentation starting from the aligned images. If false, it continues processing from the last successful step (default = false)
+* Clean all except alignment (cleanflag): It deletes any previous segmentation data files and re-does the segmentation starting from the aligned images. If false, it continues processing from the last successful step (default = false)
 
-## Some other parameters that may be useful :
+### Some other parameters that may be useful :
 
 In loadConstants.m you may want to edit the alignment information for the different fluorescence channels. You can measure the misalignment between the different channels and then insert these values here :
 
