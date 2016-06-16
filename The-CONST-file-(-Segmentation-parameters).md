@@ -28,13 +28,9 @@
   * THRESH2: threshold used for background mask to separate regions between cell
   * Amax: maximum area of colonies to be filled in when the background mask is made.
   * crop_rad: radius used for eroding the background mask
-
-Used by the contrast enhancing filter
   *  MAGIC_RADIUS: radius for the contrast enhancing filter (proportional to the width of the cell)
   * CUT_INT: minimum intensity to remove the bright halos from the background mask
   * MAGIC_THRESHOLD: intensities below this are set to 0, so that intensity differences within a cell region are minimized (to find less bad segments).               
-
-for identifying good and bad segments
   * SMOOTH_WIDTH: Width in pixels of the gaussian used to smooth the raw phase image
   * MAX_WIDTH: Width threshold for the iterative segment refinement. More segments are added to the regions whose short axis is greater than this number.          
   * A: neural network with coefficients to generate a segment’s score
