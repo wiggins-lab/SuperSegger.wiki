@@ -5,11 +5,18 @@ The scoring functions uses parameters for the segments and regions such as inten
 
 ### Opening the program
 
-When you type trainingGui in the command window you should see something similar to this. Using the folder icon on the left you can locate the folder where your images are located.
+When you type trainingGui in the command window you should see something similar to the image below. Using the folder icon on the left you can locate the folder where your images are located.
+<p align=center>
+<img src = "http://mtshasta.phys.washington.edu/website/images/image08.png" width = 400>
+</p>
 
 ### Selecting the constants and modifying the intensity thresholds :
 
  The first step is to select the closest constants from the already existent constants. Click on modify constants to try all the constants and modify segmentation parameters (intensity thresholds and cell lengths). A new gui will open allowing you to do that.
+
+<p align=center>
+<img src = "http://mtshasta.phys.washington.edu/website/images/image04.png" width = 400>
+</p>
 
 Use the folder icon on the toolbar to load an image with your cells. We recommend an image with multiple cells in close contact. Click try all constants to decide on the constants that better suit your cells. Choose the constants that look the best from the list.
 
@@ -32,11 +39,21 @@ Save your constants by clicking save constants so you can load them in the other
 To optimize the neural network you need supply the software with examples. This means that you need the *_seg.mat files made during the segmentation process. Therefore you need to start with already segmented data. The basic strategy is to provide the algorithm with enough data such that it has to try to segment as many different conditions as possible but not so much data that you’ll be reasonably unable to police all the segmentation problems. Usually one uses a time lapse series, crops out a small region of cells, uses a subset of the images of about 30-50 frames with cells in close contact, and segments the subset with the closest constants possible.  
 The first step is to crop the images. To do that zoom in at the size you would like the image to be cropped and click copy and crop data. Here is a reasonably sized field of view :
 
+<p align=center>
+<img src = "http://mtshasta.phys.washington.edu/website/images/image26.png" width = 400>
+</p>
+
+
 Click ‘load constants’ to load the segmentation constants of your choice. Then click 'start segmentation'. You can set the frame skip parameter to every how many frames you would like to segment. A reasonable amount of frames is ~50 frames. If you have much more than that it will be harder to catch all the mistakes.
 
 ### Delete dust, bubbles and other bad regions
 
-Once segmentation is done the actions panel should change. You can now go through every frame using the arrows and remove regions that you do not want to train the software on.
+Once segmentation is done the actions panel should change like is shown below. You can now go through every frame using the arrows and remove regions that you do not want to train the software on.
+
+<p align=center>
+<img src = "http://mtshasta.phys.washington.edu/website/images/image06.png" width = 400>
+</p>
+
 
 To do this you can either click on ‘delete square’ and click on the top right and bottom left to make a square. Everything within is deleted. Or you can click delete region and the region that you clicked on is deleted.
 If you make a mistake you can click ‘undo’
@@ -46,11 +63,17 @@ If you make a mistake you can click ‘undo’
 In segment optimization the algorithm needs to be able to distinguish between false and true segments. The point of training the algorithm is so that what the user thinks is a true segment agrees with what the algorithm identifies as a good segment and vice versa.
 At this step the software should show an image similar to the one below :
  
+
+<p align=center>
+<img src = "http://mtshasta.phys.washington.edu/website/images/protocol_seg_training.png" width = 500>
+</p>
+
+
 Regions (closed areas) are indicated in black and segments (boundaries between regions) are indicated in red, orange, light blue, and dark blue.  The segment colors are defined as follows:
-User and Computer say on : Red
-User says on and Computer say off : Orange
-User and Computer say off : Blue
-User says off and Computer say on : Light Blue
+User and SuperSegger/Computer say on : Red
+User says on and SuperSegger/Computer say off : Orange
+User and SuperSegger/Computer say off : Blue
+User says off and SuperSegger/Computer say on : Light Blue
 
 As you can see, the images are almost always over-segmented during the watershed process, which is why the segment optimization of true and false segments is used.  The segment colors give a quick summary of how well the model and user agree on segment choices.  Ideally, once the algorithm is sufficiently trained there will only be dark blue and red segments in the image, indicating perfect agreement between user and computer.
 
