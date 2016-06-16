@@ -17,34 +17,35 @@ Each single-cell file has the following information:
 * ehist: history of errors, sum of all errors
 * contactHist: number of neighboring cells
 * The first frame of the cell : data.CellA{1}
+
 * data.CellA{1}.
-* xx: coordinates of padded bounding box in x -axis
-* yy: coordinates padded bounding box in y -axis
-* mask: logical (1 and 0) image of the cell mask, unoriented
-* r_offset : global coordinates of the top left edge of the cell’s bounding box, useful for plotting quantities at global coordinates on the mask, phase and fluor with the size of the bounding box.
-* BB: start and end coordinates of padded cell bounding box
-* edgeFlag: true if the cell is at the edge of the image
-* phase: the cropped phase image of the cell
-* coord: coordinates, area, and orientation, see below
-* length: (1) length and (2) width of the box surrounding mask
-* cellLength: (1) max length and (2) mean width of the cell
-* pole : orientation of the cell pole, see below
-* fluor1 : image for the first fluorescence channel (fluor2 if there is a 2nd channel)
-* fuor1mm : min and max of fluorescence channel 1 (fluor2mm if there is a 2nd channel)
-* fl1 : statistics of fluor1, see below (fl2 if there is a 2nd channel)
-* cell_dist : distance to the edge of the colony
-* gray : average phase gray value in cell region
-* locus1 : Focus fitting for channel 1, see below (locus2 if there is a second channel)        
-* r : global coordinates of cell centroid (midpoint of cell)
-* error: segmentation error list
-* ehist : ehist is the sum of all errors in the region’s history
-* contactHist : 1 if cell is in contact with other cell
-* stat0: 0  if cell birth was not observed, 1 if cell birth was observed but no good division at the end of the lifetime, 2 if good cell birth and division were observed.
+ * xx: coordinates of padded bounding box in x -axis
+ * yy: coordinates padded bounding box in y -axis
+ * mask: logical (1 and 0) image of the cell mask, unoriented
+ * r_offset : global coordinates of the top left edge of the cell’s bounding box, useful for plotting quantities at global coordinates on the mask, phase and fluor with the size of the bounding box.
+ * BB: start and end coordinates of padded cell bounding box
+ * edgeFlag: true if the cell is at the edge of the image
+ * phase: the cropped phase image of the cell
+ * coord: coordinates, area, and orientation, see below
+ * length: (1) length and (2) width of the box surrounding mask
+ * cellLength: (1) max length and (2) mean width of the cell
+ * pole : orientation of the cell pole, see below
+ * fluor1 : image for the first fluorescence channel (fluor2 if there is a 2nd channel)
+ * fuor1mm : min and max of fluorescence channel 1 (fluor2mm if there is a 2nd channel)
+ * fl1 : statistics of fluor1, see below (fl2 if there is a 2nd channel)
+ * cell_dist : distance to the edge of the colony
+ * gray : average phase gray value in cell region
+ * locus1 : Focus fitting for channel 1, see below (locus2 if there is a second channel)        
+ * r : global coordinates of cell centroid (midpoint of cell)
+ * error: segmentation error list
+ * ehist : ehist is the sum of all errors in the region’s history
+ * contactHist : 1 if cell is in contact with other cell
+ * stat0: 0  if cell birth was not observed, 1 if cell birth was observed but no good division at the end of the lifetime, 2 if good cell birth and division were observed.
 
 The coord field contains a lot of cell specific info related to cell coordinates:
 data.CellA{1}.coord =
-       *  A: Area of cell mask
-*         r_center: geometrical center of the cell (global coordinates)
+*  A: Area of cell mask
+*  r_center: geometrical center of the cell (global coordinates)
 *         box: coordinates of box surrounding cell (along e1 and e2 with length and width of the cell)
 *         xaxis: coordinates of major principal axis (end and start point)
 *         yaxis: coordinates of minor principal axis  (end and start point)
