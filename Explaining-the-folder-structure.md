@@ -10,6 +10,7 @@ Each directory segmented by SuperSegger contains the following :
     * [name]_t*_err.mat : created at the linking step of segmentation for time 
     
 The following files in the ‘seg’ directory are hidden and are used to continue the segmentation from the last successful step:
+
     * .trackOptiStripSmall-Step1.mat: trackOptiStripSmall ran successfully
     * .trackOptiLinkCell-Step2.mat: trackOptiLink ran successfully
     * .trackOptiSkipMerge-Step2merge.mat : trackOptiSkipMerge-merge was ran.
