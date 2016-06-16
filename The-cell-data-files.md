@@ -19,7 +19,7 @@ Each single-cell file has the following information:
 * The first frame of the cell : data.CellA{1}
 
 
-** data.CellA{1}.**
+** data.CellA{1} = **
  * xx: coordinates of padded bounding box in x -axis
  * yy: coordinates padded bounding box in y -axis
  * mask: logical (1 and 0) image of the cell mask, unoriented
