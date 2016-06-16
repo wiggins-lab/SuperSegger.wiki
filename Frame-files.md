@@ -80,17 +80,17 @@ For cellprops3 the fields in info are the following :
 > 1. neck width
 > 1. maximum of the short axis of the region
 > 1. variance of the short axis of the region
-> 1. average of width sin pi s/S
-> 1. average of width sin pi 2s/S
-> 1. average ofwidth sin pi 3s/S
+> 1. mean of width sin pi s/S
+> 1. mean of width sin pi 2s/S
+> 1. mean of width sin pi 3s/S
 > 1. RoundIndOver
 > 1. RoundIndUnder
 > 1. Area
 > 1. max dtheta^2
-> 1. <theta sin pi s/2S >
-> 1. <theta sin pi s/S  >
-> 1. <theta sin pi 3s/2S>
-> 1. <theta sin pi 2s/S >
+> 1. mean of theta sin pi s/2S
+> 1. mean of theta sin pi s/S
+> 1. mean of theta sin pi 3s/2S
+> 1. mean of theta sin pi 2s/S
 > 1. 1/long axis
 > 1. 1/mean short axis
 > 1. Min End Width
