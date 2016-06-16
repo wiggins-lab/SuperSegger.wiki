@@ -16,6 +16,11 @@ To create bivariate histograms, the gateHistDot function is used. This function 
                                                 
 Example: To investigate the relationship between cell birth length and cell birth width (in columns 10 and 12 of the data matrix), use `gateHistDot(clist, [10,12])` to view a bivariate histogram of cell birth length and width.
 
+
+# Using the Time-Clist
+The 3D clist can be found at `clist.data3D`, which is a 3D matrix of [Cells x 3DClist Dimensions x Time frames]. The names of the fields can be found  under ``clist.def3d'``. To plot something from the time clist you can use : plotClist3D(clist,ind) where ind is the index of the definition you are interested in.
+
+
 # Setting Gates on the Clist                        
 
 To set gates for a single variable independently, the gateMake function is used. The gateMake function accepts the initial Clist and the column number of the desired cell characteristic as inputs. It then generates a histogram of the characteristic values. This histogram is interactive; the user may click on the lower and upper limits of desired values in the histogram. It then outputs the Clist with an added field, entitled ”gate,” carrying information about which characteristic has been gated, and what they cutoff values are.
