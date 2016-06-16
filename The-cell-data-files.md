@@ -3,6 +3,10 @@
 
 For each cell a separate .mat file is created with a separate id under the xy#/cell/ directory. Files starting with a **capital letter ‘C’** went through a full cell cycle (birth and death/division), where as a small ‘c’ indicates a non full cell cycle.
 
+<p align = center>
+<img src = "http://mtshasta.phys.washington.edu/website/images/image15.jpg" width = 500>
+</p>
+
 Each single-cell file has the following information:         
 * CellA: a cell array with frame-by-frame information (details below)  
 * death: frame at which the cell divided or disappeared
