@@ -102,6 +102,7 @@ Since there are so fewer regions than segments to train, it is helpful to genera
 Notice that many of the regions are now combinations of true regions.  Again, dark blue represents an agreed OFF region and dark red represents agreed ON region.  Again, since this data set is trained fairly well, funky huge regions are turned off and cell-shaped regions are turned on.  
 
 * Optimize the region parameters
+
 Next, click on train regions. The computer will now try to adjust the weights of a second neural network on the region parameters to best match your choices of true and false regions.  A window similar to before should open showing the process.
 
 ###  Using the new constants
