@@ -1,7 +1,13 @@
 All the methods and their documentation can be found at http://mtshasta.phys.washington.edu/website/superSegger/index.html
+
 The general flow is the following :
 
+<p align = center>
+<img src = "http://mtshasta.phys.washington.edu/website/images/image07.png">
+</center>
+
 A general overview of the main functions :
+
 
 ## Main Function
 * BatchSuperSeggerOpti: runs everything from start to finish. It call the functions that align the images, set up the directory structure and segment the images, and then calls trackOpti which does the rest.
@@ -53,10 +59,11 @@ Fluorescence foci identification
 * gateHist : makes a histogram for the list of cells
 * gateHistDen : makes a histogram for the list of cells
 * gateHistDot : plots dot plot of two quantities in the clist.
+* plotClist3D : plots dot plot of two quantities in the clist.
 * makeCellMovie : creates a movie for a single cell file
 * makeConsensusArray : computes consensus fluorescence localization
-* makeConsensusImage : creates the consensus fluorescence localization images
-* makeConsensusKymo : creates a consensus kymograph
+* makeConsensusImage : creates the consensus fluorescence localization images from output of makeConsensusArray
+* makeConsensusKymo : creates a consensus kymograph from output of makeConsensusArray
 * makeFrameMosaic : creates a tower for a single cell.
 * makeFrameStripeMosaic : creates a long stripe with all the cell towers.
 * makeKymoMosaic : creates a mosaic kymograph of multiple cells.
