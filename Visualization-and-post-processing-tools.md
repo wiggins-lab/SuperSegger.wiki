@@ -26,7 +26,7 @@ The image directory shows the current folder presented which was set initially, 
 
 
 * Find cell #: Marks with an yellow X on the screen where the cell with the id number # is located.
-* IDs: Displays the ID numbers of the cells on the image.
+* IDs: Displays the ID numbers of the cells on the image (shown above in panel A).
 * Regions: Displays the ID numbers of the regions instead of the cells on the image.
 * Cell poles: Old poles are marked with a ‘o’, new poles with a ‘*’, and the sisters are linked with a line from their centroids.
 * Complete cell cycles: Uses only cells where a complete cell cycle was observed (both birth and division) in the post-processing calculations. It also creates a gate that gates for full cell cycle (stat0 = 2).
