@@ -74,24 +74,25 @@ There is also an err file for each time frame and in each xy position. The err f
   * info: the fields used for scoring the regions. The fields can vary according to the scoring function used in CONST.regionScoreFun.fun. The names of the fields should be at CONST.regionScoreFun.names.
 
 For cellprops3 the fields in info are the following : 
-1. long axis of the region
-1. mean of the short axis of the region
-1. neck width
-1. maximum of the short axis of the region
-1. variance of the short axis of the region
-1. <width sin pi s/S >
-1. <width sin pi 2s/S>
-1. <width sin pi 3s/S>
-1. RoundIndOver
-1. RoundIndUnder '
-1. Area
-1. max dtheta^2
-1. <theta sin pi s/2S >
-1. <theta sin pi s/S  >
-1. <theta sin pi 3s/2S>
-1. <theta sin pi 2s/S >
-1. 1/long axis
-1. 1/mean short axis
-1. Min End Width
-1. round end min
-1. round end max
+
+> 1. long axis of the region
+> 1. mean of the short axis of the region
+> 1. neck width
+> 1. maximum of the short axis of the region
+> 1. variance of the short axis of the region
+> 1. <width sin pi s/S >
+> 1. <width sin pi 2s/S>
+> 1. <width sin pi 3s/S>
+> 1. RoundIndOver
+> 1. RoundIndUnder '
+> 1. Area
+> 1. max dtheta^2
+> 1. <theta sin pi s/2S >
+> 1. <theta sin pi s/S  >
+> 1. <theta sin pi 3s/2S>
+> 1. <theta sin pi 2s/S >
+> 1. 1/long axis
+> 1. 1/mean short axis
+> 1. Min End Width
+> 1. round end min
+> 1. round end max
