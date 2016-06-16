@@ -5,6 +5,10 @@ The benefit of using git is that you can easily obtain the new version of the co
 * Go to the directory where you would like the code to reside
 * Type : git clone https://github.com/paulWigginsLab/SuperSegger.git
 
+
+** Sample files and bootcamp**
+You can download a sample time lapse file and some scripts showing the functionality of SuperSegger at http://mtshasta.phys.washington.edu/website/ssodownload.php.
+
 **Setting the Path**
 
 In order for Matlab to be able to find the different pieces of the code the SuperSeggerRelease folder needs to be in your path. In the Home tab, in the Environment section, click Set Path. The Set Path dialog box appears. Click add folder with subfolders and add the SuperSeggerRelease folder.
