@@ -7,6 +7,7 @@ The benefit of using git is that you can easily obtain the new version of the co
 
 
 ** Sample files and bootcamp**
+
 You can download a sample time lapse file and some scripts showing the functionality of SuperSegger at http://mtshasta.phys.washington.edu/website/ssodownload.php.
 
 **Setting the Path**
