@@ -18,7 +18,7 @@ Example: To investigate the relationship between cell birth length and cell birt
 
 
 # Using the Time-Clist
-The 3D clist can be found at `clist.data3D`, which is a 3D matrix of [Cells x 3DClist Dimensions x Time frames]. The names of the fields can be found  under ``clist.def3d'``. To plot something from the time clist you can use : plotClist3D(clist,ind) where ind is the index of the definition you are interested in.
+The 3D clist can be found at `clist.data3D`, which is a 3D matrix of [Cells x 3DClist Dimensions x Time frames]. The names of the fields can be found  under ``clist.def3d'``. To plot something from the time clist you can use : `plotClist3D(clist,ind)` where ind is the index of the definition you are interested in.
 
 
 # Setting Gates on the Clist                        
