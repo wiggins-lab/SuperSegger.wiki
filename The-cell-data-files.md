@@ -18,7 +18,7 @@ Each single-cell file has the following information:
 * contactHist: number of neighboring cells
 * The first frame of the cell : data.CellA{1}
 
-* data.CellA{1}.
+* ** data.CellA{1}.**
  * xx: coordinates of padded bounding box in x -axis
  * yy: coordinates padded bounding box in y -axis
  * mask: logical (1 and 0) image of the cell mask, unoriented
@@ -43,34 +43,37 @@ Each single-cell file has the following information:
  * stat0: 0  if cell birth was not observed, 1 if cell birth was observed but no good division at the end of the lifetime, 2 if good cell birth and division were observed.
 
 The coord field contains a lot of cell specific info related to cell coordinates:
-data.CellA{1}.coord =
+**data.CellA{1}.coord =**
 *  A: Area of cell mask
 *  r_center: geometrical center of the cell (global coordinates)
-*         box: coordinates of box surrounding cell (along e1 and e2 with length and width of the cell)
-*         xaxis: coordinates of major principal axis (end and start point)
-*         yaxis: coordinates of minor principal axis  (end and start point)
-*         I: Moment of inertia of cell mask
-*         e1: major principal axis unit vector
-*         e2: minor principal axis unit vector
-*         rcm: position of center of mass for the cell mask (global coordinates)
-*  
+*  box: coordinates of box surrounding cell (along e1 and e2 with length and width of the cell)
+*  xaxis: coordinates of major principal axis (end and start point)
+*  yaxis: coordinates of minor principal axis  (end and start point)
+*  I: Moment of inertia of cell mask
+*  e1: major principal axis unit vector
+*  e2: minor principal axis unit vector
+*  rcm: position of center of mass for the cell mask (global coordinates)
+
 The pole field contains info pertaining to the cell pole and pole ages:
-data.CellA{1}.pole =
-      *  e1: major principal axis unit vector
-*        op_ori: 1 if old pole is in the direction of e1, -1 if the old pole is in the opposite direction.
-*        op_age: age of old pole in cell cycles, NaN if no birth is observed
-*        np_age: age of new pole in cell cycles
+**data.CellA{1}.pole =**
+*  e1: major principal axis unit vector
+*  op_ori: 1 if old pole is in the direction of e1, -1 if the old pole is in the opposite direction.
+*  op_age: age of old pole in cell cycles, NaN if no birth is observed
+*  np_age: age of new pole in cell cycles
  
-The locus field contains info from locus fitting
-data.CellA{1}.locus1(1) =
-    *   r: locus position (global coordinates)
-*       score: score from focus fitting (Intensity / Intensity_std_b)
-*       intensity: raw intensity
-*       shortaxis: focus position along the cell’s short axis in local coordinates (0 is the cell center)
-*       longaxis: focus position along the cell’s long axis in local coordinates (0 is the cell center)
+The locus field contains info from foci fitting :
+**data.CellA{1}.locus1(1) =**
+*  r: locus position (global coordinates)
+*  score: score from focus fitting (Intensity / Intensity_std_b)
+*  intensity: raw intensity
+*  shortaxis: focus position along the cell’s short axis in local coordinates (0 is the cell center)
+*  longaxis: focus position along the cell’s long axis in local coordinates (0 is the cell center)
+
 The fluor field contains statistics about the fluorescence ;
-* fl1.sum : sum of fluorescence
-* fl1.r : the coordinates of the center of mass of the fluorescence
-* fl1.Ixx : 2nd moment of fluorescence along X
-* fl1.Iyy : 2nd moment of fluorescence along X
-* fl1.Ixy : 2nd moment of fluorescence along XY
+**data.CellA{1}.fl1 =**
+
+* sum : sum of fluorescence
+* r : the coordinates of the center of mass of the fluorescence
+* Ixx : 2nd moment of fluorescence along X
+* Iyy : 2nd moment of fluorescence along X
+* Ixy : 2nd moment of fluorescence along XY
