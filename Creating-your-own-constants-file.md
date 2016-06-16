@@ -91,7 +91,13 @@ Regions are defined as areas entirely closed by ON segments.  Ultimately, the ce
 
 *  Create bad examples of regions
 
-Since there are so fewer regions than segments to train, it is helpful to generate intentionally bad data and see how well the algorithm can recognize it. Click on create bad regions. This will randomly turn on and off segments to create fake region maps, e.g.
+Since there are so fewer regions than segments to train, it is helpful to generate intentionally bad data and see how well the algorithm can recognize it. Click on create bad regions. This will randomly turn on and off segments to create fake region maps as shown below on the right panel.
+
+
+<p align=center>
+<img src = "http://mtshasta.phys.washington.edu/website/images/region_training.png" width = 500>
+</p>
+
 
 Notice that many of the regions are now combinations of true regions.  Again, dark blue represents an agreed OFF region and dark red represents agreed ON region.  Again, since this data set is trained fairly well, funky huge regions are turned off and cell-shaped regions are turned on.  
 
