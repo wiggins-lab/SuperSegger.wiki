@@ -29,6 +29,7 @@ All the rest of the functions for segmentation are called from this function.  A
 
 ## Deleting small regions
 * trackOptiStripSmall : This removes regions that are far too small to be real, typically bubbles, dust, or minicells and fills in the holes in cells.
+
 ## Region linking and error resolution
 * trackOptiLinkCellMulti: assigns each cell or pair of cells in the previous frame to a cell or pair of cells in the next frame. It assigns the same ID to a cell lineage, identifies a division event or changes segments if there is an assignment error. If there a change in segments is made it re-links the new regions and re-does the error resolution and ID assignment.
 * multiAssignmentFastOnlyOverlap : It assigns one cell to one or two cells according to the overlap area between the two frames. It uses the area change to decide whether one or more cells should be assigned. Faster than the next method, but fails if the overlap between cells is not high, for example in low frame rate or the edges of a big colony.
