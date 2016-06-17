@@ -9,6 +9,11 @@ The general flow is the following :
 A general overview of the main functions :
 
 
+## GUIS
+* superSeggerGUI : to change names, crop images and start segmentation.
+* superSeggerViewerGUI : used for viewing the results of segmentation and post processing analysis.
+* trainingGUI : to train new segmentations parameters (Constants).
+
 ## Main Function
 * BatchSuperSeggerOpti: runs everything from start to finish. It call the functions that align the images, set up the directory structure and segment the images, and then calls trackOpti which does the rest.
 
@@ -54,7 +59,7 @@ Fluorescence foci identification
 * trackOptiCellFiles : creates all the cell files in the cell/ directory. An easy way to see if segmentation completed successfully is to check whether or not the cell directory has any cell files.
 
 ## Visualization tools
-* superSeggerViewer : viewing the results of segmentation and using post processing tools.
+* superSeggerViewerGUI : used for viewing the results of segmentation and post processing analysis.
 
 ## Post-Processing tools
 * gateHist : makes a histogram for the list of cells
