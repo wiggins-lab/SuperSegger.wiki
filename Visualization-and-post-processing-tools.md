@@ -59,7 +59,7 @@ Opens another gui that will allow you to turn on and off segments (shown below).
 </p>
 
 ## Output options
-Double click on the options to view the result. Some of the options may not appear if you did not run segmentation all the way through.
+**Double click** on the options to view the result. Some of the options may not appear if you did not run segmentation all the way through.
 
 <p align = center>
 <img src = "http://mtshasta.phys.washington.edu/website/images/output_fig_horiz.png">
