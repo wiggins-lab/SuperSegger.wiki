@@ -17,7 +17,7 @@ The GUI is divided into five panels: Main menu, display options, link options, o
 ### Main menu
 
 Here you can go to the previous or the next frame. This is also possible by using the left and the right arrow key (make sure your mouse is an arrow), respectively. You can also type in a specific frame number that you want to display.
-The image directory shows the current folder presented which was set initially, and can be changed by using the folder icon ((<img src = "http://mtshasta.phys.washington.edu/website/images/image11.png" width = 20>)) at the top left. The channel is 0 for phase images and 1, 2, 3, etc. for fluorescence images. Finally, the xy directory corresponds to the xy directory presented.
+The image directory shows the current folder presented which was set initially, and can be changed by using the folder icon (<img src = "http://mtshasta.phys.washington.edu/website/images/image11.png" width = 20>) at the top left. The channel is 0 for phase images and 1, 2, 3, etc. for fluorescence images. Finally, the xy directory corresponds to the xy directory presented.
 
 ### Display options
 <p align = center>
