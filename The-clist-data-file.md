@@ -1,4 +1,7 @@
-This file stores single-value (non-time dependent) information about the cells, e.g. mean fluorescence, number of neighbors, birth time, etc. It can be used to gate cells on specific parameters without having to load every cell file, but can also be used for visualizing single value information for your dataset. An individual clist is stored in each xy directory.
+The clist file has two matrices : clist.data and clist.data3D.
+ 
+The **clist.data** matrix stores single-value (non-time dependent) information about the cells, e.g. mean fluorescence, number of neighbors at birth, birth time, long axis length at birth etc. It can be used to gate cells on specific parameters without having to load every cell file, but can also be used for visualizing single value information for your dataset. An individual clist is stored in each xy directory.
+
 The initial clist quantities stored can be obtained by typing clist.def’.
 
 Here is what is currently in the clist : 
@@ -104,3 +107,4 @@ Here is what is currently in the clist :
 
 > 
 
+The **clist.data3D** or Time-Clist is a 3D matrix which contains [Cells x 3DClist Dimension x Time frames]. It contains a quantity for each cell and each time frame. Examples of quantities included are average fluorescence, long axis length, area. The names of the fields can be found under clist.def3d'.
