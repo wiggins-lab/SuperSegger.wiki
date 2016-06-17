@@ -15,7 +15,7 @@ The following files in the ‘seg’ directory are hidden and are used to contin
     * .trackOptiStripSmall-Step1.mat: trackOptiStripSmall ran successfully
     * .trackOptiLinkCell-Step2.mat: trackOptiLink ran successfully
     * .trackOptiSkipMerge-Step2merge.mat : trackOptiSkipMerge ran successfully (only if skip>1)
-    * .trackOptiLinkCell-Step2merge.mat : trackOptiLink after mergining ran successfully (only if skip>1)
+    * .trackOptiLinkCell-Step2merge.mat : trackOptiLink (if skip>1) ran successfully 
     * .trackOptiFluor-Step4.mat : trackOptiFluor ran successfully
     * .trackOptiMakeCell-Step5.mat : trackOptiMakeCell ran successfully
     * .trackOptiCellMarker-Step3.mat : trackOptiCellMarker ran successfully 
