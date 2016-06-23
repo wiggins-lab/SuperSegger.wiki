@@ -10,5 +10,5 @@ http://mtshasta.phys.washington.edu/website/SuperSegger.php
 It includes documentation on the methods as well as a web trial version of SuperSegger.
 
 <p align = center>
-<img src ="http://mtshasta.phys.washington.edu/website/images/image19.png" width = 400>
+<img src ="http://mtshasta.phys.washington.edu/website/images/treeColony.png" width = 500>
 </p>
