@@ -2,7 +2,7 @@
 <h2> Welcome to the SuperSegger wiki!</h2>
 
 
-This is the protocol for using SuperSegger.
+Use the sidebar to the right for information on how to use SuperSegger.
 
 The SuperSegger website can be found at :
 http://mtshasta.phys.washington.edu/website/SuperSegger.php
