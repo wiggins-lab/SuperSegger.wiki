@@ -22,16 +22,16 @@ A seg file is created for each time frame and in each xy position, during the fi
 > 1. the mean phase intensity on the seg
 > 1. area of the segment
 > 1. the mean second d of the phase normal to the seg
-> 1. second d of the phase normal to the seg at the min pixel
-> 1. second d of the phase parallel to the seg at the min pixel
+> 1. second derivative of the phase normal to the seg at the min pixel
+> 1. second derivative of the phase parallel to the seg at the min pixel
 > 1. min area of neighboring regions
 > 1. max area of neighboring regions
 > 1. min lengths of the minor axis of the neighboring regions
 > 1. max lengths of the minor axis of the neighboring regions
 > 1. min lengths of the major axis of the neighboring regions
 > 1. max lengths of the major axis of the neighboring regions
-> 1. length of minor axis
-> 1. length of major axis
+> 1. length of minor axis of the segment
+> 1. length of major axis of the segment
 > 1. square of length of major axis
 > 1. max length of region projected onto the major axis segment
 > 1. min length of region projected onto the major axis segment
