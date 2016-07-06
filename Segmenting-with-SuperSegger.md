@@ -10,9 +10,9 @@ To run the GUI type superSeggerGui in the console window. A window will pop up w
 </p>
 ### Images
 
-All your images need to be in monochromatic and in *.tif format
+* All your images need to be in monochromatic and in *.tif format
 
-Your images need to be converted to our file naming convention (NIS Elements format)
+* Your images need to be converted to our file naming convention (NIS Elements format)
 
 The file naming convention we use [somebasename]t[number]xy[number]c[number].tif , where the numbers are after t are the time frames,  after xy are for the different timelapse positions, and after c are the different channels respectively (c1 are the phase images, c2 onwards are the fluorescence channels), eg MG1655_t001xy1c1.tif.
 
@@ -22,20 +22,38 @@ If your images do not have this naming format you can use the GUI to convert the
 
 * basename : name you want your images to be named eg. 'date-strain'.
 
-* time prefix : string before the number that indicated the time frame in your filenames.
+* time prefix : characters before the number that indicates the time frame in your filenames.
 
-* time suffix: string after the number that indicated the time frame in your filenames.
+* time suffix: characters after the number that indicates the time frame in your filenames.
 
-* xy prefix: string before the number that indicated the xy position in your filenames.
+* xy prefix: characters before the number that indicates the xy position in your filenames.
 
-* xy suffix: string before the number that indicated the xy position in your filenames.
+* xy suffix: characters before the number that indicates the xy position in your filenames.
 
-* channelNames : this indicates the channels names in your filenames {'BF','GFP'}.
+* channelNames : this indicates the channels names in your filenames eg. {'BF','GFP'}.
 
-        
 If both the prefix and suffix are left blank the number 1 is set as default.
-For example if your images are named as : strain_ffffff00t_BF.tif, strain_ffffff00t_GFP.tif by calling convertImageNames(dirname, base, ‘_’, ‘t’, ‘’,’’, {‘BF’,’GFP’} ), the images will be renamed as basexy1tffffff00c1.tif and basexy1tffffff00c2.tif
-        
+
+Examples: 
+
+1) strain_0001t_BF.tif, strain_0001t_GFP.tif 
+* time prefix : _
+* time suffix : t_
+* xy prefix : 
+* xy suffix : 
+* channelNames : BF,GFP
+
+The images will be renamed to basexy1t001c1.tif and basexy1t001c2.tif
+
+2) strain_pos1-p-0001.tif
+* time prefix : -
+* time suffix : .tif
+* xy prefix : pos
+* xy suffix: -
+* channelNames : -p-
+
+The image will be renamed to strain_xy1t0001c1.tif.
+           
 ###  Select Constants
 
 The next step is to load the segmentations parameters that are suitable for your dataset. This is done from the list of constants or from loadConstants.
@@ -49,8 +67,8 @@ If you do not know which parameters to use you can use the following code to see
 
 ### Modifying Constants parameters :
 
-The next step is to modify the segmentation parameters of better fit your needs. Some parameters you may want to modify are the following :
-    *     
+The next step is to modify the segmentation parameters of better fit your needs. Some parameters you may want to modify are the following : 
+  
 * Parallel flag :  runs the segmentation code in multiple cores, decreasing the processing duration.You must have the parallel processing toolbox to use this (default = false)
 
 * Foci (CONST.trackLoci.numSpots) : For superSegger to find fluorescent foci you need to set the number of maximum foci to be fit in each cell per fluorescence channel (default [0 0]. a value of [5 1] find up to 5 foci in the first fluorescent channel, and 1 in the second)
