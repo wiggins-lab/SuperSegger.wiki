@@ -30,22 +30,24 @@ If both the prefix and suffix are left blank the number 1 is set as default.
 Examples: 
 
 1) strain_0001t_BF.tif, strain_0001t_GFP.tif 
+* basename : name of your choice.
 * time prefix : _
 * time suffix : t_
 * xy prefix : 
 * xy suffix : 
 * channelNames : BF,GFP
 
-The images will be renamed to basexy1t001c1.tif and basexy1t001c2.tif
+The images will be renamed to [basename]t001xy1c1.tif and [basename]t001xy1c2.tif
 
 2) strain-pos1-p-0001.tif, strain-pos1-g-0001.tif
+* basename : name of your choice.
 * time prefix : -
 * time suffix : .tif
 * xy prefix : pos
 * xy suffix: -
 * channelNames : -p-,-g-
 
-The image will be renamed to strain_xy1t0001c1.tif and  strain_xy1t0001c2.tif.
+The image will be renamed to [basename]t0001xy1c1.tif and  [basename]t0001xy1c2.tif.
            
 ###  Select Constants
 
