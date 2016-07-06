@@ -19,17 +19,11 @@ The file naming convention we use [somebasename]t[number]xy[number]c[number].tif
 If your images do not have this naming format you can use the GUI to convert the names. The different fields are :
 
 * dirname : directory where the .tif images are.
-
 * basename : name you want your images to be named eg. 'date-strain'.
-
 * time prefix : characters before the number that indicates the time frame in your filenames.
-
 * time suffix: characters after the number that indicates the time frame in your filenames.
-
 * xy prefix: characters before the number that indicates the xy position in your filenames.
-
 * xy suffix: characters before the number that indicates the xy position in your filenames.
-
 * channelNames : this indicates the channels names in your filenames eg. {'BF','GFP'}.
 
 If both the prefix and suffix are left blank the number 1 is set as default.
@@ -45,12 +39,12 @@ Examples:
 
 The images will be renamed to basexy1t001c1.tif and basexy1t001c2.tif
 
-2) strain_pos1-p-0001.tif
+2) strain-pos1-p-0001.tif, strain-pos1-g-0001.tif
 * time prefix : -
 * time suffix : .tif
 * xy prefix : pos
 * xy suffix: -
-* channelNames : -p-
+* channelNames : -p-,-g-
 
 The image will be renamed to strain_xy1t0001c1.tif.
            
