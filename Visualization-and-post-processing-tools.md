@@ -2,8 +2,7 @@
 # Visualization of data and interactive post processing
 
 ## Initialize
-
-In order to load the gui version, type superSeggerViewerGui in the console window. 
+superSeggerViewerGui can be used to visualize the data after they have been segmented, and create plots, histograms and other analysis figures. In order to load the gui version, type superSeggerViewerGui in the console window. 
 Start then by selecting an image directory by pressing the folder icon at the top left (<img src = "http://mtshasta.phys.washington.edu/website/images/image11.png" width = 20>). This will open something similar to this:
 
 <p align = center>
