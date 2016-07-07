@@ -3,7 +3,7 @@ You can download the code either by downloading the zip file from the repository
 The benefit of using git is that you can easily obtain the new version of the code if there are improvements or bug fixes later on. In order to obtain the git repository:
 * Open a terminal window
 * Go to the directory where you would like the code to reside (using `cd directory-path`)
-* Type :` git clone https://github.com/paulWigginsLab/SuperSegger.git`
+* Type :` git clone https://github.com/wiggins-lab/SuperSegger.git`
 
 After you have downloaded the code, to obtain the newest version of the code you can go to the directory where the code is and type : `git pull`.
 
