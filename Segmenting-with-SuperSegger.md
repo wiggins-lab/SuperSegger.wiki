@@ -1,6 +1,5 @@
 ## Pre-segmentation
-
-Before you start segmenting the images you need to rename the images with the correct file naming convention and choose the correct segmentation parameters (or train your own look at section Creating your own constants functions).
+Our software automatically segments your images, identifies the regions in the image that correspond to cells, links the cells from frame to frame, and calculates a variety of cellular characteristics. In order for the software to run, the user needs to rename your images to the correct file naming convention and choose the correct segmentation parameters (or train your own look at section Creating your own constants functions).
 
 All the pre-segmentation settings can be set by using our GUI (Graphical User Interface) or modifying processExp (dirname).  If you are using processExp set all the settings above to the wished settings and then save the new file.
 To run the GUI type superSeggerGui in the console window. A window will pop up with the segmentation options.
@@ -8,7 +7,8 @@ To run the GUI type superSeggerGui in the console window. A window will pop up w
 <p align="center">
 <img src="http://mtshasta.phys.washington.edu/website/images/image28.png" width="400"/>
 </p>
-### Images
+
+### Image Requirements
 
 * All your images need to be in monochromatic and in *.tif format
 
