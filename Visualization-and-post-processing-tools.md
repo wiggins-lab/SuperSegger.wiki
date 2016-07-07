@@ -27,23 +27,28 @@ The image directory shows the current folder presented which was set initially, 
 * Find cell #: Marks with an yellow X on the screen where the cell with the id number # is located.
 * IDs: Displays the ID numbers of the cells on the image (shown above in panel A).
 * Regions: Displays the ID numbers of the regions instead of the cells on the image.
-* Cell poles: Old poles are marked with a ‘o’, new poles with a ‘*’, and the sisters are linked with a line from their centroids.
-* Complete cell cycles: Uses only cells where a complete cell cycle was observed (both birth and division) in the post-processing calculations. It also creates a gate that gates for full cell cycle (stat0 = 2).
-* False color: Displays fluorescence in false color (shown above in panel F).
-* Filtered fluor: Filters the background fluorescence in the image shown (shown above in panel C).
-* Foci scores: Shows the score of the foci fit to fluorescence (shown above in panel B and C).
-* Log view: Shows log of fluorescence to reduce variation at high intensity.
-* Cell outline: Shows the outlines of all the cells.
 * Cell fill: Displays filled cell regions. The different colors indicate the different states/errors of the cells (shown above in panel A).
   * Blue: Cells where both birth and division are observed (stat0 = 2).
   * Turquoise: Cells born from a good division but did not end to a good division (stat0 = 1).
   * Green: Cells of which a birth was not observed (strays or first frame cells).
   * Purple: Cells that had errors during linking.
   * Red outline: Cels which will divide on the next frame or have just divided.
-* Region scores: Shows region scores. Scores are from 50 to -50, with 50 indicating a good region/cell.
-* Use regions: Uses the segmentation frame files instead of the error files (displays initial segmentation data and shows region numbers instead of cells).
-* Composite : displays a composite image with all fluorescence channels found. Uses the color order in the constants (CONST.view.fluorcolor).
+* Cell outline: Shows the outlines of all the cells.
+* Phase : Diplays the phase image when checked, and the mask when not checked. 
+* Phase edit box : 0 - 1 weight of phase/mask image. 
+
+* Cell poles: Old poles are marked with a ‘o’, new poles with a ‘*’, and the sisters are linked with a line from their centroids.
+* Complete cell cycles: Uses only cells where a complete cell cycle was observed (both birth and division) in the post-processing calculations. It also creates a gate that gates for full cell cycle (stat0 = 2).
+
 * Legend : displays a legend for the poles and cell fill.
+* Region scores: Shows region scores. Scores are from 50 to -50, with 50 indicating a good region/cell.
+* Use seg files: Uses the initial segmentation frame files, which are made before linking instead of the final frame files (error files). It shows region numbers instead of cells.
+
+* False color: Displays fluorescence in false color (shown above in panel F).
+* Filtered fluor: Filters the background fluorescence in the image shown (shown above in panel C).
+* Foci scores: Shows the score of the foci fit to fluorescence (shown above in panel B and C).
+* Log view: Shows log of fluorescence to reduce variation at high intensity.
+* Composite : displays a composite image with all fluorescence channels found. Uses the color order set in the constants (CONST.view.fluorcolor).
 
 ##Link options
 * Show linking: Displays lines from centroid to centroid from this frame to the previous and next frame.
