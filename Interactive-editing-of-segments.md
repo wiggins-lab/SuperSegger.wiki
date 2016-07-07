@@ -9,4 +9,4 @@ In SuperSeggerViewer click on ‘edit segments’. A window similar to the one s
 
 
 
-If you want your modifications to be reflected on the cell files you will have to re-run the parts of SuperSegger that run after segmentation (linking, making the clist and cell files etc). Click re-link on the same panel which will runs trackOpti (linking, cell characteristics calculations and making cell files and clist) from the beginning.
+If you want your modifications to be reflected on the cell files you will have to re-run the parts of SuperSegger that run after segmentation (linking, making the clist and cell files etc). Click re-link on the same panel which will runs linking, cell characteristics calculations and making cell files and clist.
