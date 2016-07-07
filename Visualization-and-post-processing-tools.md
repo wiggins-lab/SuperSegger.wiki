@@ -85,8 +85,7 @@ Opens another gui that will allow you to turn on and off segments (shown below).
 * TimeClist: Displays how the cells change in time (frame). (Shown in panel H above).
 * Move gated cells: Moves cell files that are not within the gated limits to a separate folder.
 * Plot two clists: Opens a dialog box where you can select two quantities in the clist. This will then display a bivariate histogram (dot plot) of these two quantities. (Shown in panel G above).
-* Clist for all xy: Loads all clists for all xy positions and gates them using the gate currently made.
-* Clear all gates: Deletes all gates made.
-* Clear specific gate: Delete a specific gate.
+* Clist for all xy: It creates a combined clist for all xy positions and saves it in the main directory as clist_comp.mat.
+* Clear gates: Deletes all gates made. If there is a number to the edit box next to it, it clears that specific gate.
 * Exclude ids (from img): Excludes / Gates a space separated list of cell ID numbers in the outputs and image outlines. You can either type in the cell ID numbers that you want to exclude or you can select them by activating the ‘from img’ and then pressing on the image.
 * Include ids (from img): Only the cells with ID numbers in the given space separated list are included in the outputs and outlined in the image. You can either type in the cell ID numbers that you want to include or you can select them by activating the ‘from img’ and then pressing on the image.
