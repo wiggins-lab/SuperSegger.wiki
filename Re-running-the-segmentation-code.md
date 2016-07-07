@@ -28,12 +28,11 @@ An easy way to do this is by using the startEnd variable in BatchSuperSeggerOpti
 > 10 : cell files.
 
 For example, if you only want to run again the foci finding section, and you want those changed to be reflected in the cell files and clist, you can use : 
-> % set dirname, and load constants of your choice
->
->  clean_flag = 1
->
->  skip = 1;
->
->  startEnd = [7 10];
->
->  BatchSuperSeggerOpti(dirname,skip,clean_flag,CONST,startEnd)
+
+```matlab
+ % set dirname, and load constants of your choice
+clean_flag = 1
+skip = 1;
+startEnd = [7 10];
+BatchSuperSeggerOpti(dirname,skip,clean_flag,CONST,startEnd)
+```
