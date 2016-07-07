@@ -4,6 +4,8 @@
 ### Using SuperSegger
 * [Download SuperSegger](https://github.com/paulWigginsLab/SuperSegger/wiki/Download-SuperSegger)
 * [Segmenting your images](https://github.com/paulWigginsLab/SuperSegger/wiki/Segmenting-with-SuperSegger)
+ * [Image Requirements] (https://github.com/wiggins-lab/SuperSegger/wiki/Segmenting-with-SuperSegger#images)
+ * [Constants] (https://github.com/wiggins-lab/SuperSegger/wiki/Segmenting-with-SuperSegger#select-constants)
 
 ### Post-processing 
 * [SuperSeggerViewer](https://github.com/paulWigginsLab/SuperSegger/wiki/Visualization-and-post-processing-tools)
