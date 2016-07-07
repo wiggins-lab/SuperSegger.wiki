@@ -6,16 +6,26 @@
 * For the code to continue from the last successful step if it is stopped abruptly, it creates some hidden files after every successful step. These files are in each xy directory, under the seg directory, and they have the format .trackOpti* (note the period before, you’ll have to have the hidden files visible to see those) 
 
 An easy way to do this is by using the startEnd variable in BatchSuperSeggerOpti, with the clean_flag = 1.  This will clean/remove all the selected steps in startEnd and run that code again. The startEnd accepts as the first entry the beginning step and as the second entry the final step. The different steps are the following :
-1 : alignment
-2 : segmentation, 
-3 : stripping, 
-4 : linking,
-5 : cell marker, 
-6 : fluor, 
-7 : foci, 
-8 : cellA structrues, 
-9 : clist, 
-10 : cell files.
+
+> 1 : alignment
+
+> 2 : segmentation, 
+
+> 3 : stripping, 
+
+> 4 : linking,
+
+> 5 : cell marker, 
+
+> 6 : fluor, 
+
+> 7 : foci, 
+
+> 8 : cellA structrues, 
+
+> 9 : clist, 
+
+> 10 : cell files.
 
 For example, if you only want to run again the foci finding section, and you want those changed to be reflected in the cell files and clist, you can use : 
 > % set dirname, and load constants of your choice
