@@ -4,9 +4,8 @@ In SuperSeggerViewer click on ‘edit segments’. A window similar to the one s
 
 
 <p align = center>
-<img src = "http://mtshasta.phys.washington.edu/website/images/image13.png" width = 500>>
+<img src = "http://mtshasta.phys.washington.edu/website/images/image13.png" width = 400>>
 </p>
 
 
-
-If you want your modifications to be reflected on the cell files you will have to re-run the parts of SuperSegger that run after segmentation (linking, making the clist and cell files etc). To do that, click re-link on the same window panel.
+If you want your modifications to be reflected on the cell files you will have to **re-run the parts of SuperSegger that run after segmentation (linking, making the clist and cell files etc)**. To do that, click re-link on the same window panel.
