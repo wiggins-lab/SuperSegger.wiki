@@ -15,8 +15,9 @@ To run the GUI type superSeggerGui in the console window. A window will pop up w
 * Your images need to be converted to our file naming convention (NIS Elements format)
 
 The file naming convention we use [somebasename]t[number]xy[number]c[number].tif , where the numbers are after t are the time frames,  after xy are for the different timelapse positions, and after c are the different channels respectively (c1 are the phase images, c2 onwards are the fluorescence channels), eg MG1655_t001xy1c1.tif.
+The program can segment images for snapshots (i.e. if t is missing from the filename, [somebasename]xy[number]c[number].tif) or for one xy position (i.e. if xy is missing from the filename [somebasename]t[number]c[number].tif).
 
-If your images do not have this naming format you can use the GUI to convert the names. The different fields are :
+If your images do not have this name format you can use the GUI to convert the names. The different fields are :
 * dirname : directory where the .tif images are.
 * basename : name you want your images to be named eg. 'date-strain'.
 * time prefix : characters before the number that indicates the time frame in your filenames.
