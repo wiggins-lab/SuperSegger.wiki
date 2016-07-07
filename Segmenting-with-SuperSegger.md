@@ -88,21 +88,21 @@ The next step is to modify the segmentation parameters of better fit your needs.
 
 In loadConstants.m you may want to edit the alignment information for the different fluorescence channels. You can measure the misalignment between the different channels and then insert these values here :
 
->CONST.imAlign.DAPI    = [-0.0354   -0.0000    1.5500   -0.3900];
->
->CONST.imAlign.mCherry = [-0.0512   -0.0000   -1.1500    1.0000];
->
->CONST.imAlign.GFP     = [ 0.0000    0.0000    0.0000    0.0000];
+```matlab
+CONST.imAlign.DAPI    = [-0.0354   -0.0000    1.5500   -0.3900];
+CONST.imAlign.mCherry = [-0.0512   -0.0000   -1.1500    1.0000];
+CONST.imAlign.GFP     = [ 0.0000    0.0000    0.0000    0.0000];
+```
 
 The you can modify this to the channel order of your specific dataset. The images will be shifted according to the numbers above.
 
-> CONST.imAlign.out = {CONST.imAlign.GFP,    % c1 channel name
->
->    CONST.imAlign.GFP,  % c2 channel name
->
->    CONST.imAlign.GFP,  % c3 channel name
->
->    CONST.imAlign.GFP};    % c4 channel name`
+```matlab
+CONST.imAlign.out = {CONST.imAlign.GFP,    % c1 channel name
+CONST.imAlign.GFP,  % c2 channel name
+CONST.imAlign.GFP,  % c3 channel name
+CONST.imAlign.GFP};    % c4 channel name
+``` 
+
 
 Another parameter that may be useful is the view.fluorColor. It controls the colors displayed in SuperSeggerViewer. Set it to the match the order of the channels you are using.
 
