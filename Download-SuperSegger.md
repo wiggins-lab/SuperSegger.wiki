@@ -5,7 +5,7 @@ The benefit of using git is that you can easily obtain the new version of the co
 * Go to the directory where you would like the code to reside (using `cd directory-path`)
 * Type :` git clone https://github.com/paulWigginsLab/SuperSegger.git`
 
-After you have downloaded the code, to get bug fixes you can go to the directory where the code is and type : `git pull`.
+After you have downloaded the code, to obtain the newest version of the code you can go to the directory where the code is and type : `git pull`.
 
 
 **Sample files and bootcamp**
