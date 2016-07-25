@@ -48,7 +48,7 @@ The images will be renamed to [basename]t001xy1c1.tif and [basename]t001xy1c2.ti
 * xy suffix: -
 * channelNames : -p-,-g-
 
-The image will be renamed to [basename]t0001xy1c1.tif and  [basename]t0001xy1c2.tif.
+After you type all the prefix/suffixes click **'Convert Image Names'**. The images will be renamed to [basename]t0001xy1c1.tif and  [basename]t0001xy1c2.tif.
            
 ###  Select Constants
 
