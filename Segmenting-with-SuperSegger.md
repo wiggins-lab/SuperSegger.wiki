@@ -14,17 +14,17 @@ To run the GUI type superSeggerGui in the console window. A window will pop up w
 
 * Your images need to be converted to our file naming convention (NIS Elements format)
 
-The file naming convention we use [somebasename]t[number]xy[number]c[number].tif , where the numbers are after t are the time frames,  after xy are for the different timelapse positions, and after c are the different channels respectively (c1 are the phase images, c2 onwards are the fluorescence channels), eg MG1655_t001xy1c1.tif.
+The file naming convention we use [somebasename]t[number]xy[number]c[number].tif , where the numbers are after t are the time frames,  after xy are for the different timelapse positions, and after c are the different channels (c1 are the phase images, c2 onwards are the fluorescence channels), eg MG1655_t001xy1c1.tif.
 The program can segment images for snapshots (i.e. if t is missing from the filename, [somebasename]xy[number]c[number].tif) or for one xy position (i.e. if xy is missing from the filename [somebasename]t[number]c[number].tif).
 
-If your images do not have this name format you can use the GUI to convert the names. The different fields are :
+If your images do not have this name format you can use the GUI to convert the names. The way the name conversion works is the user indicates the characters before the time frame numbers, xy numbers and characters that indicate the channel. The program can then find the numbers and rename the images to our convention t*xy*x*.tif. The different fields are :
 * dirname : directory where the .tif images are.
-* basename : name you want your images to be named eg. 'date-strain'.
-* time prefix : characters before the number that indicates the time frame in your filenames.
-* time suffix: characters after the number that indicates the time frame in your filenames.
-* xy prefix: characters before the number that indicates the xy position in your filenames.
-* xy suffix: characters before the number that indicates the xy position in your filenames.
-* channelNames : this indicates the channels names in your filenames eg. {'BF','GFP'}.
+* basename : how you want your images to be named eg. 'date-strain'.
+* time prefix : characters in you current filename before the number that indicates the time frame.
+* time suffix: characters in you current filename after the number that indicates the time frame.
+* xy prefix: characters in you current filename before the number that indicates the xy positions.
+* xy suffix: characters in you current filename after the number that indicates the xy position.
+* channelNames : array of strings that indicate the different channels in your filenames eg. {'BF','GFP'}. The one that will be converted to c1 (phase image) should be first.
 
 If both the prefix and suffix are left blank the number 1 is set as default.
 
