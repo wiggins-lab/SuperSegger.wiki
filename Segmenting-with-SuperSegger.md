@@ -17,7 +17,8 @@ To run the GUI type superSeggerGui in the console window. A window will pop up w
 The file naming convention we use [somebasename]t[number]xy[number]c[number].tif , where the numbers are after t are the time frames,  after xy are for the different timelapse positions, and after c are the different channels (c1 are the phase images, c2 onwards are the fluorescence channels), eg MG1655_t001xy1c1.tif.
 The program can segment images for snapshots (i.e. if t is missing from the filename, [somebasename]xy[number]c[number].tif) or for one xy position (i.e. if xy is missing from the filename [somebasename]t[number]c[number].tif).
 
-If your images do not have this name format you can use the GUI to convert the names. The way the name conversion works is the user indicates the characters before the time frame numbers, xy numbers and characters that indicate the channel. The program can then find the numbers and rename the images to our convention t*xy*x*.tif. The different fields are :
+If your images do not have this name format you can use the GUI to convert the names. The way the name conversion works is the user indicates the characters before and after the time frame numbers, xy numbers and characters that indicate the channel. The program can then find the numbers and rename the images to our convention t*xy*x*.tif. The different fields are :
+
 * dirname : directory where the .tif images are.
 * basename : how you want your images to be named eg. 'date-strain'.
 * time prefix : characters in you current filename before the number that indicates the time frame.
@@ -26,7 +27,7 @@ If your images do not have this name format you can use the GUI to convert the n
 * xy suffix: characters in you current filename after the number that indicates the xy position.
 * channelNames : array of strings that indicate the different channels in your filenames eg. {'BF','GFP'}. The one that will be converted to c1 (phase image) should be first.
 
-If both the prefix and suffix are left blank the number 1 is set as default.
+It leave blank either the prefix or suffix and the program can still rename the images. If both the prefix and suffix are left blank the number 1 is set as default.
 
 Examples: 
 
