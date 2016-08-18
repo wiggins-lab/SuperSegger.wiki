@@ -70,8 +70,7 @@ The next step is to modify the segmentation parameters of better fit your needs.
 
 * Foci (CONST.trackLoci.numSpots) : For superSegger to find fluorescent foci you need to set the number of maximum foci to be fit in each cell per fluorescence channel (default [0 0]. a value of [5 1] find up to 5 foci in the first fluorescent channel, and 1 in the second)
 
-* Fluorescence statistics (CONST.trackLoci.fluorFlag) :Computes statistics of fluorescence image for each cell, the summed 
-* fluorescence intensity, the center of intensity and the second moments of the intensity distribution (default = false)
+* Fluorescence statistics (CONST.trackLoci.fluorFlag) :Computes statistics of fluorescence image for each cell, the summed fluorescence intensity, the center of intensity and the second moments of the intensity distribution (default = false)
 
 * Neighbor flag (CONST.trackOpti.NEIGHBOR_FLAG) : to calculate number of neighbors per cell (default = false)
 
