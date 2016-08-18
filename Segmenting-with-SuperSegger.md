@@ -5,7 +5,7 @@ All the pre-segmentation settings can be set by using our GUI (Graphical User In
 To run the GUI type superSeggerGui in the console window. A window will pop up with the segmentation options.
 
 <p align="center">
-<img src="http://mtshasta.phys.washington.edu/website/images/image28.png" width="400"/>
+<img src="http://mtshasta.phys.washington.edu/website/images/seggergui.png" width="400"/>
 </p>
 
 ### Image Requirements
@@ -53,9 +53,9 @@ After you type all the prefix/suffixes click **'Convert Image Names'**. The imag
            
 ###  Select Constants
 
-The next step is to load the segmentations parameters that are suitable for your dataset. This is done from the list of constants or from loadConstants.
+The next step is to load the segmentation parameters that are suitable for your dataset. This is done from the list of constants or from loadConstants.
 
-If you do not know which parameters to use you can use the following code to see which parameters may suit your cells better: tryDifferentConstants(dirname) or the try Constants button on the GUI. It will let you crop an image of the final frame of your data set and it will segment it with the different constants (example shown below). In this picture the red are the fixed boundaries, the orange are the boundaries classified as true by the software. The blue are boundaries that were rejected.
+If you do not know which parameters to use you can use the following code to see which parameters may suit your cells better: tryDifferentConstants(dirname) or press the try Constants button on the GUI. It will let you crop an image of the final frame of your data set and it will segment the cropped image with the different constants (example shown below). In this picture the red are the fixed boundaries, the orange are the boundaries classified as true by the software. The blue are boundaries that were rejected.
 
 
 <p align="center">
