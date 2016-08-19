@@ -132,7 +132,3 @@ There are three different plot types which you can make. They are:
 * Show : displays the type of plot specified by above controls
 * Make gate : allows you to use the generated interactive plot to select a gate
 
-# If you wish to work with the gate tool directly rather than using the GUI, you can use the gateTool function in matlab. The extensive tutorial teaches you how to use this flexible data analysis tool!
-
-<a><http://mtshasta.phys.washington.edu/website/gatetoolTutorial/tutorial.html></a>
-
