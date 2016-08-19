@@ -8,7 +8,7 @@ The clist can be input as a clist, clist cell array, directory, or filename.
 
 Below we list the command string options, as well as the arguments which must be passed with each command. For a more in-depth tutorial of how to pass commands and arguments into the gateTool, see the tutorial above.
  
- Clist modification commands:
+# Clist modification commands:
  
   'merge'      : Merges all input clists into a single output clist (no arguments needed)
  
@@ -39,7 +39,7 @@ Below we list the command string options, as well as the arguments which must be
 
   'getgate', index : gets the indexed gate
  
- Visualization commands:
+# Visualization commands:
  
   'show', ind   : This command will make a figure for viewing without 
                   modifying the clist. ind is either and index or pair of 
@@ -91,7 +91,7 @@ Below we list the command string options, as well as the arguments which must be
  
   'newfig'      : draws new figures for each clist
  
- Other commands:
+# Other commands:
  
   'def'         : Show all the channel definitions at the command line
  
