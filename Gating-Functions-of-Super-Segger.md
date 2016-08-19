@@ -99,7 +99,7 @@ Below we list the command string options, as well as the arguments which must be
                   line
  
   'xls', filename : export an excel doc with the clist data. Need to have
-                    excel installed to export. (Not my fault.)
+                    excel installed to export.
  
   'csv', filename, [ind] : export a csv doc with the clist data.
  
