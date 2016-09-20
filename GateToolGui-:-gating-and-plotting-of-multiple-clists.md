@@ -1,5 +1,11 @@
 For additional clist and gating options, the gateToolGui offers more extensive options. These options are broken into the following sections of the GUI:
 
+
+<p align = center>
+<img src = "http://mtshasta.phys.washington.edu/website/images/gate_tool_gui.png" width = 500>
+</p>
+
+
 ## Clist loading
 * Load clists : load clist(s) from directory entered in text box
 * Add clist : add a clist from another folder
