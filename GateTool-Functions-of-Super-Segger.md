@@ -1,12 +1,6 @@
-All clist management and data visualization can be completed using the gateTool function. The extensive tutorial below teaches you how to use this flexible data analysis tool!
+All clist management and data visualization can be completed using the gateTool function. The gateTool function is organized to intake a clist, and a combination of commands and arguments. The clist can be input as a clist, clist cell array, directory, or filename.
 
-<a><http://mtshasta.phys.washington.edu/website/gatetoolTutorial/tutorial.html></a>
-gateTool : tool for gating and plotting functionality of clists.
- 
-The gateTool function is organized to intake a clist, and a combination of commands and arguments.
-The clist can be input as a clist, clist cell array, directory, or filename.
-
-Below we list the command string options, as well as the arguments which must be passed with each command. For a more in-depth tutorial of how to pass commands and arguments into the gateTool, see the tutorial above.
+Below we list the command string options, as well as the arguments which must be passed with each command. For a more in-depth tutorial of how to pass commands and arguments into the gateTool, we have an extensive tutorial which teaches you how to use this flexible data analysis tool : <a><http://mtshasta.phys.washington.edu/website/gatetoolTutorial/tutorial.html></a>.
  
 # Clist modification commands:
  
