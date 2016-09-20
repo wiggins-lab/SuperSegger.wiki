@@ -20,7 +20,7 @@ For additional clist and gating options, the gateToolGui offers more extensive o
 * Time : This checkbox allows you to use the time-dependent 3D clist rather than the regular clist
 * Next two drop down menus : Select up to two cell descriptors from the clist to act on using the clist actions in the next section.
 
-The numbers at the bottom of the clist give you information on how many clists you have loaded and their orientation. Clists oriented vertically will be treated as one clist for plotting, where as clists oriented horizontally will be treated as separate clists.
+The numbers at the bottom of the panel are the number of clists loaded and their orientation. Clists oriented vertically will be treated as one clist for plotting, where as clists oriented horizontally will be treated as separate clists.
 
 ## Clist actions
 * Delete gate : removes all gates from the selected clist(s)
