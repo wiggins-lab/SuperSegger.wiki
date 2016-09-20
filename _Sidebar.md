@@ -16,8 +16,7 @@
   * [Output Options](https://github.com/wiggins-lab/SuperSegger/wiki/Visualization-and-post-processing-tools#output-options)
   * [Clist/Gate Options](https://github.com/wiggins-lab/SuperSegger/wiki/Visualization-and-post-processing-tools#clistgate-options)
 * [GateToolGui Functions](https://github.com/wiggins-lab/SuperSegger/wiki/GateToolGui-:-gating-and-plotting-of-multiple-clists)
-* [GateTool Functions](https://github.com/wiggins-lab/SuperSegger/wiki/Gating-Functions-of-Super-Segger
-)
+* [GateTool Functions](https://github.com/wiggins-lab/SuperSegger/wiki/GateTool-Functions-of-Super-Segger)
 
 
 ### Output
