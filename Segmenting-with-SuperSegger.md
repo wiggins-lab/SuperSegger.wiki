@@ -9,7 +9,7 @@ To run the GUI type superSeggerGui in the console window. A window will pop up w
 </p>
 
 ### Selecting the image folder
-Click on the folder icon on the toolbarto select the folder where your .tif images are located. The path to the folder should appear under image directory.
+Click on the folder icon on the toolbar to select the folder where your .tif images are located. The path to the folder should appear under image directory.
 
 ### Image Requirements
 
