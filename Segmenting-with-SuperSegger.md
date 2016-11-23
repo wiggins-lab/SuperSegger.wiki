@@ -8,6 +8,9 @@ To run the GUI type superSeggerGui in the console window. A window will pop up w
 <img src="http://mtshasta.phys.washington.edu/website/images/seggergui.png" width="400"/>
 </p>
 
+### Selecting the image folder
+Click on the folder icon on the toolbarto select the folder where your .tif images are located. The path to the folder should appear under image directory.
+
 ### Image Requirements
 
 * All your images need to be **monochromatic** and in *.tif format
@@ -84,7 +87,7 @@ The segmentation parameters can be modified to better fit your needs. Some param
 
 * Clean all start - end (cleanflag): It deletes all segmentation steps from start step to end step and re-does those steps. If false, it continues processing from the last successful step (default = false)
 
-* Start step - End Step (StartEnd): You can set the step from which you would like to start and the step at which you would like to end the process. Some steps do require previous steps input to work so we recommend that you go through all the steps (start at 1 and end at 10). A use case for this is if you would like to only align your images and analyze them in a different way then you would choose as start : 1 and as end : 1.
+* Start step - End Step (StartEnd): You can set the step from which you would like to start and the step at which you would like to end the process. Some steps do require previous steps input to work so we recommend that you go through all the steps (start at 1 and end at 10). A use case for this is if you would like to only align your images and analyze them in a different way then you would choose as start : 1 and as end : 1. The different steps are : 1: alignment, 2: segmentation, 3 : stripping small cells, 4 : linking, 5 : cell marker, 6 : fluor, 7 : foci, 8, cellA structrues, 9 : clist, 10 : cell files.
 
 * Segmenting fluorescence : Check this box if your images for segmentation are fluorescent instead of phase images.
 
