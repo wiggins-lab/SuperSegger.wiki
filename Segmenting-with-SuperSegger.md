@@ -30,7 +30,7 @@ If your images do not have this name format you can use the GUI to convert the n
 * xy suffix: characters in you current filename after the number that indicates the xy position.
 * channelNames : array of strings that indicate the different channels in your filenames eg. {'BF','GFP'}. The one that will be converted to c1 (phase image) should be first.
 
-It leave blank either the prefix or suffix and the program can still rename the images. If both the prefix and suffix are left blank the number 1 is set as default.
+If you leave blank either the prefix or suffix the program can still rename the images. If both the prefix and suffix are left blank it renames everything using 1 as the default value.
 
 Examples: 
 
