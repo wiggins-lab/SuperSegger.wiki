@@ -64,7 +64,7 @@ If you do not know which parameters to use you can use the following code to see
 
 ### Modifying Constants parameters :
 
-The next step is to modify the segmentation parameters to better fit your needs. Some parameters you may want to modify are the following : 
+The segmentation parameters can be modified to better fit your needs. Some parameters you may want to modify are the following : 
   
 * Parallel flag :  runs the segmentation code in multiple cores, decreasing the processing duration.You must have the parallel processing toolbox to use this (default = false)
 
