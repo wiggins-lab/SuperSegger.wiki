@@ -7,7 +7,7 @@ Use the sidebar to the right for information on how to use SuperSegger to segmen
 For documentation on the code, sample datasets and a web trial version of SuperSegger you can also visit the SuperSegger website: http://mtshasta.phys.washington.edu/website/SuperSegger.php
 
 
-Software features, capabilities and benchmarks are described in : **Stylianidou, Stella, et al. "SuperSegger: robust image segmentation, analysis and lineage tracking of bacterial cells." Molecular Microbiology 102.4 (2016): 690-700.**
+Software features, capabilities and benchmarks are described in : **Stylianidou, S., Brennan, C., Nissen, S. B., Kuwada, N. J., & Wiggins, P. A. (2016). SuperSegger: robust image segmentation, analysis and lineage tracking of bacterial cells. Molecular Microbiology, 102(4), 690-700.**
 Please use this reference for citation.
 <p align = center>
 <img src ="http://mtshasta.phys.washington.edu/website/images/treeColony.jpg">
