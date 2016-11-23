@@ -1,5 +1,5 @@
 ## Pre-segmentation
-Our software automatically segments your images (identifies the regions in the image that correspond to cells) links the same cell from frame-to-frame, and calculates a variety of cellular characteristics. In order for the software to run, the user needs to rename the images to our file naming convention and choose the correct segmentation parameters (or train your own, look at section Creating your own constants functions).
+Our software automatically segments your images (identifies the regions in the image that correspond to cells), links the same cell from frame-to-frame, and calculates a variety of cellular characteristics. In order for the software to run, the user needs to rename the images to our file naming convention and choose the correct segmentation parameters from the set we provide (or train your own, more information about that at Creating your own constants functions).
 
 All the pre-segmentation settings can be set by using our GUI (Graphical User Interface) or modifying processExp (dirname).  If you are using processExp set all the settings above to the wished settings and then save the new file.
 To run the GUI type superSeggerGui in the console window. A window will pop up with the segmentation options.
@@ -10,7 +10,7 @@ To run the GUI type superSeggerGui in the console window. A window will pop up w
 
 ### Image Requirements
 
-* All your images need to be in monochromatic and in *.tif format
+* All your images need to be **monochromatic** and in *.tif format
 
 * Your images need to be converted to our file naming convention (NIS Elements format)
 
@@ -64,7 +64,7 @@ If you do not know which parameters to use you can use the following code to see
 
 ### Modifying Constants parameters :
 
-The next step is to modify the segmentation parameters of better fit your needs. Some parameters you may want to modify are the following : 
+The next step is to modify the segmentation parameters to better fit your needs. Some parameters you may want to modify are the following : 
   
 * Parallel flag :  runs the segmentation code in multiple cores, decreasing the processing duration.You must have the parallel processing toolbox to use this (default = false)
 
@@ -82,7 +82,11 @@ The next step is to modify the segmentation parameters of better fit your needs.
 
 * Every [] frame (skip) : Every [skip] number of images are segmented (If it is set to 1, every image is segmented). For a high frame rate, where the cells do not grow or move much, a higher skip value can decrease the processing time without affecting the segmentation quality. All fluorescence images are used, but the cell masks of the non-skipped frames are used. 
 
-* Clean all except alignment (cleanflag): It deletes any previous segmentation data files and re-does the segmentation starting from the aligned images. If false, it continues processing from the last successful step (default = false)
+* Clean all start - end (cleanflag): It deletes all segmentation steps from start step to end step and re-does those steps. If false, it continues processing from the last successful step (default = false)
+
+* Start step - End Step (StartEnd): You can set the step from which you would like to start and the step at which you would like to end the process. Some steps do require previous steps input to work so we recommend that you go through all the steps (start at 1 and end at 10). A use case for this is if you would like to only align your images and analyze them in a different way then you would choose as start : 1 and as end : 1.
+
+* Segmenting fluorescence : Check this box if your images for segmentation are fluorescent instead of phase images.
 
 ### Some other parameters that may be useful :
 
