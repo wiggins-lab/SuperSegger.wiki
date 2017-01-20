@@ -87,11 +87,13 @@ Now that you’ve fixed all the segments to your liking, the computer will now t
 ###  Training for the regions :
 * Train the software to identify true and false region
 
-Regions are defined as areas entirely closed by ON segments.  Ultimately, the cell masks will be defined by regions, so we want them to be as good as possible.  Optimizing a region goes one step further than segment optimization in that it uses non-local information to make decisions, e.g. turning off a segment on one side of the region may make the overall shape better even though the energy of the segment is positive.  Below on the left is a region view for our data set. The color scheme is essentially the same as before with lighter colors indicating disagreements.  Clicking on ‘all good regions’ sets all the regions on the frame as good regions. You can then on the ones that are not well shaped so that the software can be trained on them as bad regions.
+Regions are defined as areas entirely closed by ON segments.  Ultimately, the cell masks will be defined by regions, so we want them to be as good as possible.  Optimizing a region goes one step further than segment optimization in that it uses non-local information to make decisions, e.g. turning off a segment on one side of the region may make the overall shape better even though the energy of the segment is positive.  Below is a region view for our data set. The color scheme is essentially the same as before with lighter colors indicating disagreements.  
+
+Click on **‘all good regions’** to set all the regions on the frame as good regions. You can then click on the ones that are not well shaped so that the software can distinguish good from bad regions.
 
 *  Create bad examples of regions
 
-Since there are so fewer regions than segments to train, it is helpful to generate intentionally bad data and see how well the algorithm can recognize it. Click on create bad regions. This will randomly turn on and off segments to create fake region maps as shown below on the right panel.
+Since there are so fewer regions than segments to train, it is helpful to generate intentionally bad data and see how well the algorithm can recognize it. Click on create bad regions. This will create extra images with incorrect regions by randomly turning on and off segments as shown below on the right panel.
 
 
 <p align=center>
@@ -99,7 +101,7 @@ Since there are so fewer regions than segments to train, it is helpful to genera
 </p>
 
 
-Notice that many of the regions are now combinations of true regions.  Again, dark blue represents an agreed OFF region and dark red represents agreed ON region.  Again, since this data set is trained fairly well, funky huge regions are turned off and cell-shaped regions are turned on.  
+Notice that many of the regions are now combinations of true regions or sections of the true regions.  Again, dark blue represents an agreed OFF region and dark red represents agreed ON region. At this point, you should go through all the images again and mark any region that is incorrect (merged or cut regions) as OFF.
 
 * Optimize the region parameters
 
