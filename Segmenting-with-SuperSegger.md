@@ -71,25 +71,30 @@ The segmentation parameters can be modified to better fit your needs. Some param
   
 * Parallel flag :  runs the segmentation code in multiple cores, decreasing the processing duration.You must have the parallel processing toolbox to use this (default = false)
 
-* Foci (CONST.trackLoci.numSpots) : For superSegger to find fluorescent foci you need to set the number of maximum foci to be fit in each cell per fluorescence channel (default [0 0]. a value of [5 1] find up to 5 foci in the first fluorescent channel, and 1 in the second)
+* Neighbor flag (CONST.trackOpti.NEIGHBOR_FLAG) : to calculate number of neighbors per cell (default = false)
 
 * Fluorescence statistics (CONST.trackLoci.fluorFlag) :Computes statistics of fluorescence image for each cell, the summed fluorescence intensity, the center of intensity and the second moments of the intensity distribution (default = false)
 
-* Neighbor flag (CONST.trackOpti.NEIGHBOR_FLAG) : to calculate number of neighbors per cell (default = false)
-
-* Minimum Cell age (CONST.trackOpti.MIN_CELL_AGE) : Minimum frames of cell age to be considered full cell cycle.
-
-* Time step (CONST.getLocusTracks.TimeStep): time step between frames. It is used for plotting in superSeggerViewer.
+* Verbose : Displays more information about the current step in the console.
 
 * Remove stray ( CONST.trackOpti.REMOVE_STRAY) : Removes stray regions (that do not have a link in the previous frame) from the cell mask. Their descendants are also removed.
 
+* Clean all start - end (cleanflag): It deletes all segmentation steps from start step to end step and re-does those steps. If false, it continues processing from the last successful step (default = false)
+
 * Every [] frame (skip) : Every [skip] number of images are segmented (If it is set to 1, every image is segmented). For a high frame rate, where the cells do not grow or move much, a higher skip value can decrease the processing time without affecting the segmentation quality. All fluorescence images are used, but the cell masks of the non-skipped frames are used. 
 
-* Clean all start - end (cleanflag): It deletes all segmentation steps from start step to end step and re-does those steps. If false, it continues processing from the last successful step (default = false)
+* Align Channel : Channel to be used for alignment. Default is 1 (Brightfield/phase).
+
+* Foci (CONST.trackLoci.numSpots) : For superSegger to find fluorescent foci you need to set the number of maximum foci to be fit in each cell per fluorescence channel (default [0 0]). A value of [5 1] will find up to 5 foci in the first fluorescent channel (c2 in the naming convention), and up to 1 foci in the second (c3).
+
+* Time step (CONST.getLocusTracks.TimeStep): time step between frames. It is used for plotting in superSeggerViewer.
+
+* Minimum Cell age (CONST.trackOpti.MIN_CELL_AGE) : Minimum frames of cell age to be considered full cell cycle.
+
+* Fluorescence Segmentation : Check this box if your images for segmentation are fluorescent instead of phase images. (Experimental version. Works but not fully optimized version).
 
 * Start step - End Step (StartEnd): You can set the step from which you would like to start and the step at which you would like to end the process. Some steps do require previous steps input to work so we recommend that you go through all the steps (start at 1 and end at 10). A use case for this is if you would like to only align your images and analyze them in a different way then you would choose as start : 1 and as end : 1. The different steps are : 1: alignment, 2: segmentation, 3 : stripping small cells, 4 : linking, 5 : cell marker, 6 : fluor, 7 : foci, 8, cellA structrues, 9 : clist, 10 : cell files.
 
-* Segmenting fluorescence : Check this box if your images for segmentation are fluorescent instead of phase images.
 
 ### Some other parameters that may be useful :
 
