@@ -57,17 +57,17 @@
 
 * trackOpti: for cell linking between the frames
   * MIN_AREA: regions with area smaller than these are deleted (bubbles, dust etc)
-  * pole_flag: 1 to find new and old poles in snapshot analysis
   * DA_MAX: maximum change in area for error to be marked. 
   * DA_MIN: minimum change in area for error to be marked.
   * REMOVE_STRAY: remove regions that do not map to anything in the previous and next frame
   * OVERLAP_LIMIT_MIN: minimum amount of overlap to link two regions.
   * NEIGHBOR_FLAG: finds cell neighbors
-  * SCORE_LIMIT_DAUGHTER: score for daughter cell to be marked as a good cell division (not used).
-  * SCORE_LIMIT_MOTHER:  score for mother cell to be marked as a good cell division  (not used).
   * MIN_CELL_AGE: minimum cell age for good complete cell cycles
   * linkFun : function used for linking regions
   * LYSE_FLAG : 0 - not used in release version
+  * SMALL_AREA_MERGE: in the linking phase, regions area smaller than this may be merged with the ones next to them.
+  * MIN_AREA_NO_NEIGH: regions with area below this and no neighbors are discarded (bubbles, dust etc) - keep this value very small ~ 20.
+  * MIN_AREA: regions with area smaller than these are deleted (bubbles, dust etc) - keep this value very small ~5.
 
 * trackLoci:
   * numSpots: Array for the max number of loci to fit in channel. Empty leads to no spots fit.
