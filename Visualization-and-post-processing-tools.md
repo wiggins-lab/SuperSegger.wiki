@@ -95,4 +95,14 @@ Opens another gui that will allow you to turn on and off segments (shown below).
 * Exclude ids (from img): Excludes / Gates a space separated list of cell ID numbers in the outputs and image outlines. You can either type in the cell ID numbers that you want to exclude or you can select them by activating the ‘from img’ and then pressing on the image.
 * Include ids (from img): Only the cells with ID numbers in the given space separated list are included in the outputs and outlined in the image. You can either type in the cell ID numbers that you want to include or you can select them by activating the ‘from img’ and then pressing on the image.
 
+## Adding your own variables (cell descriptors) to the Clist
+* You can customize your Clist by adding your own variables to the Clist
+* If you have a vector representing that variable (i.e. mean intensity of fluorescence in a fifth channel) you can add your values to the Clist using the gateTool function and the 'add' option
+        clist_edited = gateTool(clist_old, 'add', yourVariable, "Name for Your Variable"
+* For example, if I have Clist "clist" and vectors of fluorescence "fluor5" I can add these values as the next row to make a new clist containing that variable:
+        clist_withFluor5 = gateTool(clist, 'add', fluor5, 'Mean Intensity of Channel 5 Fluorescence' );
+* For more examples of this and all other features of the gateTool, please see the gateTool online tutorial at:
+http://mtshasta.phys.washington.edu/website/gatetoolTutorial/tutorial.html
+
+
 ****For additional clist and gating options, the gateToolGui offers more extensive options. ****
