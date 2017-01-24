@@ -84,6 +84,9 @@ Opens another gui that will allow you to turn on and off segments (shown below).
 * Make field mosaic: Creates a mosaic for all time frames for the specific xy position using the visualization settings you have for superSeggerViewer. It will give you the option to choose the start, skip and end frame of the movie.  (Shown in panel E above).
 * Lineage : It displays a lineage tree for cells with more than 3 cells in their tree. It displays the trees for the cells in cell# or for all the cells if cell # is empty. It also displays the number of cells with the time frame and when the first error appears. (Shown in panel I above).
 
+* Cell Info : Clicking on the Cell Info button allows you to click on a cell in the frame. In the console different cytometry and fluorescence information will be displayed about that cell in this specific frame, such as cell id, area, pole orientation, cell length and width, pole age, fluorescence statistics etc.
+
+
 ## Clist/Gate options
 * Histogram: Displays a histogram for a quantity in the clist. (Shown in panel F above).
 * Gate: Creates a gate on a quantity of your choice.
