@@ -102,3 +102,15 @@ Below we list the command string options, as well as the arguments which must be
   'units', units : set the multiplier for the data to set the desired units
  
   'drill'       : Use recursive loading through a directory tree to any level.
+
+
+
+## Some Examples ##
+# Adding your own variables (cell descriptors) to the Clist
+* You can customize your Clist by adding your own variables to the Clist
+* If you have a vector representing that variable (i.e. mean intensity of fluorescence in a fifth channel) you can add your values to the Clist using the gateTool function and the 'add' option
+        clist_edited = gateTool(clist_old, 'add', yourVariable, "Name for Your Variable"
+* For example, if I have Clist "clist" and vectors of fluorescence "fluor5" I can add these values as the next row to make a new clist containing that variable:
+        clist_withFluor5 = gateTool(clist, 'add', fluor5, 'Mean Intensity of Channel 5 Fluorescence' );
+* For more examples of this and all other features of the gateTool, please see the gateTool online tutorial at:
+http://mtshasta.phys.washington.edu/website/gatetoolTutorial/tutorial.html
