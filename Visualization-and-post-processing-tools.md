@@ -97,10 +97,11 @@ Opens another gui that will allow you to turn on and off segments (shown below).
 * Clear gates: Deletes all gates made. If there is a number to the edit box next to it, it clears that specific gate.
 * Exclude ids (from img): Excludes / Gates a space separated list of cell ID numbers in the outputs and image outlines. You can either type in the cell ID numbers that you want to exclude or you can select them by activating the ‘from img’ and then pressing on the image.
 * Include ids (from img): Only the cells with ID numbers in the given space separated list are included in the outputs and outlined in the image. You can either type in the cell ID numbers that you want to include or you can select them by activating the ‘from img’ and then pressing on the image.
+
 **For additional clist and gating options, the gateToolGui offers more extensive options. **
 
 ## Constants viewing options
-Some of the parameters in the constants can be modified to change how things are viewed in the program. In order to change those you need to modify directly the constants in your image directory. Directions to do that are found [here](https://github.com/wiggins-lab/SuperSegger/wiki/Changing-specific-values-in-the-constants).
+Some of the parameters in the constants can be modified to change how things are viewed in the SuperSeggerViewer. In order to change those you need to modify directly the constants in your image directory. Directions to do that are found [here](https://github.com/wiggins-lab/SuperSegger/wiki/Changing-specific-values-in-the-constants).
 Some values that you may want to modify are : 
 * CONST.getLocusTracks.FLUOR1_MIN_SCORE = 3; Only fluorescence 1 (c2) foci above this score are shown
 * CONST.getLocusTracks.FLUOR2_MIN_SCORE = 3; etc..
