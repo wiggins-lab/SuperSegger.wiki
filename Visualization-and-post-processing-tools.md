@@ -107,14 +107,5 @@ Some values that you may want to modify are :
 * CONST.view.fluorColor = {'g','r','b','c','o','y'}; The ordering of colors for fluorescence channels
 * CONST.view.maxNumCell = 1000; Maximum number of cells used for consensus images and mosaics.
 
-## Adding your own variables (cell descriptors) to the Clist
-* You can customize your Clist by adding your own variables to the Clist
-* If you have a vector representing that variable (i.e. mean intensity of fluorescence in a fifth channel) you can add your values to the Clist using the gateTool function and the 'add' option
-        clist_edited = gateTool(clist_old, 'add', yourVariable, "Name for Your Variable"
-* For example, if I have Clist "clist" and vectors of fluorescence "fluor5" I can add these values as the next row to make a new clist containing that variable:
-        clist_withFluor5 = gateTool(clist, 'add', fluor5, 'Mean Intensity of Channel 5 Fluorescence' );
-* For more examples of this and all other features of the gateTool, please see the gateTool online tutorial at:
-http://mtshasta.phys.washington.edu/website/gatetoolTutorial/tutorial.html
-
 
 ****For additional clist and gating options, the gateToolGui offers more extensive options. ****
