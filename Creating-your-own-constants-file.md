@@ -48,7 +48,7 @@ Click ‘load constants’ to load the segmentation constants of your choice. Th
 
 ### Delete dust, bubbles and other bad regions
 
-Once segmentation is done the actions panel should change like is shown below. You can now go through every frame using the arrows and remove regions that you do not want to train the software on.
+Once segmentation is done the actions panel should change like is shown below. (If it doesn't load your directory or directly the 'xy1/seg' folder in the training gui, and select your constants). You can now go through every frame using the arrows and remove regions that you do not want to train the software on.
 
 <p align=center>
 <img src = "http://mtshasta.phys.washington.edu/website/images/image06.png" width = 400>
@@ -93,15 +93,14 @@ Click on **‘all good regions’** to set all the regions on the frame as good 
 
 *  Create bad examples of regions
 
-Since there are so fewer regions than segments to train, it is helpful to generate intentionally bad data and see how well the algorithm can recognize it. Click on create bad regions. This will create extra images with incorrect regions by randomly turning on and off segments as shown below on the right panel.
-
+Since there are so fewer regions than segments to train, it is helpful to generate intentionally bad data and see how well the algorithm can recognize it. Click on create bad regions. For each image you have, this will create three extra images with incorrect regions by randomly turning on and off segments as shown below on the right panel. 
 
 <p align=center>
 <img src = "http://mtshasta.phys.washington.edu/website/images/region_training.png" width = 500>
 </p>
 
 
-Notice that many of the regions are now combinations of true regions or sections of the true regions.  Again, dark blue represents an agreed OFF region and dark red represents agreed ON region. At this point, you should go through all the images again and mark any region that is incorrect (merged or cut regions) as OFF.
+Notice that many of the regions are now combinations of true regions or sections of the true regions.  Again, dark blue represents an agreed OFF region, dark red represents agreed ON region, light blue is disagreed user says OFF region and light red  disagreed user says ON region. At this point, you should go through all the images again and mark any region that is incorrect (merged or cut regions) as OFF, and any region that has a correct shape as ON.
 
 * Optimize the region parameters
 
