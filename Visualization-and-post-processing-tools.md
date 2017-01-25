@@ -98,6 +98,15 @@ Opens another gui that will allow you to turn on and off segments (shown below).
 * Exclude ids (from img): Excludes / Gates a space separated list of cell ID numbers in the outputs and image outlines. You can either type in the cell ID numbers that you want to exclude or you can select them by activating the ‘from img’ and then pressing on the image.
 * Include ids (from img): Only the cells with ID numbers in the given space separated list are included in the outputs and outlined in the image. You can either type in the cell ID numbers that you want to include or you can select them by activating the ‘from img’ and then pressing on the image.
 
+
+## Constants viewing options
+Some of the parameters in the constants can be modified to change how things are viewed in the program. In order to change those you need to modify directly the constants in your image directory. Directions to do that are found [here](https://github.com/wiggins-lab/SuperSegger/wiki/Changing-specific-values-in-the-constants).
+Some values that you may want to modify are : 
+CONST.getLocusTracks.FLUOR1_MIN_SCORE = 3; Only fluorescence 1 (c2) foci above this score are shown
+CONST.getLocusTracks.FLUOR2_MIN_SCORE = 3; etc..
+CONST.view.fluorColor = {'g','r','b','c','o','y'}; The ordering of colors for fluorescence channels
+CONST.view.maxNumCell = 1000; Maximum number of cells used for consensus images and mosaics.
+
 ## Adding your own variables (cell descriptors) to the Clist
 * You can customize your Clist by adding your own variables to the Clist
 * If you have a vector representing that variable (i.e. mean intensity of fluorescence in a fifth channel) you can add your values to the Clist using the gateTool function and the 'add' option
