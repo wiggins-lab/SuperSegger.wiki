@@ -105,8 +105,8 @@ Below we list the command string options, as well as the arguments which must be
 
 
 
-## Some Examples ##
-# Adding your own variables (cell descriptors) to the Clist
+# Some Examples #
+## Adding your own variables (cell descriptors) to the Clist ##
 * You can customize your Clist by adding your own variables to the Clist
 * If you have a vector representing that variable (i.e. mean intensity of fluorescence in a fifth channel) you can add your values to the Clist using the gateTool function and the 'add' option
         clist_edited = gateTool(clist_old, 'add', yourVariable, "Name for Your Variable"
