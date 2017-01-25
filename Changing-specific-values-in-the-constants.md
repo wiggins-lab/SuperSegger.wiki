@@ -15,3 +15,24 @@ Some values in the constants may be modified for your data. For example, if your
 > save ('CONST', '-struct', 'myNewConst');
 
 > % from now on you can use 'myNewConst' directly with your modified value.
+
+You can also change some values in the constants in your image folder to modify how things are viewed in SuperSeggerViewer. To do this, navigate to your image folder :
+
+> % load the constants you would like to change
+
+> CONST = load('CONST.mat');
+
+> % change the minimum score value for fluorescence 1 (c2) foci shown 
+
+> CONST.getLocusTracks.FLUOR1_MIN_SCORE = 1;
+
+> % change the order of colors of the fluorescence channels
+
+> CONST.view.fluorColor = {'g','r','y','b','c','o’};
+
+> % and save the constant on top of the old constant
+
+> save ('CONST', '-struct', 'CONST');
+
+> % from now on you can use 'myNewConst' directly with your modified value.
+
