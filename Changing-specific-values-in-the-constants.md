@@ -28,7 +28,7 @@ You can also change some values in the constants in your image folder to modify 
 
 > % change the order of colors of the fluorescence channels
 
-> CONST.view.fluorColor = {'g','r','y','b','c','o’};
+> CONST.view.fluorColor = {'g','r','y','b','c','o'};
 
 > % and save the constant on top of the old constant
 
