@@ -15,8 +15,8 @@ Here is what is currently in the clist :
     '7 : Old Pole Age'
     '8 : Error Frame'
     '9 : stat0'
-    '10 : Long Axis'
-    '11 : Long Axis death'
+    '10 : Long axis (L) birth'
+    '11 : Long Axis (L) death'
     '12 : Short Axis birth'
     '13 : Short Axis death'
     '14 : Area birth'
@@ -29,97 +29,99 @@ Here is what is currently in the clist :
     '21 : fluor1 mean'
     '22 : fluor2 sum'
     '23 : fluor2 mean'
-    '24 : Number of neighbors'
+    '24 : Num of neighbors'
     '25 : Region gray val'
-    '26 : locus1_1 longaxis'
-    '27 : locus1_1 shortaxis'
-    '28 : locus1_1 score'
-    '29 : locus1_1 Intensity'
-    '30 : locus1_2 longaxis'
-    '31 : locus1_2 shortaxis'
-    '32 : locus1_2 score'
-    '33 : locus1_2 Intensity'
-    '34 : locus1_2 longaxis'
-    '35 : locus1_3 shortaxis'
-    '36 : locus1_3 score'
-    '37 : locus1_3 Intensity'
-    '38 : locus1_4 longaxis'
-    '39 : locus1_4 shortaxis'
-    '40 : locus1_4 score'
-    '41 : locus1_4 Intensity'
-    '42 : locus1_5 longaxis'
-    '43 : locus1_5 shortaxis'
-    '44 : locus1_5 score'
-    '45 : locus1_5 Intensity'
-    '46 : locus_1_1_longaxis pole_align'
-    '47 : locus_1_1_longaxis normalized pole_align'
-    '48 : locus1_1_longaxis normalized'
-    '49 : locus1_2_longaxis normalized'
-    '50 : locus1_3_longaxis normalized'
-    '51 : locus1_4_longaxis normalized'
-    '52 : locus1_5_longaxis normalized'
-    '53 : locus1_1_shortaxis normalized'
-    '54 : locus1_2_shortaxis normalized'
-    '55 : locus1_3_shortaxis normalized'
-    '56 : locus1_4_shortaxis normalized'
-    '57 : locus1_5_shortaxis normalized'
-    '58 : locus1_1_gaussianFitWidth'
-    '59 : locus1_2_gaussianFitWidth'
-    '60 : locus1_3_gaussianFitWidth'
+    '26 : Focus1(1) long axis birth'
+    '27 : Focus1(1) short axis birth'
+    '28 : Focus1(1) score birth'
+    '29 : Focus1(1) intensity birth'
+    '30 : Focus1(2) long axis birth'
+    '31 : Focus1(2) short axis birth'
+    '32 : Focus1(2) score birth'
+    '33 : Focus1(2) intensity birth'
+    '34 : Focus1(3) long axis birth'
+    '35 : Focus1(3) short axis birth'
+    '36 : Focus1(3) score birth'
+    '37 : Focus1(3) intensity birth'
+    '38 : Focus1(4) long axis birth'
+    '39 : Focus1(4) short axis birth'
+    '40 : Focus1(4) score birth'
+    '41 : Focus1(4) intensity birth'
+    '42 : Focus1(5) long axis birth'
+    '43 : Focus1(5) short axis birth'
+    '44 : Focus1(5) score birth'
+    '45 : Focus1(5) intensity birth'
+    '46 : Focus1(1) long axis pole align'
+    '47 : Focus1(1) long axis norm pole align'
+    '48 : Focus1(1) long axis normalized'
+    '49 : Focus1(2) long axis normalized'
+    '50 : Focus1(3) long axis normalized'
+    '51 : Focus1(4) long axis normalized'
+    '52 : Focus1(5) long axis normalized'
+    '53 : Focus1(1) short axis normalized'
+    '54 : Focus1(2) short axis normalized'
+    '55 : Focus1(3) short axis normalized'
+    '56 : Focus1(4) short axis normalized'
+    '57 : Focus1(5) short axis normalized'
+    '58 : Focus1(1) gaussianFitWidth'
+    '59 : Focus1(2) gaussianFitWidth'
+    '60 : Focus1(3) gaussianFitWidth'
     '61 : mother ID'
     '62 : daughter1 ID'
     '63 : daughter2 ID'
-    '64 : dl max'
-    '65 : dl min'
-    '66 : l/l_birth'
+    '64 : dL max'
+    '65 : dL min'
+    '66 : L death / L birth'
     '67 : fluor1 sum death'
     '68 : fluor1 mean death'
     '69 : fluor2 sum death'
     '70 : fluor2 mean death'
-    '71 : locus1_1 longaxis death'
-    '72 : locus1_1 shortaxis death'
-    '73 : locus1_1 score death'
-    '74 : locus1_1 Intensity death'
-    '75 : locus1_2 longaxis death'
-    '76 : locus1_2 shortaxis death'
-    '77 : locus1_2 score death'
-    '78 : locus1_2 Intensity death'
-    '79 : locus1_2 longaxis death'
-    '80 : locus1_3 shortaxis death'
-    '81 : locus1_3 score death'
-    '82 : locus1_3 Intensity death'
-    '83 : locus1_4 longaxis death'
-    '84 : locus1_4 shortaxis death'
-    '85 : locus1_4 score death'
-    '86 : locus1_4 Intensity death'
-    '87 : locus1_5 longaxis death'
-    '88 : locus1_5 shortaxis death'
-    '89 : locus1_5 score death'
-    '90 : locus1_5 Intensity death'
-    '91 : locus1_1_gaussianFitWidth death'
-    '92 : locus1_2_gaussianFitWidth death'
-    '93 : locus1_3_gaussianFitWidth death'
+    '71 : Focus1(1) long axis death'
+    '72 : Focus1(1) short axis death'
+    '73 : Focus1(1) score death'
+    '74 : Focus1(1) intensity death'
+    '75 : Focus1(2) long axis death'
+    '76 : Focus1(2) short axis death'
+    '77 : Focus1(2) score death'
+    '78 : Focus1(2) intensity death'
+    '79 : Focus1(2) long axis death'
+    '80 : Focus1(3) short axis death'
+    '81 : Focus1(3) score death'
+    '82 : Focus1(3) intensity death'
+    '83 : Focus1(4) long axis death'
+    '84 : Focus1(4) short axis death'
+    '85 : Focus1(4) score death'
+    '86 : Focus1(4) intensity death'
+    '87 : Focus1(5) long axis death'
+    '88 : Focus1(5) short axis death'
+    '89 : Focus1(5) score death'
+    '90 : Focus1(5) intensity death'
+    '91 : Focus1(1) gaussian fit width death'
+    '92 : Focus1(2) gaussian fit width death'
+    '93 : Focus1(3) gaussian fit width death'
     '94 : long axis/short axis birth'
     '95 : long axis/short axis death'
     '96 : Neck Width'
     '97 : Maximum Width'
     '98 : Cell Dist to edge'
 
-> For a more detailed description of each of these values, please see the Cell Descriptors List at the end of this page.
+
+_For a more detailed description of each of these values, please see the Cell Descriptors List at the end of this page._
 
 The **clist.data3D** or Time-Clist is a 3D matrix which contains [Cells x 3DClist Dimension x Time frames]. It contains a quantity for each cell and each time frame. Examples of quantities included are average fluorescence, long axis length, area. The names of the fields can be found under clist.def3d'.
 
 
 CELL DESCRIPTORS LIST
+
 '1 : Cell ID' -  This is a unique ID number assigned by SuperSegger to each identified cell in a dataset
 
 '2 : Region Num birth' - Identification number assigned by SuperSegger to the region of this cell in "Cell Birth Time" frame
 
 '3 : Region Num death' - Identification number assigned by SuperSegger to the region of this cell in "Cell Divsion Time" frame
 
-'4 : Cell birth Time' - The frame number in which the cell is born. This will be frame 1 if the cell was already present in the first frame, and therefore will be 1 for all cells in a snapshot experiment.
+'4 : Cell birth time' - The frame number in which the cell is born. This will be frame 1 if the cell was already present in the first frame, and therefore will be 1 for all cells in a snapshot experiment.
 
-'5 : Cell Division Time' - The frame number in which the cell is last identified, either due to division, death (lysis) or the end of the dataset. If the cell was present in the final frame, this will be the last frame. It will therefore be 1 for all cells in a snapshot experiment.
+'5 : Cell death time' - The frame number in which the cell is last identified, either due to division, death (lysis) or the end of the dataset. If the cell was present in the final frame, this will be the last frame. It will therefore be 1 for all cells in a snapshot experiment.
 
 '6 : Cell Age' - The number of frames in which the cell "lived" or was identified. This if simply the difference between the cell division and birth times (plus one).
 
@@ -127,7 +129,7 @@ CELL DESCRIPTORS LIST
 
 '8 : Error Frame' - The first frame in which SuperSegger has an error for this cell
 
-'9 : stat0' - Indicator of cell birth and death. For 
+'9 : stat0' - Indicator of cell birth and death. stat0 = 0 means no birth was observed, stat0 =1 means no death/division was observed , stat0 = 2 means both birth and death were observed.
 
 '10 : Long Axis' - Length of the long axis of the cell in the "Cell Birth Time" frame
 
@@ -162,75 +164,75 @@ Birth Time" frame
 
 '25 : Region gray val' - Brightfield intensity value for the region of this cell
 
-'26 : locus1_1 longaxis' - Long axis position of the brightest focus in Fluorescence Channel 1 in "Cell Birth Time" frame
+'26 : Focus1(1) longaxis' - Long axis position of the brightest focus in Fluorescence Channel 1 in "Cell Birth Time" frame
 
-'27 : locus1_1 shortaxis'- Short axis position of the brightest focus in Fluorescence Channel 1 in "Cell Birth Time" frame
+'27 : Focus1(1) shortaxis'- Short axis position of the brightest focus in Fluorescence Channel 1 in "Cell Birth Time" frame
 
-'28 : locus1_1 score' - Score assigned by focus identifier for brightest focus in Fluorescence Channel 1 in "Cell Birth Time" frame
+'28 : Focus1(1) score' - Score assigned by focus identifier for brightest focus in Fluorescence Channel 1 in "Cell Birth Time" frame
 
-'29 : locus1_1 Intensity' - Intensity of the brightest focus in Fluorescence Channel 1 in "Cell Birth Time" frame
+'29 : Focus1(1) Intensity' - Intensity of the brightest focus in Fluorescence Channel 1 in "Cell Birth Time" frame
 
-'30 : locus1_2 longaxis' - Long axis position of the 2nd brightest focus in Fluorescence Channel 1 in "Cell Birth Time" frame
+'30 : Focus1(2) longaxis' - Long axis position of the 2nd brightest focus in Fluorescence Channel 1 in "Cell Birth Time" frame
 
-'31 : locus1_2 shortaxis' - Short axis position of the 2nd brightest focus in Fluorescence Channel 1 in "Cell Birth Time" frame
+'31 : Focus1(2) shortaxis' - Short axis position of the 2nd brightest focus in Fluorescence Channel 1 in "Cell Birth Time" frame
 
-'32 : locus1_2 score' - Score assigned by focus identifier for 2nd brightest focus in Fluorescence Channel 1 in "Cell Birth Time" frame
+'32 : Focus1(2) score' - Score assigned by focus identifier for 2nd brightest focus in Fluorescence Channel 1 in "Cell Birth Time" frame
 
-'33 : locus1_2 Intensity' - Intensity of the 2nd brightest focus in Fluorescence Channel 1 in "Cell Birth Time" frame
+'33 : Focus1(2) Intensity' - Intensity of the 2nd brightest focus in Fluorescence Channel 1 in "Cell Birth Time" frame
 
-'34 : locus1_3 longaxis' - Long axis position of the 3rd brightest focus in Fluorescence Channel 1 in "Cell Birth Time" frame
+'34 : Focus1(3) longaxis' - Long axis position of the 3rd brightest focus in Fluorescence Channel 1 in "Cell Birth Time" frame
 
-'35 : locus1_3 shortaxis' - Short axis position of the 3rd brightest focus in Fluorescence Channel 1 in "Cell Birth Time" frame
+'35 : Focus1(3) shortaxis' - Short axis position of the 3rd brightest focus in Fluorescence Channel 1 in "Cell Birth Time" frame
 
-'36 : locus1_3 score'- Score assigned by focus identifier for 3rd brightest focus in Fluorescence Channel 1 in "Cell Birth Time" frame
+'36 : Focus1(3) score'- Score assigned by focus identifier for 3rd brightest focus in Fluorescence Channel 1 in "Cell Birth Time" frame
 
-'37 : locus1_3 Intensity' - Intensity of the 3rd brightest focus in Fluorescence Channel 1 in "Cell Birth Time" frame
+'37 : Focus1(3) Intensity' - Intensity of the 3rd brightest focus in Fluorescence Channel 1 in "Cell Birth Time" frame
 
-'38 : locus1_4 longaxis' - Long axis position of the 4th brightest focus in Fluorescence Channel 1 in "Cell Birth Time" frame
+'38 : Focus1(4) longaxis' - Long axis position of the 4th brightest focus in Fluorescence Channel 1 in "Cell Birth Time" frame
 
-'39 : locus1_4 shortaxis' - Short axis position of the 4th brightest focus in Fluorescence Channel 1 in "Cell Birth Time" frame
+'39 : Focus1(4) shortaxis' - Short axis position of the 4th brightest focus in Fluorescence Channel 1 in "Cell Birth Time" frame
 
-'40 : locus1_4 score'- Score assigned by focus identifier for 4th brightest focus in Fluorescence Channel 1 in "Cell Birth Time" frame
+'40 : Focus1(4) score'- Score assigned by focus identifier for 4th brightest focus in Fluorescence Channel 1 in "Cell Birth Time" frame
 
-'41 : locus1_4 Intensity' - Intensity of the 4th brightest focus in Fluorescence Channel 1 in "Cell Birth Time" frame
+'41 : Focus1(4) Intensity' - Intensity of the 4th brightest focus in Fluorescence Channel 1 in "Cell Birth Time" frame
 
-'42 : locus1_5 longaxis' - Long axis position of the 5th brightest focus in Fluorescence Channel 1 in "Cell Birth Time" frame
+'42 : Focus1(5) longaxis' - Long axis position of the 5th brightest focus in Fluorescence Channel 1 in "Cell Birth Time" frame
 
-'43 : locus1_5 shortaxis' - Short axis position of the 5th brightest focus in Fluorescence Channel 1 in "Cell Birth Time" frame
+'43 : Focus1(5) shortaxis' - Short axis position of the 5th brightest focus in Fluorescence Channel 1 in "Cell Birth Time" frame
 
-'44 : locus1_5 score'- Score assigned by focus identifier for 5th brightest focus in Fluorescence Channel 1 in "Cell Birth Time" frame
+'44 : Focus1(5) score'- Score assigned by focus identifier for 5th brightest focus in Fluorescence Channel 1 in "Cell Birth Time" frame
 
-'45 : locus1_5 Intensity' - Intensity of the 5th brightest focus in Fluorescence Channel 1 in "Cell Birth Time" frame
+'45 : Focus1(5) Intensity' - Intensity of the 5th brightest focus in Fluorescence Channel 1 in "Cell Birth Time" frame
 
-'46 : locus_1_1_longaxis pole_align' - Long axis position of the brightest focus in Fluorescence Channel 1, with cell oriented by old pole/new pole
+'46 : Focus1(1) longaxis pole_align' - Long axis position of the brightest focus in Fluorescence Channel 1, with cell oriented by old pole/new pole in "Cell Birth Time" frame
 
-'47 : locus_1_1_longaxis normalized pole_align' - Long axis position normalized to cell length of the brightest focus in Fluorescence Channel 1, with cell oriented by old pole/new pole
+'47 : Focus1(1) longaxis normalized pole_align' - Long axis position normalized to cell length of the brightest focus in Fluorescence Channel 1, with cell oriented by old pole/new pole in "Cell Birth Time" frame
 
-'48 : locus1_1_longaxis normalized' - Long axis position normalized to cell length of the brightest focus in Fluorescence Channel 1
+'48 : Focus1(1) longaxis normalized' - Long axis position normalized to cell length of the brightest focus in Fluorescence Channel 1 in "Cell Birth Time" frame
 
-'49 : locus1_2_longaxis normalized' - Long axis position normalized to cell length of the 2nd brightest focus in Fluorescence Channel 1
+'49 : Focus1(2) longaxis normalized' - Long axis position normalized to cell length of the 2nd brightest focus in Fluorescence Channel 1 in "Cell Birth Time" frame
 
-'50 : locus1_3_longaxis normalized' - Long axis position normalized to cell length of the 3rd brightest focus in Fluorescence Channel 1
+'50 : Focus1(3) longaxis normalized' - Long axis position normalized to cell length of the 3rd brightest focus in Fluorescence Channel 1 in "Cell Birth Time" frame
 
-'51 : locus1_4_longaxis normalized' - Long axis position normalized to cell length of the 4th brightest focus in Fluorescence Channel 1
+'51 : Focus1(4) longaxis normalized' - Long axis position normalized to cell length of the 4th brightest focus in Fluorescence Channel 1 in "Cell Birth Time" frame
 
-'52 : locus1_5_longaxis normalized' - Long axis position normalized to cell length of the 5th brightest focus in Fluorescence Channel 1
+'52 : Focus1(5) longaxis normalized' - Long axis position normalized to cell length of the 5th brightest focus in Fluorescence Channel 1 in "Cell Birth Time" frame
 
-'53 : locus1_1_shortaxis normalized' - Short axis position normalized to cell length of the brightest focus in Fluorescence Channel 1
+'53 : Focus1(1) shortaxis normalized' - Short axis position normalized to cell length of the brightest focus in Fluorescence Channel 1 in "Cell Birth Time" frame
 
-'54 : locus1_2_shortaxis normalized' - Short axis position normalized to cell length of the 2nd brightest focus in Fluorescence Channel 1
+'54 : Focus1(2) shortaxis normalized' - Short axis position normalized to cell length of the 2nd brightest focus in Fluorescence Channel 1 in "Cell Birth Time" frame
 
-'55 : locus1_3_shortaxis normalized' - Short axis position normalized to cell length of the 3rd brightest focus in Fluorescence Channel 1
+'55 : Focus1(3) shortaxis normalized' - Short axis position normalized to cell length of the 3rd brightest focus in Fluorescence Channel 1 in "Cell Birth Time" frame
 
-'56 : locus1_4_shortaxis normalized' - Short axis position normalized to cell length of the 4th brightest focus in Fluorescence Channel 1
+'56 : Focus1(4) shortaxis normalized' - Short axis position normalized to cell length of the 4th brightest focus in Fluorescence Channel 1 in "Cell Birth Time" frame
 
-'57 : locus1_5_shortaxis normalized' - Short axis position normalized to cell length of the 5th brightest focus in Fluorescence Channel 1
+'57 : Focus1(5) shortaxis normalized' - Short axis position normalized to cell length of the 5th brightest focus in Fluorescence Channel 1 in "Cell Birth Time" frame
 
-'58 : locus1_1_gaussianFitWidth' - Width of the Gaussian fit to the brightest focus in Fluorescence Channel 1 in "Cell Birth Time" frame
+'58 : Focus1(1) gaussianFitWidth' - Width of the Gaussian fit to the brightest focus in Fluorescence Channel 1 in "Cell Birth Time" frame in "Cell Birth Time" frame
 
-'59 : locus1_2_gaussianFitWidth' - Width of the Gaussian fit to the 2nd brightest focus in Fluorescence Channel 1 in "Cell Birth Time" frame
+'59 : Focus1(2) gaussianFitWidth' - Width of the Gaussian fit to the 2nd brightest focus in Fluorescence Channel 1 in "Cell Birth Time" frame in "Cell Birth Time" frame
 
-'60 : locus1_3_gaussianFitWidth' - Width of the Gaussian fit to the 3rd brightest focus in Fluorescence Channel 1 in "Cell Birth Time" frame
+'60 : Focus1(3) gaussianFitWidth' - Width of the Gaussian fit to the 3rd brightest focus in Fluorescence Channel 1 in "Cell Birth Time" frame in "Cell Birth Time" frame
 
 '61 : mother ID' - "Cell ID" of this cell's mother cell (the cell which divided to give birth to this cell)
 
@@ -252,51 +254,51 @@ Birth Time" frame
 
 '70 : fluor2 mean death' - Mean (by area) fluorescence intensity for the cell for the Channel 2 Fluorescence in "Cell Division Time" frame
 
-'71 : locus1_1 longaxis death' - Long axis position of the brightest focus in Fluorescence Channel 1 in "Cell Division Time" frame
+'71 : Focus1(1) longaxis death' - Long axis position of the brightest focus in Fluorescence Channel 1 in "Cell Division Time" frame
 
-'72 : locus1_1 shortaxis death' - Short axis position of the brightest focus in Fluorescence Channel 1 in "Cell Division Time" frame
+'72 : Focus1(1) shortaxis death' - Short axis position of the brightest focus in Fluorescence Channel 1 in "Cell Division Time" frame
 
-'73 : locus1_1 score death' - Score assigned by focus identifier for brightest focus in Fluorescence Channel 1 in "Cell Division Time" frame
+'73 : Focus1(1) score death' - Score assigned by focus identifier for brightest focus in Fluorescence Channel 1 in "Cell Division Time" frame
 
-'74 : locus1_1 Intensity death' - Intensity of the brightest focus in Fluorescence Channel 1 in "Cell Division Time" frame
+'74 : Focus1(1) Intensity death' - Intensity of the brightest focus in Fluorescence Channel 1 in "Cell Division Time" frame
 
-'75 : locus1_2 longaxis death' - Long axis position of the 2nd brightest focus in Fluorescence Channel 1 in "Cell Division Time" frame
+'75 : Focus1(2) longaxis death' - Long axis position of the 2nd brightest focus in Fluorescence Channel 1 in "Cell Division Time" frame
 
-'76 : locus1_2 shortaxis death' - Short axis position of the 2nd brightest focus in Fluorescence Channel 1 in "Cell Division Time" frame
+'76 : Focus1(2) shortaxis death' - Short axis position of the 2nd brightest focus in Fluorescence Channel 1 in "Cell Division Time" frame
 
-'77 : locus1_2 score death' - Score assigned by focus identifier for 2nd brightest focus in Fluorescence Channel 1 in "Cell Division Time" frame
+'77 : Focus1(2) score death' - Score assigned by focus identifier for 2nd brightest focus in Fluorescence Channel 1 in "Cell Division Time" frame
 
-'78 : locus1_2 Intensity death' - Intensity of the 2nd brightest focus in Fluorescence Channel 1 in "Cell Division Time" frame
+'78 : Focus1(2) Intensity death' - Intensity of the 2nd brightest focus in Fluorescence Channel 1 in "Cell Division Time" frame
 
-'79 : locus1_2 longaxis death' - Long axis position of the 3rd brightest focus in Fluorescence Channel 1 in "Cell Division Time" frame
+'79 : Focus1(2) longaxis death' - Long axis position of the 3rd brightest focus in Fluorescence Channel 1 in "Cell Division Time" frame
 
-'80 : locus1_3 shortaxis death' - Short axis position of the 3rd brightest focus in Fluorescence Channel 1 in "Cell Division Time" frame
+'80 : Focus1(3) shortaxis death' - Short axis position of the 3rd brightest focus in Fluorescence Channel 1 in "Cell Division Time" frame
 
-'81 : locus1_3 score death' - Score assigned by focus identifier for 3rd brightest focus in Fluorescence Channel 1 in "Cell Division Time" frame
+'81 : Focus1(3) score death' - Score assigned by focus identifier for 3rd brightest focus in Fluorescence Channel 1 in "Cell Division Time" frame
 
-'82 : locus1_3 Intensity death' - Intensity of the 3rd brightest focus in Fluorescence Channel 1 in "Cell Division Time" frame
+'82 : Focus1(3) Intensity death' - Intensity of the 3rd brightest focus in Fluorescence Channel 1 in "Cell Division Time" frame
 
-'83 : locus1_4 longaxis death' - Long axis position of the 4th brightest focus in Fluorescence Channel 1 in "Cell Division Time" frame
+'83 : Focus1(4) longaxis death' - Long axis position of the 4th brightest focus in Fluorescence Channel 1 in "Cell Division Time" frame
 
-'84 : locus1_4 shortaxis death' - Short axis position of the 4th brightest focus in Fluorescence Channel 1 in "Cell Division Time" frame
+'84 : Focus1(4) shortaxis death' - Short axis position of the 4th brightest focus in Fluorescence Channel 1 in "Cell Division Time" frame
 
-'85 : locus1_4 score death' - Score assigned by focus identifier for 4th brightest focus in Fluorescence Channel 1 in "Cell Division Time" frame
+'85 : Focus1(4) score death' - Score assigned by focus identifier for 4th brightest focus in Fluorescence Channel 1 in "Cell Division Time" frame
 
-'86 : locus1_4 Intensity death' - Intensity of the 4th brightest focus in Fluorescence Channel 1 in "Cell Division Time" frame
+'86 : Focus1(4) Intensity death' - Intensity of the 4th brightest focus in Fluorescence Channel 1 in "Cell Division Time" frame
 
-'87 : locus1_5 longaxis death' - Long axis position of the 5th brightest focus in Fluorescence Channel 1 in "Cell Division Time" frame
+'87 : Focus1(5) longaxis death' - Long axis position of the 5th brightest focus in Fluorescence Channel 1 in "Cell Division Time" frame
 
-'88 : locus1_5 shortaxis death' - Short axis position of the 5th brightest focus in Fluorescence Channel 1 in "Cell Division Time" frame
+'88 : Focus1(5) shortaxis death' - Short axis position of the 5th brightest focus in Fluorescence Channel 1 in "Cell Division Time" frame
 
-'89 : locus1_5 score death' - Score assigned by focus identifier for 5th brightest focus in Fluorescence Channel 1 in "Cell Division Time" frame
+'89 : Focus1(5) score death' - Score assigned by focus identifier for 5th brightest focus in Fluorescence Channel 1 in "Cell Division Time" frame
 
-'90 : locus1_5 Intensity death' - Intensity of the 5th brightest focus in Fluorescence Channel 1 in "Cell Division Time" frame
+'90 : Focus1(5) Intensity death' - Intensity of the 5th brightest focus in Fluorescence Channel 1 in "Cell Division Time" frame
 
-'91 : locus1_1_gaussianFitWidth death' - Width of the Gaussian fit to the brightest focus in Fluorescence Channel 1 in "Cell Division Time" frame
+'91 : Focus1(1) gaussianFitWidth death' - Width of the Gaussian fit to the brightest focus in Fluorescence Channel 1 in "Cell Division Time" frame
 
-'92 : locus1_2_gaussianFitWidth death' - Width of the Gaussian fit to the 2nd brightest focus in Fluorescence Channel 1 in "Cell Division Time" frame
+'92 : Focus1(2) gaussianFitWidth death' - Width of the Gaussian fit to the 2nd brightest focus in Fluorescence Channel 1 in "Cell Division Time" frame
 
-'93 : locus1_3_gaussianFitWidth death' - Width of the Gaussian fit to the 3rd brightest focus in Fluorescence Channel 1 in "Cell Division Time" frame
+'93 : Focus1(3) gaussianFitWidth death' - Width of the Gaussian fit to the 3rd brightest focus in Fluorescence Channel 1 in "Cell Division Time" frame
 
 '94 : long axis/short axis birth' - Ratio of long to short axis lengths in "Cell Birth Time" frame
 
