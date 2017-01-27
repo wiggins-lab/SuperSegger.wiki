@@ -20,10 +20,12 @@ Each single-cell file has the following information:
 * stat0: 0: birth was not observed, 1: division was not observed, 2: Full cell cycle
 * ehist: history of errors, sum of all errors
 * contactHist: number of neighboring cells
-* The first frame of the cell : data.CellA{1}
 
 
-**data.CellA{1} =**
+
+* There is one CellA structure for each frame that the cell was alive. Here is an example for of the data.CellA structure *
+
+**data.CellA{frame_number} =**
  * xx: coordinates of padded bounding box in x -axis
  * yy: coordinates padded bounding box in y -axis
  * mask: logical (1 and 0) image of the cell mask, unoriented
@@ -49,7 +51,7 @@ Each single-cell file has the following information:
 
 The coord field contains a lot of cell specific info related to cell coordinates:
 
-**data.CellA{1}.coord =**
+**data.CellA{frame_number}.coord =**
 *  A: Area of cell mask
 *  r_center: geometrical center of the cell (global coordinates)
 *  box: coordinates of box surrounding cell (along e1 and e2 with length and width of the cell)
