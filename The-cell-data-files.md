@@ -7,7 +7,7 @@ For each cell a separate .mat file is created with a separate id under the xy#/c
 <img src = "http://mtshasta.phys.washington.edu/website/images/image15.jpg" width = 500>
 </p>
 
-Each single-cell file has the following information:         
+### Each single-cell file has the following information:         
 * CellA: a cell array with frame-by-frame information (details below)  
 * death: frame at which the cell divided or disappeared
 * birth:  frame at which the cell was born or appeared
@@ -23,7 +23,7 @@ Each single-cell file has the following information:
 
 
 
-* There is one CellA structure for each frame that the cell was alive. Here is an example for of the data.CellA structure *
+### There is one CellA structure for each frame that the cell was alive. Here is an example for of the data.CellA structure 
 
 **data.CellA{frame_number} =**
  * xx: coordinates of padded bounding box in x -axis
@@ -49,7 +49,7 @@ Each single-cell file has the following information:
  * contactHist : 1 if cell is in contact with other cell
  * stat0: 0  if cell birth was not observed, 1 if cell birth was observed but no good division at the end of the lifetime, 2 if good cell birth and division were observed.
 
-The coord field contains a lot of cell specific info related to cell coordinates:
+### The coord field contains a lot of cell specific information related to cell coordinates:
 
 **data.CellA{frame_number}.coord =**
 *  A: Area of cell mask
@@ -62,26 +62,26 @@ The coord field contains a lot of cell specific info related to cell coordinates
 *  e2: minor principal axis unit vector
 *  rcm: position of center of mass for the cell mask (global coordinates)
 
-The pole field contains info pertaining to the cell pole and pole ages:
+###  The pole field contains info pertaining to the cell pole and pole ages:
 
-**data.CellA{1}.pole =**
+**data.CellA{frame_number}.pole =**
 *  e1: major principal axis unit vector
 *  op_ori: 1 if old pole is in the direction of e1, -1 if the old pole is in the opposite direction.
 *  op_age: age of old pole in cell cycles, NaN if no birth is observed
 *  np_age: age of new pole in cell cycles
  
-The locus field contains info from foci fitting :
+### The locus field contains information from foci fitting :
 
-**data.CellA{1}.locus1(1) =**
+**data.CellA{frame_number}.locus1(foci_number) =**
 *  r: locus position (global coordinates)
 *  score: score from focus fitting (Intensity / Intensity_std_b)
 *  intensity: raw intensity
 *  shortaxis: focus position along the cell’s short axis in local coordinates (0 is the cell center)
 *  longaxis: focus position along the cell’s long axis in local coordinates (0 is the cell center)
 
-The fluor field contains statistics about the fluorescence ;
+### The fluor field contains statistics about the fluorescence ;
 
-**data.CellA{1}.fl1 =**
+**data.CellA{frame_number}.fl1 =**
 * sum : sum of fluorescence
 * r : the coordinates of the center of mass of the fluorescence
 * Ixx : 2nd moment of fluorescence along X
