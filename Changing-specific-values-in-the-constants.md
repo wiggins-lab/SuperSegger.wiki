@@ -18,7 +18,7 @@ Some values in the constants may be modified for your data. For example, if your
 
 > % from now on you can use 'myNewConst' directly with your modified value.
 
-## Changing constants in the image directory for visualizing ##
+## Changing constants in the image directory for viewing ##
 You can also change some values in the constants in your image folder to modify how things are viewed in SuperSeggerViewer. To do this, navigate to your image folder :
 
 > % load the constants you would like to change
