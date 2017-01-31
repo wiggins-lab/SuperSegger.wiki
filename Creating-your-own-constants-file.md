@@ -114,3 +114,19 @@ Now that you have showed the computer a thing or two, it’s time to save the ne
 * Loading the new constants
 
 To load the constants CONST = loadConstants([constname]). In the example above we would load them by calling CONST = loadConstants(‘60XBThai’). They should already appear in the list box in the superSeggerGUI when you try to segment your data.
+
+* Changing constants values not included in the GUI
+
+It may be necessary to modify some values that are not included in the GUI. To do that follow the instructions in [changing specific values in the constants.](https://github.com/wiggins-lab/SuperSegger/wiki/Changing-specific-values-in-the-constants).
+
+Some values that may need to be modified are the following : 
+* CONST.superSeggerOpti.remove_debris
+* CONST.superSeggerOpti.PEBBLE_CONST 
+* CONST.trackOpti.SMALL_AREA_MERGE
+* CONST.trackOpti.MIN_AREA_NO_NEIGH
+* CONST.trackOpti.MIN_AREA
+* CONST.superSeggerOpti.INTENSITY_DIF 
+
+
+
+
