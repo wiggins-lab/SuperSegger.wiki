@@ -21,3 +21,4 @@ Under this line, add a line for fluorescence 3 :
 
 >>fl3sum  = drill(data_c.CellA,'.fl3.sum');
 
+When segmenting data from now on 'fl3sum' will be included in the clist produced by SuperSegger. In order to use the modified trackOptiClist on already segmented datasets, check the 'clean start end steps' and set 'start' : 9 and 'end' : 9 (9 is the clist step).
