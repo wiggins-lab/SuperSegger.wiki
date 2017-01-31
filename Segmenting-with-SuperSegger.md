@@ -93,7 +93,7 @@ The segmentation parameters can be modified to better fit your needs. Some param
 
 * Fluorescence Segmentation : Check this box if your images for segmentation are fluorescent instead of phase images. (Experimental version. Works but not fully optimized version).
 
-* Start step - End Step (StartEnd): You can set the step from which you would like to start and the step at which you would like to end the process. Some steps do require previous steps input to work so we recommend that you go through all the steps (start at 1 and end at 10). A use case for this is if you would like to only align your images and analyze them in a different way then you would choose as start : 1 and as end : 1. The different steps are : 1: alignment, 2: segmentation, 3 : stripping small cells, 4 : linking, 5 : cell marker, 6 : fluor, 7 : foci, 8, cellA structrues, 9 : clist, 10 : cell files.
+* Start step - End Step (StartEnd): You can set the step from which you would like to start and the step at which you would like to end the process. Some steps do require previous steps input to work so we recommend that you go through all the steps (start at 1 and end at 10). A use case for this is if you would like to only align your images and analyze them in a different way then you would choose as start : 1 and as end : 1. If you would like to re-run some steps on an already segmented data set you need to also check the 'Clean all start - end' box. The different steps are : 1: alignment, 2: segmentation, 3 : stripping small cells, 4 : linking, 5 : cell marker, 6 : fluor, 7 : foci, 8, cellA structrues, 9 : clist, 10 : cell files. 
 
 
 ### Some other parameters that may be useful :
