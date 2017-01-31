@@ -117,15 +117,22 @@ To load the constants CONST = loadConstants([constname]). In the example above w
 
 * Changing constants values not included in the GUI
 
-It may be necessary to modify some values that are not included in the GUI. To do that follow the instructions in [changing specific values in the constants.](https://github.com/wiggins-lab/SuperSegger/wiki/Changing-specific-values-in-the-constants).
+It may be necessary to modify some values in the segmentation parameters that can not be modified through the GUI. To do that follow the instructions in [changing specific values in the constants.](https://github.com/wiggins-lab/SuperSegger/wiki/Changing-specific-values-in-the-constants).
 
-Some values that may need to be modified are the following : 
-* CONST.superSeggerOpti.remove_debris
-* CONST.superSeggerOpti.PEBBLE_CONST 
-* CONST.trackOpti.SMALL_AREA_MERGE
-* CONST.trackOpti.MIN_AREA_NO_NEIGH
-* CONST.trackOpti.MIN_AREA
-* CONST.superSeggerOpti.INTENSITY_DIF 
+Some values that may need to be modified are the following (Default values shown are for 60XEc) : 
+
+If cell regions are not identified at all, they may be removed during the debris removal. Here are the relevant values :
+* CONST.superSeggerOpti.remove_microcolonies, you can set it to zero if whole micro-colonies are incorrectly removed. It uses the intensity difference between the outside and the outline of the micro-colony (Default 1).
+* CONST.superSeggerOpti.remove_debris, you can set it to zero for no debris removal. The PEBBLE_CONST and INTENSITY_DIF will not be used (Default 1).
+* CONST.superSeggerOpti.PEBBLE_CONST, you can decrease the 'cell-texture' constant (Default 3).
+* CONST.superSeggerOpti.INTENSITY_DIF, you can decrease the intensity difference constant (Default 0.15).
+
+
+If cell regions are merged or deleted during linking / segmentation :
+* CONST.trackOpti.SMALL_AREA_MERGE, merges regions with areas next to them if they are below this area (Default 55 pixels).
+* CONST.trackOpti.MIN_AREA_NO_NEIGH, deletes regions that have no neighbors and area smaller than this (for bubbles etc) (Default 30 pixels).
+* CONST.trackOpti.MIN_AREA, deletes regions with area smaller than this (for bubbles etc) (Default 5 pixels).
+
 
 
 
