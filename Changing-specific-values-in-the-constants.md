@@ -1,6 +1,6 @@
 
 ## Changing constants to be used for segmenting ##
-Some values in the constants may be modified for your data. For example, if your cells are quite smaller than E.coli and you are using E.coli constants, the SMALL_AREA_MERGE may cause cells to merge during linking. To change some specific values in the constants in the settings directory so that they can be used in the future for segmentation:
+Some values in the constants may be modified for your data. For example, if your cells are quite smaller than E.coli and you are using E.coli constants, the SMALL_AREA_MERGE may cause cells to merge during linking. To change some specific values in the constants in the **settings directory** so that they can be used for future segmentations:
 
 > % load the constants you would like to change
 
@@ -10,22 +10,22 @@ Some values in the constants may be modified for your data. For example, if your
 
 > CONST.trackOpti.SMALL_AREA_MERGE = 20; 
 
-> % navigate at SuperSegger/settings at this point
+> % **navigate to SuperSegger/settings**
 
-> % and save the constant with a new name, in this example 'myNewConst'
+> % and save the constant with the name you would like to call it, in this example 'myNewConst'
 
 > save ('CONST', '-struct', 'myNewConst');
 
-> % from now on you can use 'myNewConst' directly with your modified value.
+> % from now 'myNewConst' with your modified value, will appear in the GUI and can be used for segmenting images.
 
 ## Changing constants in the image directory for viewing ##
-You can also change some values in the constants in your image folder to modify how things are viewed in SuperSeggerViewer. To do this, navigate to your image folder :
+You can also change some values in the constants in your image folder, after you have segmented your data, to modify how things are viewed in SuperSeggerViewer. To do this, ** first navigate to your image folder** and then:
 
 > % load the constants you would like to change
 
 > CONST = load('CONST.mat');
 
-> % change the minimum score value for fluorescence 1 (c2) foci shown 
+> % change the minimum score value for fluorescence channel 1 (c2 in the file naming convention) foci shown 
 
 > CONST.getLocusTracks.FLUOR1_MIN_SCORE = 1;
 
