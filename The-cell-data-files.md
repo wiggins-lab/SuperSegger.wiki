@@ -1,7 +1,7 @@
 
 # The cell data files
 
-For each cell a separate .mat file is created with a separate id under the xy#/cell/ directory. Files starting with a **capital letter ‘C’** went through a full cell cycle (birth and death/division), where as a small ‘c’ indicates a non full cell cycle.
+For each cell a separate .mat file is created with a separate id under the xy#/cell/ directory. Files starting with a **capital letter ‘C’** went through a full cell cycle (birth and death/division), where as a small ‘c’ indicates a non full cell cycle. A short tutorial on sample analysis using the cell files can be found [here](http://mtshasta.phys.washington.edu/website/tutorials/celltutorial/celltutorial.html).
 
 <p align = center>
 <img src = "http://mtshasta.phys.washington.edu/website/images/image15.jpg" width = 500>
