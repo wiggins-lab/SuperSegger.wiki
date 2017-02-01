@@ -37,4 +37,4 @@ You can also change some values in the constants in your image folder, after you
 
 > save ('CONST', '-struct', 'CONST');
 
-> % If you open SuperSeggerViewer again, it should use the modified values.
+> % If you open SuperSeggerViewerGui again, it should use the modified values.
