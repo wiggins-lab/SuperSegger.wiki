@@ -19,7 +19,7 @@ Some values in the constants may be modified for your data. For example, if your
 > % from now 'myNewConst' with your modified value, will appear in the GUI and can be used for segmenting images.
 
 ## Changing constants in the image directory for viewing ##
-You can also change some values in the constants in your image folder, after you have segmented your data, to modify how things are viewed in SuperSeggerViewer. To do this, ** first navigate to your image folder** and then:
+You can also change some values in the constants in your image folder, after you have segmented your data, to modify how things are viewed in SuperSeggerViewer. To do this, **first navigate to your image folder** and then:
 
 > % load the constants you would like to change
 
