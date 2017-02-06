@@ -14,7 +14,7 @@ Some values in the constants may be modified for your data. For example, if your
 
 > % and save the constant with the name you would like to call it, in this example 'myNewConst'
 
-> save ('CONST', '-struct', 'myNewConst');
+> save ('myNewConst', '-struct', 'CONST');
 
 > % from now 'myNewConst' with your modified value, will appear in the GUI and can be used for segmenting images.
 
