@@ -74,8 +74,11 @@ For each cell a separate .mat file is created with a separate id under the xy#/c
 
 > **data.CellA{frame_number}.locus1(foci_number) =**
 > *  r: locus position (global coordinates)
-> *  score: score from focus fitting (Intensity / Intensity_std_b)
+> *  score: score that includes intensity and foci fitting (Intensity * fitScore / (sqrt(pi) * fitSigma))
 > *  intensity: raw intensity
+> *  normIntensity: same as raw intensity...
+> *  fitSigma: standard deviation of gaussian fit to the foci.
+> *  fitScore: score of Gaussian fit to the foci. 
 > *  shortaxis: focus position along the cell’s short axis in local coordinates (0 is the cell center)
 > *  longaxis: focus position along the cell’s long axis in local coordinates (0 is the cell center)
 
