@@ -1,1 +1,0 @@
-We are constantly trying to improve the program. If you find an issue with the program, please open an 'Issue' at this repository to let us know. We will do our best to fix it as fast as possible. If you manage to fix the problem yourself, you can also fork the repository and push your contribution.
