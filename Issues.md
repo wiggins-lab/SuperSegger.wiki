@@ -2,10 +2,10 @@ We are constantly trying to improve the program. If you find an issue with the p
 
 In order to get a quicker response, here are some things that will help us:
 
-1. make sure that you have the latest version of SuperSegger, in case the problem has already been adressed. Download SuperSegger again, replace your version, and see if the problem is still there. 
-1. describe the problem and copy paste any error showing up in the console.
-1. upload the image that you were using that caused the problem.
-1. which segmentation parameters you were using? (upload them if you created your own).
+1. Make sure that you have the latest version of SuperSegger, in case the problem has already been adressed. Download SuperSegger again, replace your version, and see if the problem is still there. 
+1. Describe the problem and copy paste any error showing up in the console.
+1. Upload the image that you were using that caused the problem.
+1. Which segmentation parameters you were using? (upload them if you created your own).
 
 If you manage to fix the problem yourself, you can also fork the repository and push your contribution.
 
