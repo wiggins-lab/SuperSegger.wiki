@@ -70,17 +70,18 @@ For each cell a separate .mat file is created with a separate id under the xy#/c
 > *  op_age: age of old pole in cell cycles, NaN if no birth is observed
 > *  np_age: age of new pole in cell cycles
 
-**The locus field contains information from foci fitting :**
+**The locus field contains information from foci fitting:**
 
 > **data.CellA{frame_number}.locus1(foci_number) =**
 > *  r: locus position (global coordinates)
-> *  score: score that includes intensity and foci fitting (Intensity * fitScore / (sqrt(pi) * fitSigma))
-> *  intensity: raw intensity
-> *  normIntensity: same as raw intensity...
-> *  fitSigma: standard deviation of gaussian fit to the foci.
-> *  fitScore: score of Gaussian fit to the foci. 
+> *  score: score of how good of a focus it is. It combines intensity and foci fitting (Intensity * fitScore / (sqrt(pi) * fitSigma))
+> *  intensity: raw maximum intensity of the focus
+> *  normIntensity: same as raw intensity above...
+> *  fitSigma: standard deviation (spread) of gaussian fit to the focus.
+> *  fitScore: score of Gaussian fit to the focus. A measure of the overlap of the two distributions, the focus and the gaussian fit. 
 > *  shortaxis: focus position along the cell’s short axis in local coordinates (0 is the cell center)
 > *  longaxis: focus position along the cell’s long axis in local coordinates (0 is the cell center)
+
 
 **The fluor field contains statistics about cell fluorescence. fl1 is the first fluorescence channel (c2 images), fl2 the second fluorescence channel etc.**
 
