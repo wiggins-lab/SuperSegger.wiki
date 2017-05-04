@@ -5,7 +5,9 @@
   * ALIGN_FLAG : 1 to align the images
 * imAlign: these values are set for the alignment of the different channels and phase images for our microscope - you may wish to change them to your microscope's settings.
   * eg. DAPI: [-0.0354 0 1.5500 -0.3900], mCherry: [-0.0512 0 -1.1500 1]
-  * out: {CONST.imAlign.GFP, CONST.imAlign.GFP, ...} set this to the order of channels you used for the data set
+To obtain these values use : [out,~,~] = intAlignIm(im_shifted, im_brightfield, 100 );
+The values in 'out' are the four values  needed for the shifted channel.
+  * out: {CONST.imAlign.GFP, CONST.imAlign.GFP, ...} set this to the order of channels (c1,c2,..) for the specific dataset.
   * AlignToFirst: align to first image instead of previous image in the time series
   * AlignChannel: channel to be used for alignment
   * medFilt: use a median filter while aligning
