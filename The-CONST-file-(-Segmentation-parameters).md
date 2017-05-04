@@ -5,6 +5,7 @@
   * ALIGN_FLAG : 1 to align the images
 * imAlign: these values are set for the alignment of the different channels and phase images for our microscope - you may wish to change them to your microscope's settings.
   * eg. DAPI: [-0.0354 0 1.5500 -0.3900], mCherry: [-0.0512 0 -1.1500 1]
+
 To obtain these values use : 
 
 ` im_base = imread('path/of/brightfield/in/non/shifted/channel.tif') `
