@@ -7,7 +7,9 @@
   * eg. DAPI: [-0.0354 0 1.5500 -0.3900], mCherry: [-0.0512 0 -1.1500 1]
 To obtain these values use :
 ` im_base = imread('path/of/brightfield/in/non/shifted/channel.tif') `
+
  `im_shifted = imread('path/of/brightfield/in/shifted/channel.tif') `
+
 `[out,~,~] = intAlignIm(im_shifted, im_base, 100 );`
 
 The values in 'out' are the four values  needed for the shifted channel.
