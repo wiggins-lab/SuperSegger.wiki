@@ -106,7 +106,9 @@ CONST.imAlign.mCherry = [-0.0512   -0.0000   -1.1500    1.0000];
 CONST.imAlign.GFP     = [ 0.0000    0.0000    0.0000    0.0000];
 ```
 
-The you can modify this to the channel order of your specific dataset. The images will be shifted according to the numbers above.
+More information on obtaining these numbers can be found [here](https://github.com/wiggins-lab/SuperSegger/wiki/The-CONST-file-(-Segmentation-parameters))
+
+You can modify the channel order for your specific dataset. The images will be shifted according to the numbers above.
 
 ```matlab
 CONST.imAlign.out = {CONST.imAlign.GFP,    % c1 channel name
