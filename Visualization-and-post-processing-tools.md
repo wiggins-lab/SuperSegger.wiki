@@ -59,7 +59,7 @@ The image directory shows the current folder presented which was set initially, 
 Opens another GUI that will allow you to turn on and off segments. In red are the true segments and in blue the false segments. The fixed segments are gray. More info [here](https://github.com/wiggins-lab/SuperSegger/wiki/Interactive-editing-of-segments).
 
 ## Edit links: 
-NOTE: Any change you made to the links modifies the frame files immediately, but not the cell/clist files. You need to relink the cells with 'Keep Changes' to modify the cell and clist files.
+**NOTE:** Any change you made to the links modifies the frame files immediately, but not the cell/clist files. You need to relink the cells with 'Keep Changes' to modify the cell and clist files.
 
 Opens another GUI that will allow you to change the linking between cells. The GUI shows the current frame on the left panel and the next frame in the right panel. It can show Cell IDs and Regions IDs, cells with the same cell id are linked together from frame-to-frame, whereas region ids are used as identifiers.
 
