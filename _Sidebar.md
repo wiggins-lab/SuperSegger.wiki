@@ -14,7 +14,7 @@
   * [Display Options](https://github.com/wiggins-lab/SuperSegger/wiki/Visualization-and-post-processing-tools#display-options)
   * [Link Options](https://github.com/wiggins-lab/SuperSegger/wiki/Visualization-and-post-processing-tools#link-options)
   * [Edit Segments](https://github.com/wiggins-lab/SuperSegger/wiki/Visualization-and-post-processing-tools#edit-segments)
-  * [Edit Segments](https://github.com/wiggins-lab/SuperSegger/wiki/Visualization-and-post-processing-tools#edit-links)   
+  * [Edit Links](https://github.com/wiggins-lab/SuperSegger/wiki/Visualization-and-post-processing-tools#edit-links)   
   * [Output Options](https://github.com/wiggins-lab/SuperSegger/wiki/Visualization-and-post-processing-tools#output-options)
   * [Clist/Gate Options](https://github.com/wiggins-lab/SuperSegger/wiki/Visualization-and-post-processing-tools#clistgate-options)
 * [GateToolGui Functions](https://github.com/wiggins-lab/SuperSegger/wiki/GateToolGui-:-gating-and-plotting-of-multiple-clists)
