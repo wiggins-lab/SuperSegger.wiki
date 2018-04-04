@@ -1,7 +1,7 @@
 
 SuperSegger segments the image into cells using 1) segmentation parameters such as intensity thresholds and cell length and 2 ) a local scoring function for the segments  (region boundaries) and 3) a global scoring function for the regions (areas surrounded by segments) to choose the correct cell boundaries.
 
-The scoring functions uses parameters for the segments and regions such as intensity, area, length. The weights for the scoring function are obtained by optimizing a neural network (searching for the global minimum of an energy function). To obtain the weights the user trains the algorithm by identifying segments and complete regions that are believed to be true. The software then updates the weight in the cost function to best match the true boundaries in the training data. Before you start a segmentation process you load these weights from files saved in the settings folder, through loadConstants.m. Since different species of bacteria and bacteria growing under different growth conditions (media, temperature) have slightly different shape and growth characteristics, the parameter values sometimes must be calculated for each condition.
+The scoring functions use parameters for the segments and regions such as intensity, area, length. The weights for the scoring function are obtained by optimizing a neural network (searching for the global minimum of an energy function). To obtain the weights the user trains the algorithm by identifying segments and complete regions that are believed to be true. The software then updates the weight in the cost function to best match the true boundaries in the training data. Before you start a segmentation process you load these weights from files saved in the settings folder, through loadConstants.m. Since different species of bacteria and bacteria growing under different growth conditions (media, temperature) have slightly different shape and growth characteristics, the parameter values sometimes must be calculated for each condition.
 
 ### Opening the program
 
@@ -20,23 +20,23 @@ When you type trainingGui in the command window you should see something similar
 
 Use the folder icon on the toolbar to load an image with your cells. We recommend an image with multiple cells in close contact. Click try all constants to decide on the constants that better suit your cells. Choose the constants that look the best from the list.
 
-If you wish to further modify the values you can use the sliders and then click run. The image on the left shows the result after the segment optimization state only (no region optimization). You can see how the background mask and the segments look (red are permanent segments, orange are segments rated as true by the software, blue are segments rated as false by the software). The result you want at the end of this is for the algorithm to be able to find all the segments that would separate the cells. Do not worry if there are some extra segments, or their identification of true or false (orange or blue) is incorrect, that will be our next step. Here is what the different parameters do : 
+If you wish to further modify the values you can use the sliders and then click run. The image on the left shows the result after the segment optimization state only (no region optimization). You can see how the background mask and the segments look (red are permanent segments, orange are segments rated as true by the software, blue are segments rated as false by the software). The result you want at the end of this is for the algorithm to be able to find all the segments that would separate the cells. Do not worry if there are some extra segments or their identification of true or false (orange or blue) is incorrect, that will be our next step. Here is what the different parameters do : 
  
 * Halo intensity: anything above this value in the minimum contrast filtered phase image is removed from the mask. This value needs to be about the intensity of the halos around the cells.
 * Mask thresh 1: intensity threshold used to find the cell clumps in the initial background mask. Anything above this is removed from the image.
-* Mask thresh 2: intensity threshold used to remove regions between cells in the initial background mask. Anything above this is removed from the image. (Usually we set it to 0 because the halo intensity below does that)
+* Mask thresh 2: intensity threshold used to remove regions between cells in the initial background mask. Anything above this is removed from the image. (Usually, we set it to 0 because the halo intensity below does that)
 * Blur width: width of gaussian blur used on the image before the minimum contrast filter is applied.
-* Cell thresh: intensities below this are set to 0. This is remove differences in the intensity in the interiors of a cell, so that less boundaries are found inside the cells.
+* Cell thresh: intensities below this are set to 0. This is to remove differences in the intensity of the interiors of a cell so that fewer boundaries are found inside the cells.
 * Filter radius: the size of the minimum contrast filter. Needs to be about the size of the width of the cells.
-* Max width: cells with width larger than this are further refined by iteratively adding more segments.  
+* Max width: cells wider than this are further refined by iteratively adding more segments. If   
 * Region Optimizing values : The effect of these values are not shown in the image.
-* Min length: cells with length smaller than this are further optimized.
+* Min length: cells with a length smaller than this are further optimized.
 
 Save your constants by clicking save constants so you can load them in the other gui.
 
 ### Providing the algorithm with examples :
 
-To optimize the neural network you need supply the software with examples. This means that you need the *_seg.mat files made during the segmentation process. Therefore you need to start with already segmented data. The basic strategy is to provide the algorithm with enough data such that it has to try to segment as many different conditions as possible but not so much data that you’ll be reasonably unable to police all the segmentation problems. Usually one uses a time lapse series, crops out a small region of cells, uses a subset of the images of about 30-50 frames with cells in close contact, and segments the subset with the closest constants possible.  
+To optimize the neural network you need supply the software with examples. This means that you need the *_seg.mat files made during the segmentation process. Therefore you need to start with already segmented data. The basic strategy is to provide the algorithm with enough data such that it has to try to segment as many different conditions as possible but not so much data that you’ll be reasonably unable to police all the segmentation problems. Usually one uses a time-lapse series, crops out a small region of cells, uses a subset of the images of about 30-50 frames with cells in close contact, and segments the subset with the closest constants possible.  
 The first step is to crop the images. To do that zoom in at the size you would like the image to be cropped and click copy and crop data. Here is a reasonably sized field of view :
 
 <p align=center>
@@ -87,7 +87,7 @@ Now that you’ve fixed all the segments to your liking, the computer will now t
 ###  Training for the regions :
 * Train the software to identify true and false region
 
-Regions are defined as areas entirely closed by ON segments.  Ultimately, the cell masks will be defined by regions, so we want them to be as good as possible.  Optimizing a region goes one step further than segment optimization in that it uses non-local information to make decisions, e.g. turning off a segment on one side of the region may make the overall shape better even though the energy of the segment is positive.  Below is a region view for our data set. The color scheme is essentially the same as before with lighter colors indicating disagreements.  
+Regions are defined as areas entirely closed by ON segments.  Ultimately, the cell masks will be defined by regions, so we want them to be as good as possible.  Optimizing a region goes one step further than segment optimization in that it uses non-local information to make decisions, e.g. turning off a segment on one side of the region may make the overall shape better even though the energy of the segment is positive.  Below is a region view of our data set. The color scheme is essentially the same as before with lighter colors indicating disagreements.  
 
 Click on **‘all good regions’** to set all the regions on the frame as good regions. You can then click on the ones that are not well shaped so that the software can distinguish good from bad regions.
 
@@ -100,7 +100,7 @@ Since there are so fewer regions than segments to train, it is helpful to genera
 </p>
 
 
-Notice that many of the regions are now combinations of true regions or sections of the true regions.  Again, dark blue represents an agreed OFF region, dark red represents agreed ON region, light blue is disagreed user says OFF region and light red  disagreed user says ON region. At this point, you should go through all the images again and mark any region that is incorrect (merged or cut regions) as OFF, and any region that has a correct shape as ON.
+Notice that many of the regions are now combinations of true regions or sections of the true regions.  Again, dark blue represents an agreed OFF region, dark red represents agreed ON region, light blue is disagreed user says OFF region and light red disagreed user says ON region. At this point, you should go through all the images again and mark any region that is incorrect (merged or cut regions) as OFF, and any region that has a correct shape as ON.
 
 * Optimize the region parameters
 
@@ -109,7 +109,7 @@ Next, click on train regions. The computer will now try to adjust the weights of
 ###  Using the new constants
 * Saving the new constants
 
-Now that you have showed the computer a thing or two, it’s time to save the new constants file you have created. Click ‘save new constants’ to save the new constants. To load the constants save your constants in the folder superSeggerRelease/settings/. Choose a name that starts with the resolutions of your camera and describes the trained cells eg ‘60XBThai.mat’.
+Now that you have shown the computer a thing or two, it’s time to save the new constants file you have created. Click ‘save new constants’ to save the new constants. To load the constants save your constants in the folder superSeggerRelease/settings/. Choose a name that starts with the resolutions of your camera and describes the trained cells eg ‘60XBThai.mat’.
 
 * Loading the new constants
 
@@ -128,10 +128,10 @@ If cell regions are not identified at all, they may be removed during the debris
 * CONST.superSeggerOpti.INTENSITY_DIF, you can decrease the intensity difference constant (Default 0.15).
 
 
-If cell regions are merged or deleted during linking / segmentation :
+If cell regions are merged or deleted during linking/segmentation:
 * CONST.trackOpti.SMALL_AREA_MERGE, merges regions with areas next to them if they are below this area (Default 55 pixels).
 * CONST.trackOpti.MIN_AREA_NO_NEIGH, deletes regions that have no neighbors and area smaller than this (for bubbles etc) (Default 30 pixels).
-* CONST.trackOpti.MIN_AREA, deletes regions with area smaller than this (for bubbles etc) (Default 5 pixels).
+* CONST.trackOpti.MIN_AREA, deletes regions with an area smaller than this (for bubbles etc) (Default 5 pixels).
 
 
 
