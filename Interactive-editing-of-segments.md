@@ -1,10 +1,10 @@
-You can interactively modify the classification of  segments (from true to false and vice versa) that the were incorrectly classified by the software.
+You can interactively modify the classification of segments (from true to false and vice versa) that they were incorrectly classified by the software.
 
-In SuperSeggerViewer click on ‘edit segments’. A window similar to the one shown below should appear. You can click on segments to change their state. Red are segments that are set as true and blue are segments that set as false. Gray are the fixed segments.
+In SuperSeggerViewer click on ‘edit segments’. A window similar to the one shown below should appear. You can click on segments to change their state. Red are segments that are set to true and blue are segments set to false. Gray segments are fixed, usually surrounding the cells.
 
 
 <p align = center>
-<img src = "http://mtshasta.phys.washington.edu/website/images/image13.png" width = 400>>
+<img src = "http://mtshasta.phys.washington.edu/website/images/image13.png" width = 400>
 </p>
 
 
