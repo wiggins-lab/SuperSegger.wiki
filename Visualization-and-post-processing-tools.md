@@ -59,13 +59,9 @@ The image directory shows the current folder presented which was set initially, 
 Opens another GUI that will allow you to turn on and off segments. In red are the true segments and in blue the false segments. The fixed segments are gray. More info [here](https://github.com/wiggins-lab/SuperSegger/wiki/Interactive-editing-of-segments).
 
 ## Edit links: 
-**NOTE:** Any change you made to the links modifies the frame files immediately, but not the cell/clist files. You need to relink the cells with 'Keep Changes' to modify the cell and clist files.
 
-Opens another GUI that will allow you to change the linking between cells. The GUI shows the current frame on the left panel and the next frame in the right panel. It can show Cell IDs and Regions IDs, cells with the same cell id are linked together from frame-to-frame, whereas region ids are used as identifiers.
+Opens another GUI that allows to change the links between cells. More info on how to use it [here](https://github.com/wiggins-lab/SuperSegger/wiki/Edit-links).
 
-To see to which region in the next frame a region links to, click on the region on the left panel and a green dot should appear on the left frame and one or two red dots should appear on the right frame where it links to. The region IDs should show up on the text boxes on the top panel. To modify the link, change the numbers in the text boxes and select save link. This will store the link, and remove other cells that were previously linking to that cell. Clicking on the cell should show the modified link. If you click discard the link, it will completely remove the link. 
-
-Once you are done with your modifications click Keep Changes. It will run linking, cell creation and clist creation again, keeping your linking modifications. If you want to go back to the original automated linking click 'discard changes', it wil delete your modifications and run linking, cell creation, and clist creation.
 ## Output options
 **Double click** on the options to view the result. Some of the options may not appear if you did not run segmentation all the way through.
 
