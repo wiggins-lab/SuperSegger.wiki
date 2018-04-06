@@ -1,6 +1,8 @@
+**NOTE:** Any change you made to the links modifies the frame files immediately, but not the cell/clist files. You need to relink the cells with 'Keep Changes' to modify the cell and clist files.
+
 The manual linking GUI consists of two panels, the current frame (left) and the next frame (right). If you zoom in the current frame, you can press enter on the frame number above and that will zoom in at the same level in the next frame too.
 
-You can view the phase image with outlines, or the cell regions randomly colored by selecting 'colored regions'.
+You can view the phase image with cell outlines, or the cell regions randomly colored by selecting 'colored regions'.
 
 Looking at the **'cell IDs'** we can see two mistakes in this example:
 1) The cell with ID 4 shrinks from the left panel to the right panel.
