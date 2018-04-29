@@ -1,0 +1,22 @@
+We are constantly trying to improve the program. If you find an issue with the program, please open an 'Issue' at this repository to let us know. We will do our best to fix it as fast as possible. 
+
+In order to get a quicker response, here are some things that will help us:
+
+1. Make sure that you have the latest version of SuperSegger, in case the problem has already been adressed. Download SuperSegger again, replace your version, and see if the problem is still there. 
+1. Describe the problem and copy paste any error showing up in the console.
+1. Upload the image that you were using that caused the problem.
+1. Which segmentation parameters you were using? (upload them if you created your own).
+
+If you manage to fix the problem yourself, you can also fork the repository and push your contribution.
+
+Thank you for the help.
+
+***
+
+# FAQ
+
+We will add here typical questions as we get them.
+
+## My cells get split to multiple cells.
+SuperSegger is optimized to work with 60X and 100X magnification. If your images are saved at a larger magnification, SuperSeger will attempt to spit the cells to many smaller pieces. You will need to resize your images for cells to have the typical size. Typical E. coli cells in 60X,100X have a width of about 5-8 pixels.
+If you go to trainingGui, open your raw images folder and click modify constants. You can see a yellow box noting how wide E. coli cells usually are. You can also click on one of the cells after you hit run and see their width and length. If you need to resize your images you can use trackOptiResize. If for example you want to resize the images in the 'directory_name' by 0.5, type ('directory_name', 0.5).
