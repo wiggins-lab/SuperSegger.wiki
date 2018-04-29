@@ -14,7 +14,7 @@ Click on the folder icon on the toolbar to select the folder where your .tif ima
 ### Image Requirements
 
 * All your images need to be **monochromatic** and in *.tif format
-
+* Your images need to have been captured with magnified 60x (100nm/pix) or 100x (60nm/pix). This results to E. coli cells of about 5-8 pixels width. 
 * Your images need to be converted to our file naming convention (NIS Elements format)
 
 The file naming convention we use [somebasename]t[number]xy[number]c[number].tif , where the numbers after 't' are the time frames after 'xy' are for the different timelapse positions, and after 'c' are the different channels (c1 are the phase images, c2 onwards are the fluorescence channels), eg MG1655_t001xy1c1.tif.
