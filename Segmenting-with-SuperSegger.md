@@ -14,13 +14,13 @@ Click on the folder icon on the toolbar to select the folder where your .tif ima
 ### Image Requirements
 
 * All your images need to be **monochromatic** and in *.tif format
-* Your images need to have been captured with magnified 60x (100nm/pix) or 100x (60nm/pix). This results to E. coli cells of about 5-8 pixels width. 
+* Your images need to have been captured with magnified 60x (100nm/pix) or 100x (60nm/pix). This results to E. coli cells of about 5-8 pixels width. (More info about resizing your images under Issues & FAQ)
 * Your images need to be converted to our file naming convention (NIS Elements format)
 
 The file naming convention we use [somebasename]t[number]xy[number]c[number].tif , where the numbers after 't' are the time frames after 'xy' are for the different timelapse positions, and after 'c' are the different channels (c1 are the phase images, c2 onwards are the fluorescence channels), eg MG1655_t001xy1c1.tif.
 The program can segment images for snapshots (i.e. if t is missing from the filename, [somebasename]xy[number]c[number].tif) or for one xy position (i.e. if xy is missing from the filename [somebasename]t[number]c[number].tif).
 
-If your images do not have this name format you can use the GUI to convert the names. The way the name conversion works is the user indicates the characters before and after the time frame numbers, xy numbers and characters that indicate the channel. The program can then find the numbers and rename the images to our convention t*xy*x*.tif. The different fields are :
+If your images do not have this name format you can use the GUI to convert the names. The way the name conversion works is the user indicates the characters before and after the time frame numbers, xy numbers and characters that indicate the channel. The program can then find the numbers and rename the images to our convention t*xy*x*.tif. The different fields are:
 
 * dirname: the directory where the .tif images are.
 * basename: how you want your images to be named eg. 'date-strain'.
