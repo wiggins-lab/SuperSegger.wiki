@@ -1,6 +1,6 @@
 ### Information
 * [About SuperSegger](https://github.com/paulWigginsLab/SuperSegger/wiki/About-SuperSegger)
-* [Issues & FAQ](https://github.com/paulWigginsLab/SuperSegger/wiki/Issues)
+* [Issues & FAQ](https://github.com/paulWigginsLab/SuperSegger/wiki/Issues-%26-FAQ)
 
 ### Using SuperSegger
 * [Download SuperSegger](https://github.com/paulWigginsLab/SuperSegger/wiki/Download-SuperSegger)
