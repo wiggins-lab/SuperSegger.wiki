@@ -6,7 +6,7 @@ superSeggerViewerGui can be used to visualize the data after they have been segm
 Start then by selecting an image directory by pressing the folder icon at the top left (<img src = "http://mtshasta.phys.washington.edu/website/images/image11.png" width = 20>). This will open something similar to this:
 
 <p align = center>
-<img src = "http://mtshasta.phys.washington.edu/website/images/supersegviews.png">
+<img src = "http://mtshasta.phys.washington.edu/website/images/supersegviews2.png">
 </p>
 
 You can then zoom in (<img src = "http://mtshasta.phys.washington.edu/website/images/image16.png" width = 20>), zoom out (<img src = "http://mtshasta.phys.washington.edu/website/images/image14.png" width = 20>), pan (<img src = "http://mtshasta.phys.washington.edu/website/images/image01.png" width = 20>), and save (<img src = "http://mtshasta.phys.washington.edu/website/images/image24.png" width = 20>) the image by using the respective icons at the top left.
