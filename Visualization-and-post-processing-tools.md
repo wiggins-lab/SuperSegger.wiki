@@ -74,8 +74,21 @@ Opens another GUI that allows to change the links between cells. More info on ho
 * Max cells: Maximum number of cells used for the output options.
 * Cell # : Number used to display the cell kymograph, move, tower and lineage.
 * Cell Kymo Calculates and shows a kymograph for the cell with the number # (shown in panel C above).
+
+<p align = center>
+<img src = "http://mtshasta.phys.washington.edu/website/images/kymo.png" width="300">
+</p>
+
+
 * Cell Movie: Creates a movie for fluorescence channel for the cell with id # for the duration of its lifetime. It gives you the option to save the movie at the end.
 * Cell tower: Shows a rotated cell tower for the cell with the number # (shown in panel B above).
+
+<p align = center>
+<img src = "http://mtshasta.phys.washington.edu/website/images/mosaic.png" width="300">
+</p>
+
+
+
 * Kymograph mosaic: Calculates and shows a mosaic of separate kymographs for all cells in the current xy position. (Limit of min( Max cells or 100 cells))
 * Cell tower mosaic: Calculates and shows a mosaic of separate towers for all cells in the current xy position. (Limit of min( Max cells or 100 cells))
 * Consensus kymograph: Calculates and shows the consensus kymograph for the current xy position. (Limit of min (Max cells or 1000 cells)). It creates an imArray that is used for future displays of consensus, so that it is not calculated again.
@@ -107,4 +120,3 @@ Some values that you may want to modify are :
 * CONST.getLocusTracks.FLUOR2_MIN_SCORE = 3; etc..
 * CONST.view.fluorColor = {'g','r','b','c','o','y'}; The ordering of colors for fluorescence channels
 * CONST.view.maxNumCell = 1000; Maximum number of cells used for consensus images and mosaics.
-
