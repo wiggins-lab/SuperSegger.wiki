@@ -1,6 +1,6 @@
 ## 1. Check Software Requirements##
 
-In order to use SuperSegger you need to have the MATLAB software with the following toolboxes: Image Processing Toolbox, Neural Network Toolbox, Statistics and Machine Learning Toolbox, Global Optimization Toolbox, Parallel Computing Toolbox (not necessary).
+In order to use SuperSegger you need to have the MATLAB software with the following toolboxes: Image Processing Toolbox, Neural Network Toolbox, Curve fitting Toolbox, Statistics and Machine Learning Toolbox, Global Optimization Toolbox, Parallel Computing Toolbox (not necessary).
 
 ## 2. Download SuperSegger##
 There are two options for downloading the code:
