@@ -99,6 +99,11 @@ Opens another GUI that allows to change the links between cells. More info on ho
 
 * Cell Info: Clicking on the Cell Info button allows you to click on a cell in the frame. In the console different cytometry and fluorescence, information will be displayed about that cell in this specific frame, such as cell id, area, pole orientation, cell length and width, pole age, fluorescence statistics etc.
 
+*Outline figure: Make a publication-quality figure with vector cell outlines.
+
+<p align = center>
+<img src = "http://mtshasta.phys.washington.edu/website/images/outline.png" width="200">
+</p>
 
 ## Clist/Gate options
 * Histogram: Displays a histogram for a quantity in the clist. (Shown in panel F above).
