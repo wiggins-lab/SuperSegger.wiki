@@ -104,7 +104,10 @@ Here is what is currently in the clist :
     '96 : Neck Width'
     '97 : Maximum Width'
     '98 : Cell Dist to edge'
-
+    '99 : Generation'
+    '100 : Generation0'
+    '101 : Progenitor'
+    '102 : Growth Rate'
 
 _For a more detailed description of each of these values, please see the Cell Descriptors List at the end of this page._
 
@@ -310,6 +313,13 @@ Birth Time" frame
 
 '98 : Cell Dist to edge' - Distance from cell center to edge of frame
 
-Note that all length measurements are given in pixels.
+'99 : Generation' - cell generation tracked (w/o error) progenitor can originate in any frame. 
 
+'100 : Generation0' - cell generation tracked (w/o error) progenitor can originate only in first frame.
+
+'101 : Progenitor' - progenitor cell ID
+
+'102 : Growth Rate'
+
+Note that all length measurements are given in pixels.
 
