@@ -8,10 +8,10 @@ In SuperSeggerViewer click on ‘edit segments’. A window similar to the one s
 </p>
 
 There are four different tools for modifying the segmentation:
-(i)   To toggle segments on and off, use the "edge tool".
-(ii)  To remove cells completely, use the "remove cell" tool.
-(iii) Change a pixel to the background (remove the pixel from the cell mask), use the "background" tool.
-(iv)  To add pixels to the cell mask, use the "cell mask" tool.
+1. To toggle segments on and off, use the "edge toggle" tool.
+2. To remove cells completely, use the "remove cell" tool.
+3. Change a pixel to the background (remove the pixel from the cell mask), use the "background" tool.
+4. To add pixels to the cell mask, use the "cell mask" tool.
 
 You must press the save button for each frame edited to retain changes.
 
