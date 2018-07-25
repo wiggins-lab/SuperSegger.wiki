@@ -4,7 +4,7 @@ In SuperSeggerViewer click on ‘edit segments’. A window similar to the one s
 
 
 <p align = center>
-<img src = "http://mtshasta.phys.washington.edu/website/images/image13.png" width = 400>
+<img src = "http://mtshasta.phys.washington.edu/website/images/image13mod.png" width = 400>
 </p>
 
 You must press the save button for each frame edited to retain changes.
