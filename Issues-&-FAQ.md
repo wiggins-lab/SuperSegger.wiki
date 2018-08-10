@@ -19,7 +19,7 @@ We will add here typical questions as we get them.
 
 ## File naming problems...
 
-We based our naming scheme on the output of NIS Elements which we use on our commercial scope. To using other naming schemes, these files must be renamed. Stella Stylianidou created the builtin renaming script and it works beautifully under most circumstances. That being said, it isn't magic. If you are having problems, I would try renaming a subset of my files by hand to match the NIS Elements name scheme and see if this fixes the problem.
+We based our naming scheme on the output of NIS Elements which we use on our commercial scope. To analyze data with other naming schemes, these files must be renamed. Stella Stylianidou created the builtin renaming script and it works beautifully under most circumstances. That being said, it isn't magic. If you are having problems, I would try renaming a subset of my files by hand to match the NIS Elements name scheme and see if this fixes the problem.
 
 basename_t001_xy3_c1.tif
 
