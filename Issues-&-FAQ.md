@@ -39,7 +39,9 @@ CONST.seg.OPTI_FLAG = false;
 
 ## I use the CellASIC® ONIX Microfluidic Plates and ...
 
-In general, I recommend removing non-micro colony regions from the cell mask before it gets subdivided into putative cells. More on this another time. We do use the CellASIC device sometime and so there is an automated way to remove the pillars. I haven't used this feature a lot so YMMV.
+In general, I recommend removing non-micro colony regions from the cell mask before it gets subdivided into putative cells. More on this another time. 
+
+We do use the CellASIC device sometimes and so there is an automated way to remove the pillars. I haven't used this feature a lot so YMMV.
 
 CONST.superSeggerOpti.remove_pillars.flag      = true;
 
