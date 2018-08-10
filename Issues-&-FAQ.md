@@ -65,4 +65,8 @@ In general, I would strongly recommend phase contrast. If you are worried about 
 
 These descriptors are now automatically populated in the clist.
 
+## Can I modify the cell linking, segments and the cell masks?
 
+Yes.
+
+In general I usually just throwout cells that don't segment correctly. For instance, for many analyses, we first gate on cells that go through a complete cell cycle and are segmented without error (_i.e._ stat0==2). However, you may  
