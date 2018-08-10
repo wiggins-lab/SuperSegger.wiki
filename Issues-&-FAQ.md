@@ -53,4 +53,8 @@ CONST.superSeggerOpti.remove_pillars.debug     = false;
 
 ## I don't use phase contrast, ...
 
-CONST.superSeggerOpti.segmenting_fluorescence
+We always use phase contrast to segment the cells and so all our CONSTs and the code in general is all optimized for phase contrast analysis. In principle, you can also use cytoplasmic fluorescence or brightfield images as channel 1 for segmentation. The cell cytoplasm needs to be dark. If your images have bright cytoplasms, you can set:
+
+CONST.superSeggerOpti.segmenting_fluorescence = true;
+
+to invert the images before segmentation runs. 
