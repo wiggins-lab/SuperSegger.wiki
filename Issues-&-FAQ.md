@@ -17,6 +17,14 @@ Thank you for the help.
 
 We will add here typical questions as we get them.
 
+## File naming problems...
+
+We based our naming scheme on the output of NIS Elements which we use on our commercial scope. To using other naming schemes, these files must be renamed. Stella Stylianidou created the builtin renaming script and it works beautifully under most circumstances. That being said, it isn't magic. If you are having problems, I would try renaming a subset of my files by hand to match the NIS Elements name scheme and see if this fixes the problem.
+
+basename_t001_xy3_c1.tif
+
+is the name for frame 1, xy position 3 and channel 1. NOTE that everything is in lowercase except for the basename.  Windows, Mac and linux all handle case a little differently so if you don't follow the naming rules, you might get inconsistent behavior between platforms and you may discover bugs in the file name handling that we haven't caught.
+
 ## My cells get split to multiple cells.
 
 **Is the image resolution correct?** SuperSegger is optimized to work with 60X and 100X magnification (a sample pixel size of roughly 60-100 nm). If your images are saved at a larger magnification, SuperSeger will attempt to spit the cells to many smaller pieces. You will need to resize your images for cells to have the typical size. Typical _E. coli_ cells in 60X,100X have a width of about 5-8 pixels. If you go to trainingGui, open your raw images folder and click modify constants. You can see a yellow box noting how wide E. coli cells usually are. You can also click on one of the cells after you hit run and see their width and length. 
