@@ -61,5 +61,8 @@ to invert the images before segmentation runs. In brightfield, I recommend eithe
 
 In general, I would strongly recommend phase contrast. If you are worried about the loss of light in the phase objective, you can always use an external phase ring on a flipper that can be removed from the light path when imaging fluorescence. (This is what we do.)
 
+## How do I track cell progenitors and generations?
+
+These descriptors are now automatically populated in the clist.
 
 
