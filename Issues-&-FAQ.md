@@ -87,4 +87,7 @@ What's more, if SS is not tracking and segmenting the data correctly, you might 
 
 However, you may wish to fix things by hand and we have provided these tools. All these options are available through the SuperSeggerViewerGui.
 
+## How do I make publication-quality figures with vector cell outlines?
+
+Try the "Outline figure" option from the Output options menu in the Gui. (Thank Sarah Mangiameli for here modifications of this function.)
   
