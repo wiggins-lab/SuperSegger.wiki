@@ -69,4 +69,10 @@ These descriptors are now automatically populated in the clist.
 
 Yes.
 
-In general I usually just throwout cells that don't segment correctly. For instance, for many analyses, we first gate on cells that go through a complete cell cycle and are segmented without error (_i.e._ stat0==2). However, you may  
+I usually just throwout cells that don't segment correctly. For instance, for many analyses, we first gate on cells that go through a complete cell cycle and are segmented without error (_i.e._ stat0==2). 
+
+What's more, if SS is not tracking and segmenting the data correctly, you might want to first concentrate on taking better images. I would consider aligning the condenser, focusing and exposing the images correctly. If the frame rate is too low, there may not be sufficient overlap between cells in successive frames to allow the linking algorithm to work well, especially as microcolonies get large and the cells at the edge move fast due to the growth of the cells on the interior. With large fields of view, it is also essential to make sure that the slides are level, otherwise it will be impossible to focus all the cells simultaneously. (We do have tools for merging phase z-stacks.)
+
+However, you may wish to fix things by hand and we have provided these tools. All these options are available through the SuperSeggerViewerGui.
+
+  
