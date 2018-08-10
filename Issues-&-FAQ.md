@@ -18,5 +18,11 @@ Thank you for the help.
 We will add here typical questions as we get them.
 
 ## My cells get split to multiple cells.
-SuperSegger is optimized to work with 60X and 100X magnification. If your images are saved at a larger magnification, SuperSeger will attempt to spit the cells to many smaller pieces. You will need to resize your images for cells to have the typical size. Typical E. coli cells in 60X,100X have a width of about 5-8 pixels.
-If you go to trainingGui, open your raw images folder and click modify constants. You can see a yellow box noting how wide E. coli cells usually are. You can also click on one of the cells after you hit run and see their width and length. If you need to resize your images you can use trackOptiResize. If for example you want to resize the images in the 'directory_name' by 0.5, type ('directory_name', 0.5).
+
+1. Is the image resolution correct? SuperSegger is optimized to work with 60X and 100X magnification (a sample pixel size of roughly 60-100 nm). If your images are saved at a larger magnification, SuperSeger will attempt to spit the cells to many smaller pieces. You will need to resize your images for cells to have the typical size. Typical E. coli cells in 60X,100X have a width of about 5-8 pixels. If you go to trainingGui, open your raw images folder and click modify constants. You can see a yellow box noting how wide E. coli cells usually are. You can also click on one of the cells after you hit run and see their width and length. 
+
+There is a built-in method for rescaling your data. Set (before segmentation) the following field in the CONST structure:
+CONST.superSeggerOpti.rescale = 1;
+Alternatively, you can also use trackOptiResize to resize your images before you start segmentation. If for example you want to resize the images in the 'directory_name' by 0.5, type trackOptiResize('directory_name', 0.5).
+
+1. Are your cells forming long filaments?
