@@ -61,6 +61,8 @@ CONST.superSeggerOpti.remove_pillars.Area_Cut  = 700;
 
 CONST.superSeggerOpti.remove_pillars.debug     = false; 
 
+What about mother machine images? We have analyzed these before, but this required some pretty specific preprocessing of the images to work well. Basically, you need to remove the mother machine structure before you start the segmentation. More on this another time.
+
 ## I don't use phase contrast, ...
 
 We always use phase contrast to segment the cells and so all our CONST's and the code in general is all optimized for phase contrast analysis. In principle, you can also use cytoplasmic fluorescence or brightfield images as channel 1 for segmentation. The cell cytoplasm needs to be dark. If your images have bright cytoplasms, you can set:
