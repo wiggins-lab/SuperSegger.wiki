@@ -27,4 +27,5 @@ CONST.superSeggerOpti.rescale = 1;
 
 Alternatively, you can also use trackOptiResize to resize your images before you start segmentation. If for example you want to resize the images in the 'directory_name' by 0.5, type trackOptiResize('directory_name', 0.5).
 
-1. Are your cells forming long filaments?
+**Are your cells forming long filaments?** SuperSegger is optimized to work with _normally-shaped_ cells. There are a couple potential problems. The segmentation algorithm knows how long wild type cells are and it will increase the probability that marginal segments as the cells grow beyond the normal cellular length. Furthermore, if in the initial segmentation step, there are no putative edges dividing colony regions that larger than a typical cell, it will automatically increase the sensitivity of the algorithm and subdivide these large regions. Both of these mechanisms will work against you if your cells are filamenting, although they increase the accuracy of segmentation under normal growth conditions of WT cells. 
+
