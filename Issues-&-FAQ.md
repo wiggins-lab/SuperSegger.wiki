@@ -35,15 +35,16 @@ CONST.superSeggerOpti.MAX_WIDTH = 1e10;
 
 Next, to prevent the algorithm using _cell shape_ to choose which segments to use, set:
 
-CONST.seg.OPTI_FLAG
+CONST.seg.OPTI_FLAG = false;
 
-## I use the cell
+## I use the CellASIC® ONIX Microfluidic Plates and ...
 
-%CONST.superSeggerOpti.remove_pillars.flag      = true;
-%CONST.superSeggerOpti.remove_pillars.radius    = 2;
-%CONST.superSeggerOpti.remove_pillars.cut       = 0.05;
-%CONST.superSeggerOpti.remove_pillars.Area_Cut  = 700;
-%CONST.superSeggerOpti.remove_pillars.debug     = false; 
+
+CONST.superSeggerOpti.remove_pillars.flag      = true;
+CONST.superSeggerOpti.remove_pillars.radius    = 2;
+CONST.superSeggerOpti.remove_pillars.cut       = 0.05;
+CONST.superSeggerOpti.remove_pillars.Area_Cut  = 700;
+CONST.superSeggerOpti.remove_pillars.debug     = false; 
 
 ## I don't use phase contrast, ...
 
