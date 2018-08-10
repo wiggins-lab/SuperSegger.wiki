@@ -21,7 +21,7 @@ We will add here typical questions as we get them.
 
 **Is the image resolution correct?** SuperSegger is optimized to work with 60X and 100X magnification (a sample pixel size of roughly 60-100 nm). If your images are saved at a larger magnification, SuperSeger will attempt to spit the cells to many smaller pieces. You will need to resize your images for cells to have the typical size. Typical _E. coli_ cells in 60X,100X have a width of about 5-8 pixels. If you go to trainingGui, open your raw images folder and click modify constants. You can see a yellow box noting how wide E. coli cells usually are. You can also click on one of the cells after you hit run and see their width and length. 
 
-There is a built-in method for rescaling your data. Set (before segmentation) the following field in the CONST structure:
+Solution: There is a built-in method for rescaling your data. Set (before segmentation) the following field in the CONST structure:
 
 CONST.superSeggerOpti.rescale = 1;
 
@@ -29,3 +29,22 @@ Alternatively, you can also use trackOptiResize to resize your images before you
 
 **Are your cells forming long filaments?** SuperSegger is optimized to work with _normally-shaped_ cells. There are a couple potential problems. The segmentation algorithm knows how long wild type cells are and it will increase the probability that marginal segments as the cells grow beyond the normal cellular length. Furthermore, if in the initial segmentation step, there are no putative edges dividing colony regions that larger than a typical cell, it will automatically increase the sensitivity of the algorithm and subdivide these large regions. Both of these mechanisms will work against you if your cells are filamenting, although they increase the accuracy of segmentation under normal growth conditions of WT cells. 
 
+Solution: You can attempt to re-train the algorithm for long cells, but I would try two other things first. To prevent the algorithm subdividing large regions, set the maximum region width to be much larger:
+
+CONST.superSeggerOpti.MAX_WIDTH = 1e10;
+
+Next, to prevent the algorithm using _cell shape_ to choose which segments to use, set:
+
+CONST.seg.OPTI_FLAG
+
+## I use the cell
+
+%CONST.superSeggerOpti.remove_pillars.flag      = true;
+%CONST.superSeggerOpti.remove_pillars.radius    = 2;
+%CONST.superSeggerOpti.remove_pillars.cut       = 0.05;
+%CONST.superSeggerOpti.remove_pillars.Area_Cut  = 700;
+%CONST.superSeggerOpti.remove_pillars.debug     = false; 
+
+## I don't use phase contrast, ...
+
+CONST.superSeggerOpti.segmenting_fluorescence
